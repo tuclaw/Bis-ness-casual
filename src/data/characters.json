@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-11-28T18:56:03.448Z",
+    "fetchedAt": "2026-11-29T00:36:21.510Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-restoration",
@@ -23,16 +23,16 @@
       "ilvl": null,
       "honorableKills": 136,
       "region": "us",
-      "updatedAt": "2026-11-28T10:40:43Z",
+      "updatedAt": "2026-11-28T21:12:13Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 1447,
+          "value": 968,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2232,
+          "value": 1647,
           "percent": false
         },
         {
@@ -42,27 +42,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 58,
+          "value": 14,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 39,
+          "value": 9,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 106,
+          "value": 67,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 109,
+          "value": 62,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 3.8650002,
+          "value": 1.6550002,
           "percent": true
         },
         {
@@ -92,7 +92,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 172,
+          "value": 84,
           "percent": false
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 33.054947,
+          "value": 6.692308,
           "percent": false
         },
         {
@@ -112,17 +112,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 109,
+          "value": 79,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 614,
+          "value": 138,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 4.065,
+          "value": 1.8950002,
           "percent": true
         },
         {
@@ -132,7 +132,7 @@
         },
         {
           "key": "BLOCK",
-          "value": 4.44,
+          "value": 4.52,
           "percent": true
         }
       ],
@@ -609,15 +609,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_troll.jpg"
     },
     "renderFile": "characters/daz-dingomon.png",
-    "renderHash": "16a8f61218ce",
+    "renderHash": "365304d0637c",
     "avatarFile": "characters/daz-dingomon-avatar.jpg",
-    "avatarHash": "11c4d687ce46"
+    "avatarHash": "aa29cc0d79eb"
   },
   {
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-11-28T18:56:03.448Z",
+    "fetchedAt": "2026-11-29T00:36:21.510Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "mage-arcane",
@@ -637,16 +637,16 @@
       "ilvl": null,
       "honorableKills": 139,
       "region": "us",
-      "updatedAt": "2026-11-28T10:40:42Z",
+      "updatedAt": "2026-11-28T21:12:18Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 1227,
+          "value": 967,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 3036,
+          "value": 2121,
           "percent": false
         },
         {
@@ -656,27 +656,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 26,
+          "value": 6,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 30,
+          "value": 7,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 167,
+          "value": 106,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 83,
+          "value": 57,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 7.7690005,
+          "value": 6.2901006,
           "percent": true
         },
         {
@@ -706,7 +706,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 22,
+          "value": 6,
           "percent": false
         },
         {
@@ -716,7 +716,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 27.306723,
+          "value": 6.5409665,
           "percent": false
         },
         {
@@ -726,17 +726,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 100,
+          "value": 64,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 460,
+          "value": 104,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 5.009,
+          "value": 3.6101003,
           "percent": true
         },
         {
@@ -790,7 +790,7 @@
             {
               "name": "Arcane Blast",
               "rank": 1,
-              "description": "Blasts the target with energy, dealing 86 to 89 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+              "description": "Blasts the target with energy, dealing 22 to 23 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
             },
             {
               "name": "Arcane Meditation",
@@ -800,7 +800,7 @@
             {
               "name": "Arcane Wrath",
               "rank": 1,
-              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 254 to 280 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 61 to 68 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
             },
             {
               "name": "Presence of Mind",
@@ -1155,11 +1155,7 @@
           "dps": 25.735294,
           "speed": 3.4,
           "effect": null,
-          "enchant": {
-            "enchantId": 8711,
-            "name": "Scroll of Imbue Accuracy",
-            "label": "Accuracy"
-          }
+          "enchant": null
         },
         {
           "slot": "wrist",
@@ -1197,7 +1193,7 @@
         },
         {
           "name": "Herbalism",
-          "skill": 214,
+          "skill": 216,
           "max": 300,
           "primary": true
         },
@@ -1225,15 +1221,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_troll.jpg"
     },
     "renderFile": "characters/mrs-dingomon.png",
-    "renderHash": "bf2303ff5322",
+    "renderHash": "6743874908c6",
     "avatarFile": "characters/mrs-dingomon-avatar.jpg",
-    "avatarHash": "6d62897bbac3"
+    "avatarHash": "9723702afe8a"
   },
   {
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-11-28T18:56:03.448Z",
+    "fetchedAt": "2026-11-29T00:36:21.510Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1852,15 +1848,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "f7d3ca1d5bdf",
+    "renderHash": "36657e69ce78",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "e3f7d80a3dd8"
+    "avatarHash": "529cbc7913b9"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-11-28T18:56:03.448Z",
+    "fetchedAt": "2026-11-29T00:36:21.510Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2306,7 +2302,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-11-28T18:56:03.448Z",
+    "fetchedAt": "2026-11-29T00:36:21.510Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2323,10 +2319,10 @@
       "ruleset": "PvP",
       "rulesetId": 1,
       "guild": "ØnlyDads",
-      "ilvl": 34,
+      "ilvl": null,
       "honorableKills": 85,
       "region": "us",
-      "updatedAt": "2026-11-24T04:31:42Z",
+      "updatedAt": "2026-11-28T21:41:55Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -2336,11 +2332,6 @@
         {
           "key": "ENERGY",
           "value": 100,
-          "percent": false
-        },
-        {
-          "key": "ITEMLEVEL",
-          "value": 34,
           "percent": false
         },
         {
@@ -2537,7 +2528,7 @@
           "name": "Huntsman's Cape of the Bandit",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133761.jpg",
           "quality": "uncommon",
-          "ilvl": 38,
+          "ilvl": 0,
           "req": 33,
           "armorType": "cloth",
           "weaponType": null,
@@ -2560,7 +2551,7 @@
           "name": "Emblazoned Chestpiece",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132723.jpg",
           "quality": "uncommon",
-          "ilvl": 32,
+          "ilvl": 0,
           "req": 27,
           "armorType": "leather",
           "weaponType": null,
@@ -2587,7 +2578,7 @@
           "name": "Glyphed Boots",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132542.jpg",
           "quality": "uncommon",
-          "ilvl": 39,
+          "ilvl": 0,
           "req": 34,
           "armorType": "leather",
           "weaponType": null,
@@ -2609,7 +2600,7 @@
           "name": "Dog Training Gloves",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132941.jpg",
           "quality": "rare",
-          "ilvl": 36,
+          "ilvl": 0,
           "req": 31,
           "armorType": "leather",
           "weaponType": null,
@@ -2631,7 +2622,7 @@
           "name": "Spirit Hunter Headdress",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133119.jpg",
           "quality": "uncommon",
-          "ilvl": 37,
+          "ilvl": 0,
           "req": null,
           "armorType": "leather",
           "weaponType": null,
@@ -2653,7 +2644,7 @@
           "name": "Pyrewood Signet Ring",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133344.jpg",
           "quality": "rare",
-          "ilvl": 25,
+          "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -2674,7 +2665,7 @@
           "name": "Satchel of Potions",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
           "quality": "uncommon",
-          "ilvl": 33,
+          "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -2692,7 +2683,7 @@
           "name": "Triprunner Dungarees",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg",
           "quality": "rare",
-          "ilvl": 37,
+          "ilvl": 0,
           "req": null,
           "armorType": "leather",
           "weaponType": null,
@@ -2719,7 +2710,7 @@
           "name": "Amberglow Talisman",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133294.jpg",
           "quality": "rare",
-          "ilvl": 44,
+          "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -2741,7 +2732,7 @@
           "name": "Sword of Omen",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135317.jpg",
           "quality": "rare",
-          "ilvl": 44,
+          "ilvl": 0,
           "req": null,
           "armorType": null,
           "weaponType": "sword",
@@ -2763,7 +2754,7 @@
           "name": "Quilboar Blaster",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135614.jpg",
           "quality": "rare",
-          "ilvl": 36,
+          "ilvl": 0,
           "req": null,
           "armorType": null,
           "weaponType": "gun",
@@ -2788,7 +2779,7 @@
           "name": "Seal of Sylvanas",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
           "quality": "rare",
-          "ilvl": 29,
+          "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -2809,7 +2800,7 @@
           "name": "Fleshhide Shoulders",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135059.jpg",
           "quality": "rare",
-          "ilvl": 42,
+          "ilvl": 0,
           "req": 37,
           "armorType": "leather",
           "weaponType": null,
@@ -2832,7 +2823,7 @@
           "name": "Larcenist's Belt",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132493.jpg",
           "quality": "uncommon",
-          "ilvl": 36,
+          "ilvl": 0,
           "req": null,
           "armorType": "leather",
           "weaponType": null,
@@ -2854,7 +2845,7 @@
           "name": "Vanquisher's Sword",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
           "quality": "rare",
-          "ilvl": 44,
+          "ilvl": 0,
           "req": null,
           "armorType": null,
           "weaponType": "sword",
@@ -2878,7 +2869,7 @@
           "name": "Hawkeye's Bracers",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132603.jpg",
           "quality": "uncommon",
-          "ilvl": 35,
+          "ilvl": 0,
           "req": 30,
           "armorType": "leather",
           "weaponType": null,
@@ -2894,38 +2885,7 @@
           "enchant": null
         }
       ],
-      "professions": [
-        {
-          "name": "Mining",
-          "skill": 112,
-          "max": 150,
-          "primary": true
-        },
-        {
-          "name": "Engineering",
-          "skill": 150,
-          "max": 225,
-          "primary": true
-        },
-        {
-          "name": "Cooking",
-          "skill": 150,
-          "max": 150,
-          "primary": false
-        },
-        {
-          "name": "Fishing",
-          "skill": 1,
-          "max": 75,
-          "primary": false
-        },
-        {
-          "name": "First Aid",
-          "skill": 240,
-          "max": 300,
-          "primary": false
-        }
-      ],
+      "professions": [],
       "portraitUrl": "https://render.worldofwarcraft.com/forever-us/character/240/11165168-avatar.jpg",
       "modelUrl": "https://render.worldofwarcraft.com/forever-us/character/240/11165168-main-raw.png",
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
@@ -2939,7 +2899,7 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-11-28T18:56:03.448Z",
+    "fetchedAt": "2026-11-29T00:36:21.510Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3549,7 +3509,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-11-28T18:56:03.448Z",
+    "fetchedAt": "2026-11-29T00:36:21.510Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -3566,10 +3526,10 @@
       "ruleset": "PvP",
       "rulesetId": 1,
       "guild": null,
-      "ilvl": 37,
-      "honorableKills": 1487,
+      "ilvl": null,
+      "honorableKills": 1488,
       "region": "us",
-      "updatedAt": "2026-11-24T14:09:16Z",
+      "updatedAt": "2026-11-28T20:46:31Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -3579,11 +3539,6 @@
         {
           "key": "MANA",
           "value": 2702,
-          "percent": false
-        },
-        {
-          "key": "ITEMLEVEL",
-          "value": 40,
           "percent": false
         },
         {
@@ -3673,21 +3628,34 @@
         },
         {
           "key": "DODGE",
-          "value": 6.384801,
+          "value": 6.424801,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 4.8,
+          "value": 4.84,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.8,
+          "value": 4.84,
           "percent": true
         }
       ],
       "specs": [
+        {
+          "id": "elemental-combat",
+          "name": "Elemental Combat",
+          "spent": 1,
+          "active": true,
+          "talents": [
+            {
+              "name": "Convection",
+              "rank": 1,
+              "description": "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 2%."
+            }
+          ]
+        },
         {
           "id": "enhancement",
           "name": "Enhancement",
@@ -3783,7 +3751,7 @@
           "name": "Banded Cloak of the Gorilla",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133758.jpg",
           "quality": "uncommon",
-          "ilvl": 29,
+          "ilvl": 0,
           "req": 24,
           "armorType": "cloth",
           "weaponType": null,
@@ -3805,7 +3773,7 @@
           "name": "Deathchill Armor",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132747.jpg",
           "quality": "rare",
-          "ilvl": 43,
+          "ilvl": 0,
           "req": 39,
           "armorType": "mail",
           "weaponType": null,
@@ -3830,7 +3798,7 @@
           "name": "Huntsman's Boots of the Eagle",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132541.jpg",
           "quality": "uncommon",
-          "ilvl": 40,
+          "ilvl": 0,
           "req": 35,
           "armorType": "leather",
           "weaponType": null,
@@ -3856,7 +3824,7 @@
           "name": "Scarlet Gauntlets",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132953.jpg",
           "quality": "rare",
-          "ilvl": 38,
+          "ilvl": 0,
           "req": 33,
           "armorType": "mail",
           "weaponType": null,
@@ -3878,7 +3846,7 @@
           "name": "Dokebi Hat",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133117.jpg",
           "quality": "uncommon",
-          "ilvl": 35,
+          "ilvl": 0,
           "req": 30,
           "armorType": "leather",
           "weaponType": null,
@@ -3901,7 +3869,7 @@
           "name": "Purified Ring",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
           "quality": "rare",
-          "ilvl": 44,
+          "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -3922,7 +3890,7 @@
           "name": "Defiler's Talisman",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133438.jpg",
           "quality": "rare",
-          "ilvl": 43,
+          "ilvl": 0,
           "req": 38,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -3942,7 +3910,7 @@
           "name": "Triprunner Dungarees",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg",
           "quality": "rare",
-          "ilvl": 37,
+          "ilvl": 0,
           "req": null,
           "armorType": "leather",
           "weaponType": null,
@@ -3969,7 +3937,7 @@
           "name": "Dragon's Blood Necklace",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
           "quality": "rare",
-          "ilvl": 44,
+          "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -3989,7 +3957,7 @@
           "name": "Polished Driftwood Icon",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/310733.jpg",
           "quality": "rare",
-          "ilvl": 25,
+          "ilvl": 0,
           "req": 20,
           "armorType": "totem",
           "weaponType": null,
@@ -4007,7 +3975,7 @@
           "name": "Band of Crimson Light",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133367.jpg",
           "quality": "rare",
-          "ilvl": 42,
+          "ilvl": 0,
           "req": 37,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -4024,19 +3992,19 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 274444,
-          "name": "Greater Insignia of the Horde",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133453.jpg",
-          "quality": "rare",
-          "ilvl": 1,
-          "req": null,
+          "itemId": 277844,
+          "name": "Mirage Mirror",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/458243.jpg",
+          "quality": "uncommon",
+          "ilvl": 0,
+          "req": 35,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
+          "effect": "Use: Increases movement speed by 25% for 10 sec. While out of combat in Desert areas, gain an additional 25% movement speed and become invisible. (10 Min Cooldown)",
           "enchant": null
         },
         {
@@ -4046,7 +4014,7 @@
           "name": "Rockshard Pauldrons",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135033.jpg",
           "quality": "rare",
-          "ilvl": 46,
+          "ilvl": 0,
           "req": 41,
           "armorType": "mail",
           "weaponType": null,
@@ -4070,7 +4038,7 @@
           "name": "Scarlet Belt",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132495.jpg",
           "quality": "rare",
-          "ilvl": 37,
+          "ilvl": 0,
           "req": 32,
           "armorType": "mail",
           "weaponType": null,
@@ -4092,7 +4060,7 @@
           "name": "Rage of the Storm",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133522.jpg",
           "quality": "rare",
-          "ilvl": 40,
+          "ilvl": 0,
           "req": null,
           "armorType": null,
           "weaponType": "mace",
@@ -4117,7 +4085,7 @@
           "name": "Scarlet Wristguards",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg",
           "quality": "rare",
-          "ilvl": 36,
+          "ilvl": 0,
           "req": 31,
           "armorType": "mail",
           "weaponType": null,
@@ -4171,7 +4139,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-11-28T18:56:03.448Z",
+    "fetchedAt": "2026-11-29T00:36:21.510Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
