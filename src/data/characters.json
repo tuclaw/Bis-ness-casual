@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-03T11:33:42.889Z",
+    "fetchedAt": "2026-12-04T07:54:18.946Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-restoration",
@@ -23,7 +23,7 @@
       "ilvl": null,
       "honorableKills": 136,
       "region": "us",
-      "updatedAt": "2026-12-03T06:51:27Z",
+      "updatedAt": "2026-12-04T04:43:02Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -637,15 +637,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_troll.jpg"
     },
     "renderFile": "characters/daz-dingomon.png",
-    "renderHash": "e9bbf59447e7",
+    "renderHash": "978ff3690ebb",
     "avatarFile": "characters/daz-dingomon-avatar.jpg",
-    "avatarHash": "82559041a68a"
+    "avatarHash": "80f868d9a1cf"
   },
   {
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-03T11:33:42.889Z",
+    "fetchedAt": "2026-12-04T07:54:18.946Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "mage-arcane",
@@ -665,7 +665,7 @@
       "ilvl": null,
       "honorableKills": 139,
       "region": "us",
-      "updatedAt": "2026-12-03T10:40:32Z",
+      "updatedAt": "2026-12-04T04:52:04Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -818,7 +818,7 @@
             {
               "name": "Arcane Blast",
               "rank": 1,
-              "description": "Blasts the target with energy, dealing 91 to 95 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+              "description": "Blasts the target with energy, dealing 86 to 93 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
             },
             {
               "name": "Arcane Meditation",
@@ -828,7 +828,7 @@
             {
               "name": "Arcane Wrath",
               "rank": 1,
-              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 253 to 270 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 262 to 273 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
             },
             {
               "name": "Presence of Mind",
@@ -1255,15 +1255,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_troll.jpg"
     },
     "renderFile": "characters/mrs-dingomon.png",
-    "renderHash": "305a743e975d",
+    "renderHash": "440664c0ba04",
     "avatarFile": "characters/mrs-dingomon-avatar.jpg",
-    "avatarHash": "4a15064188d3"
+    "avatarHash": "d16c3d3f6111"
   },
   {
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-03T11:33:42.889Z",
+    "fetchedAt": "2026-12-04T07:54:18.946Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1281,9 +1281,9 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 69,
+      "honorableKills": 73,
       "region": "us",
-      "updatedAt": "2026-12-03T06:31:21Z",
+      "updatedAt": "2026-12-04T06:24:07Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -1292,7 +1292,7 @@
         },
         {
           "key": "MANA",
-          "value": 2254,
+          "value": 2434,
           "percent": false
         },
         {
@@ -1312,7 +1312,7 @@
         },
         {
           "key": "INTELLECT",
-          "value": 98,
+          "value": 110,
           "percent": false
         },
         {
@@ -1322,7 +1322,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 3.2813997,
+          "value": 3.4013994,
           "percent": true
         },
         {
@@ -1372,7 +1372,7 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 87,
+          "value": 94,
           "percent": false
         },
         {
@@ -1382,7 +1382,7 @@
         },
         {
           "key": "DODGE",
-          "value": 17.521399,
+          "value": 17.6014,
           "percent": true
         },
         {
@@ -1853,13 +1853,13 @@
       "professions": [
         {
           "name": "Leatherworking",
-          "skill": 206,
-          "max": 225,
+          "skill": 216,
+          "max": 300,
           "primary": true
         },
         {
           "name": "Skinning",
-          "skill": 292,
+          "skill": 293,
           "max": 300,
           "primary": true
         },
@@ -1887,15 +1887,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "64b226ef4b48",
+    "renderHash": "710a2d0f14b4",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "b99614b80388"
+    "avatarHash": "027536560998"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-03T11:33:42.889Z",
+    "fetchedAt": "2026-12-04T07:54:18.946Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2341,7 +2341,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-03T11:33:42.889Z",
+    "fetchedAt": "2026-12-04T07:54:18.946Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2349,7 +2349,7 @@
     "character": {
       "name": "Spooky",
       "surname": "Guyy",
-      "level": 46,
+      "level": 48,
       "classId": "rogue",
       "className": "Rogue",
       "race": "Undead",
@@ -2359,13 +2359,13 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 114,
+      "honorableKills": 115,
       "region": "us",
-      "updatedAt": "2026-12-03T05:53:23Z",
+      "updatedAt": "2026-12-04T04:46:36Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 2946,
+          "value": 3100,
           "percent": false
         },
         {
@@ -2380,27 +2380,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 69,
+          "value": 82,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 178,
+          "value": 186,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 28,
+          "value": 29,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 154,
+          "value": 159,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 13.3616,
+          "value": 13.170001,
           "percent": true
         },
         {
@@ -2415,7 +2415,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 16,
+          "value": 96,
           "percent": false
         },
         {
@@ -2430,17 +2430,17 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 411,
+          "value": 470,
           "percent": false
         },
         {
           "key": "ATTACKSPEED",
-          "value": 1.7,
+          "value": 2.2,
           "percent": false
         },
         {
           "key": "ATTACKDPS",
-          "value": 59.357147,
+          "value": 68.756615,
           "percent": false
         },
         {
@@ -2455,17 +2455,17 @@
         },
         {
           "key": "ARMOR",
-          "value": 1081,
+          "value": 1177,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 16.5054,
+          "value": 16.3586,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 10.719999,
+          "value": 10.599999,
           "percent": true
         },
         {
@@ -2491,7 +2491,7 @@
         {
           "id": "combat",
           "name": "Combat",
-          "spent": 32,
+          "spent": 34,
           "active": true,
           "talents": [
             {
@@ -2561,8 +2561,8 @@
             },
             {
               "name": "Flash of Steel",
-              "rank": 2,
-              "description": "Increases the Energy generated by your Shank ability by 6 and reduces its cooldown by 0.8 sec."
+              "rank": 4,
+              "description": "Increases the Energy generated by your Shank ability by 12 and reduces its cooldown by 1.6 sec."
             },
             {
               "name": "Adrenaline Rush",
@@ -2616,7 +2616,11 @@
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": null
+          "enchant": {
+            "enchantId": 8486,
+            "name": "Forceful Heavy Armor Kit",
+            "label": "Enchanted: Attack Power +6 and Armor +24"
+          }
         },
         {
           "slot": "feet",
@@ -2638,7 +2642,11 @@
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": null
+          "enchant": {
+            "enchantId": 8486,
+            "name": "Forceful Heavy Armor Kit",
+            "label": "Enchanted: Attack Power +6 and Armor +24"
+          }
         },
         {
           "slot": "hands",
@@ -2660,7 +2668,11 @@
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": null
+          "enchant": {
+            "enchantId": 8486,
+            "name": "Forceful Heavy Armor Kit",
+            "label": "Enchanted: Attack Power +6 and Armor +24"
+          }
         },
         {
           "slot": "head",
@@ -2708,9 +2720,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 2820,
-          "name": "Nifty Stopwatch",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134376.jpg",
+          "itemId": 19120,
+          "name": "Rune of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -2720,7 +2732,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)",
+          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
@@ -2745,17 +2757,17 @@
           "speed": null,
           "effect": null,
           "enchant": {
-            "enchantId": 8483,
-            "name": "Forceful Medium Armor Kit",
-            "label": "Enchanted: Attack Power +4 and Armor +16"
+            "enchantId": 8486,
+            "name": "Forceful Heavy Armor Kit",
+            "label": "Enchanted: Attack Power +6 and Armor +24"
           }
         },
         {
           "slot": "neck",
           "armorySlot": "neck",
-          "itemId": 10824,
-          "name": "Amberglow Talisman",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133294.jpg",
+          "itemId": 19159,
+          "name": "Woven Ivy Necklace",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134196.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": null,
@@ -2763,9 +2775,9 @@
           "weaponType": null,
           "inventoryType": "NECK",
           "stats": {
-            "agi": 1,
-            "sta": 7,
-            "spi": 10
+            "agi": 9,
+            "str": 6,
+            "sta": 10
           },
           "dps": null,
           "speed": null,
@@ -2775,51 +2787,47 @@
         {
           "slot": "offhand",
           "armorySlot": "offhand",
-          "itemId": 17752,
-          "name": "Satyr's Lash",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135645.jpg",
+          "itemId": 10823,
+          "name": "Vanquisher's Sword",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 45,
+          "req": null,
           "armorType": null,
-          "weaponType": "dagger",
+          "weaponType": "sword",
           "inventoryType": "WEAPON",
           "stats": {
-            "agi": 5
+            "ap": 22
           },
-          "dps": 33.235294,
-          "speed": 1.7,
-          "effect": "Chance on hit: Sends a shadowy bolt at the enemy causing 55 to 85 Shadow damage.",
+          "dps": 30,
+          "speed": 2.2,
+          "effect": null,
           "enchant": {
-            "enchantId": 22,
-            "name": "Runecarving Test - Crippling Poison",
-            "label": "Crippling Poison"
+            "enchantId": 803,
+            "name": "Enchant Weapon - Fiery Weapon",
+            "label": "Enchanted: Fiery Weapon"
           }
         },
         {
           "slot": "ranged",
           "armorySlot": "ranged",
-          "itemId": 274084,
-          "name": "Quilboar Blaster",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135614.jpg",
-          "quality": "rare",
+          "itemId": 270106,
+          "name": "Vicious Throwing Stars",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135427.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
           "req": null,
           "armorType": null,
-          "weaponType": "gun",
-          "inventoryType": "RANGEDRIGHT",
+          "weaponType": "thrown",
+          "inventoryType": "THROWN",
           "stats": {
-            "agi": 4,
-            "spi": 4
+            "agi": 5,
+            "str": 5
           },
-          "dps": 18.571426,
-          "speed": 2.8,
+          "dps": 26.666666,
+          "speed": 1.8,
           "effect": null,
-          "enchant": {
-            "enchantId": 32,
-            "name": "Standard Scope",
-            "label": "Enchanted: Scope (+2 Damage)"
-          }
+          "enchant": null
         },
         {
           "slot": "finger",
@@ -2845,9 +2853,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 276895,
-          "name": "Transformative Cocoon",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237431.jpg",
+          "itemId": 17774,
+          "name": "Mark of the Chosen",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -2857,7 +2865,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Absorb up to 260 to 300 damage and Stun yourself for 5 sec. When the Stun expires, gain 60% increased movement speed for 8 sec. (5 Min Cooldown)",
+          "effect": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min.",
           "enchant": null
         },
         {
@@ -2908,26 +2916,20 @@
         {
           "slot": "mainhand",
           "armorySlot": "weapon",
-          "itemId": 10823,
-          "name": "Vanquisher's Sword",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
+          "itemId": 17705,
+          "name": "Thrash Blade",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135346.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": null,
           "armorType": null,
           "weaponType": "sword",
           "inventoryType": "WEAPON",
-          "stats": {
-            "ap": 22
-          },
-          "dps": 30,
-          "speed": 2.2,
-          "effect": null,
-          "enchant": {
-            "enchantId": 803,
-            "name": "Enchant Weapon - Fiery Weapon",
-            "label": "Enchanted: Fiery Weapon"
-          }
+          "stats": {},
+          "dps": 35.185184,
+          "speed": 2.7,
+          "effect": "Chance on hit: Grants an extra attack on your next swing.",
+          "enchant": null
         },
         {
           "slot": "wrist",
@@ -2990,15 +2992,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "0e121daa3c15",
+    "renderHash": "8a1d2a1ba823",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "830ebacc6b80"
+    "avatarHash": "844371c5848e"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-03T11:33:42.889Z",
+    "fetchedAt": "2026-12-04T07:54:18.946Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3608,15 +3610,15 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-03T11:33:42.889Z",
+    "fetchedAt": "2026-12-04T07:54:18.946Z",
     "source": "armory-snapshot",
-    "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
+    "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
     "offSpec": "shaman-restoration",
     "character": {
       "name": "Sleepy",
       "surname": "Sleepyy",
-      "level": 48,
+      "level": 50,
       "classId": "shaman",
       "className": "Shaman",
       "race": "Windshaper Skyborne",
@@ -3628,16 +3630,16 @@
       "ilvl": null,
       "honorableKills": 1524,
       "region": "us",
-      "updatedAt": "2026-12-03T05:53:06Z",
+      "updatedAt": "2026-12-04T04:45:37Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3379,
+          "value": 2405,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2572,
+          "value": 3300,
           "percent": false
         },
         {
@@ -3647,27 +3649,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 92,
+          "value": 101,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 86,
+          "value": 74,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 110,
+          "value": 155,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 181,
+          "value": 120,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 10.6578,
+          "value": 11.36,
           "percent": true
         },
         {
@@ -3682,7 +3684,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 40,
+          "value": 0,
           "percent": false
         },
         {
@@ -3697,7 +3699,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 919,
+          "value": 451,
           "percent": false
         },
         {
@@ -3707,45 +3709,68 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 102.95235,
+          "value": 79.56191,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 60,
+          "value": 119,
           "percent": false
         },
         {
           "key": "MANAREGEN",
-          "value": 110,
+          "value": 131,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 3295,
+          "value": 1410,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 13.0178,
+          "value": 5.9000006,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 4.96,
+          "value": 4.76,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.96,
+          "value": 4.76,
           "percent": true
         }
       ],
       "specs": [
         {
+          "id": "elemental-combat",
+          "name": "Elemental Combat",
+          "spent": 10,
+          "active": true,
+          "talents": [
+            {
+              "name": "Concussion",
+              "rank": 5,
+              "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 5%."
+            },
+            {
+              "name": "Elemental Devastation",
+              "rank": 3,
+              "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 9% for 10 sec."
+            },
+            {
+              "name": "Reverberation",
+              "rank": 2,
+              "description": "Reduces the cooldown of your Shock spells by 0.4 sec."
+            }
+          ]
+        },
+        {
           "id": "enhancement",
           "name": "Enhancement",
-          "spent": 28,
+          "spent": 31,
           "active": true,
           "talents": [
             {
@@ -3755,8 +3780,8 @@
             },
             {
               "name": "Ancestral Knowledge",
-              "rank": 2,
-              "description": "Increases your Intellect by 4%."
+              "rank": 3,
+              "description": "Increases your Intellect by 6%."
             },
             {
               "name": "Mental Dexterity",
@@ -3765,23 +3790,13 @@
             },
             {
               "name": "Elemental Weapons",
-              "rank": 1,
-              "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 7%, your Windfury Weapon effect by 13% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 5%."
+              "rank": 3,
+              "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 20%, your Windfury Weapon effect by 40% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 15%."
             },
             {
               "name": "Shamanistic Focus",
               "rank": 1,
               "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%."
-            },
-            {
-              "name": "Anticipation",
-              "rank": 3,
-              "description": "Increases your chance to dodge by an additional 6%."
-            },
-            {
-              "name": "Toughness",
-              "rank": 2,
-              "description": "Increases your Stamina by 4%."
             },
             {
               "name": "Flurry",
@@ -3815,36 +3830,13 @@
             },
             {
               "name": "Maelstrom Weapon",
-              "rank": 1,
-              "description": "When you deal damage with a melee attack, you have a 18% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec."
-            }
-          ]
-        },
-        {
-          "id": "restoration",
-          "name": "Restoration",
-          "spent": 11,
-          "active": true,
-          "talents": [
-            {
-              "name": "Tidal Focus",
               "rank": 5,
-              "description": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%."
+              "description": "When you deal damage with a melee attack, you have a 53% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec."
             },
             {
-              "name": "Mindfulness",
-              "rank": 3,
-              "description": "Allows 50% of your Mana regeneration to continue while casting."
-            },
-            {
-              "name": "Improved Reincarnation",
-              "rank": 2,
-              "description": "Reduces the cooldown of your Reincarnation spell by 20 min, increases your maximum health by 4%, and increases the amount of health and Mana you reincarnate with by an additional 20%."
-            },
-            {
-              "name": "Water Shield",
+              "name": "Rage of the Farseer",
               "rank": 1,
-              "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time."
+              "description": "Increases your attack speed by 30% for 25 sec."
             }
           ]
         }
@@ -3875,20 +3867,22 @@
         {
           "slot": "chest",
           "armorySlot": "chest",
-          "itemId": 274639,
-          "name": "Sacrificial Chain Vest",
+          "itemId": 10764,
+          "name": "Deathchill Armor",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132747.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 42,
+          "req": 39,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "CHEST",
           "stats": {
-            "int": 6,
-            "ap": 34,
-            "spi": 16,
-            "armor": 284
+            "int": 9,
+            "sta": 3,
+            "sd": 7,
+            "heal": 20,
+            "spi": 15,
+            "armor": 266
           },
           "dps": null,
           "speed": null,
@@ -3898,24 +3892,28 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 14438,
-          "name": "Venomshroud Boots",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132543.jpg",
+          "itemId": 9885,
+          "name": "Huntsman's Boots of the Eagle",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132541.jpg",
           "quality": "uncommon",
           "ilvl": 0,
-          "req": 43,
-          "armorType": "cloth",
+          "req": 35,
+          "armorType": "leather",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "int": 5,
-            "sta": 13,
-            "armor": 43
+            "int": 8,
+            "sta": 8,
+            "armor": 76
           },
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": null
+          "enchant": {
+            "enchantId": 66,
+            "name": "Enchant Boots - Minor Stamina",
+            "label": "Enchanted: Stamina +3"
+          }
         },
         {
           "slot": "hands",
@@ -3942,20 +3940,21 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 274644,
-          "name": "Undying Headdress",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133119.jpg",
+          "itemId": 17740,
+          "name": "Soothsayer's Headdress",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133101.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 43,
-          "armorType": "mail",
+          "req": 47,
+          "armorType": "leather",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "int": 8,
-            "sta": 17,
-            "ap": 26,
-            "armor": 235
+            "int": 15,
+            "sta": 7,
+            "sp": 23,
+            "spi": 8,
+            "armor": 122
           },
           "dps": null,
           "speed": null,
@@ -3965,18 +3964,19 @@
         {
           "slot": "finger",
           "armorySlot": "finger1",
-          "itemId": 9533,
-          "name": "Masons Fraternity Ring",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
-          "quality": "rare",
+          "itemId": 11975,
+          "name": "Topaz Ring of the Elder",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
-          "req": null,
+          "req": 44,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "FINGER",
           "stats": {
-            "agi": 14,
-            "sta": 5
+            "int": 9,
+            "sp": 4,
+            "spi": 5
           },
           "dps": null,
           "speed": null,
@@ -3986,38 +3986,39 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 21116,
-          "name": "Defiler's Talisman",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133438.jpg",
-          "quality": "rare",
+          "itemId": 270225,
+          "name": "Jewel of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
-          "req": 38,
+          "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
-          "stats": {
-            "sta": 8
-          },
+          "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Absorbs 353 to 431 physical damage.  Lasts 15 sec. (3 Min Cooldown)",
+          "effect": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
           "slot": "legs",
           "armorySlot": "leg",
-          "itemId": 15607,
-          "name": "Ancient Legguards of Stamina",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg",
-          "quality": "uncommon",
+          "itemId": 9474,
+          "name": "Jinxed Hoodoo Kilt",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134585.jpg",
+          "quality": "rare",
           "ilvl": 0,
-          "req": 39,
-          "armorType": "mail",
+          "req": 44,
+          "armorType": "leather",
           "weaponType": null,
           "inventoryType": "LEGS",
           "stats": {
-            "sta": 18,
-            "armor": 214
+            "int": 10,
+            "sd": 8,
+            "heal": 24,
+            "spi": 19,
+            "armor": 126
           },
           "dps": null,
           "speed": null,
@@ -4027,9 +4028,9 @@
         {
           "slot": "neck",
           "armorySlot": "neck",
-          "itemId": 10711,
-          "name": "Dragon's Blood Necklace",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
+          "itemId": 19159,
+          "name": "Woven Ivy Necklace",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134196.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": null,
@@ -4037,29 +4038,9 @@
           "weaponType": null,
           "inventoryType": "NECK",
           "stats": {
-            "sta": 12
-          },
-          "dps": null,
-          "speed": null,
-          "effect": null,
-          "enchant": null
-        },
-        {
-          "slot": "offhand",
-          "armorySlot": "offhand",
-          "itemId": 14916,
-          "name": "Jade Deflector of the Monkey",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134967.jpg",
-          "quality": "uncommon",
-          "ilvl": 0,
-          "req": 48,
-          "armorType": "shield",
-          "weaponType": null,
-          "inventoryType": "SHIELD",
-          "stats": {
             "agi": 9,
-            "sta": 9,
-            "armor": 1635
+            "str": 6,
+            "sta": 10
           },
           "dps": null,
           "speed": null,
@@ -4087,9 +4068,9 @@
         {
           "slot": "finger",
           "armorySlot": "finger2",
-          "itemId": 275043,
-          "name": "Bloodmaster's Ring",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133367.jpg",
+          "itemId": 270081,
+          "name": "Purified Ring",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": null,
@@ -4097,9 +4078,8 @@
           "weaponType": null,
           "inventoryType": "FINGER",
           "stats": {
-            "int": 6,
-            "sta": 7,
-            "sp": 9
+            "int": 12,
+            "sp": 5
           },
           "dps": null,
           "speed": null,
@@ -4109,10 +4089,10 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 274444,
-          "name": "Greater Insignia of the Horde",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133453.jpg",
-          "quality": "rare",
+          "itemId": 19120,
+          "name": "Rune of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
@@ -4121,7 +4101,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
+          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
@@ -4175,23 +4155,23 @@
         {
           "slot": "mainhand",
           "armorySlot": "weapon",
-          "itemId": 17943,
-          "name": "Fist of Stone",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133054.jpg",
+          "itemId": 17730,
+          "name": "Gatorbite Axe",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132395.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": 48,
           "armorType": null,
-          "weaponType": "mace",
-          "inventoryType": "WEAPONMAINHAND",
+          "weaponType": "axe",
+          "inventoryType": "TWOHWEAPON",
           "stats": {},
-          "dps": 35.277775,
-          "speed": 1.8,
-          "effect": "Equip: Chance on hit to restore 32 mana. Restores 3 times as much if attacking an Earth Elemental, Golem, or Titan-forged enemy.\r\n",
+          "dps": 45.78125,
+          "speed": 3.2,
+          "effect": "Chance on hit: Wounds the target causing them to bleed for 210 damage over 7 sec.",
           "enchant": {
-            "enchantId": 683,
-            "name": null,
-            "label": "Rockbiter 6"
+            "enchantId": 8217,
+            "name": "Enchant Weapon - Revelation",
+            "label": "Enchanted: Revelation"
           }
         },
         {
@@ -4220,7 +4200,7 @@
       "professions": [
         {
           "name": "Enchanting",
-          "skill": 161,
+          "skill": 162,
           "max": 225,
           "primary": true
         },
@@ -4248,15 +4228,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "ac229b1526ff",
+    "renderHash": "feb66b1b8215",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "522a7253fd9f"
+    "avatarHash": "80398bfceb1f"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-03T11:33:42.889Z",
+    "fetchedAt": "2026-12-04T07:54:18.946Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
