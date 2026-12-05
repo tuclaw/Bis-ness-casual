@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-05T17:12:39.704Z",
+    "fetchedAt": "2026-12-05T23:15:13.452Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -23,7 +23,7 @@
       "ilvl": null,
       "honorableKills": 137,
       "region": "us",
-      "updatedAt": "2026-12-05T10:52:08Z",
+      "updatedAt": "2026-12-05T19:15:07Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -122,7 +122,7 @@
         },
         {
           "key": "DODGE",
-          "value": 4.0696,
+          "value": 4.1096,
           "percent": true
         },
         {
@@ -132,7 +132,7 @@
         },
         {
           "key": "BLOCK",
-          "value": 4.48,
+          "value": 4.52,
           "percent": true
         }
       ],
@@ -655,7 +655,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-05T17:12:39.704Z",
+    "fetchedAt": "2026-12-05T23:15:13.452Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -675,7 +675,7 @@
       "ilvl": null,
       "honorableKills": 140,
       "region": "us",
-      "updatedAt": "2026-12-05T10:52:10Z",
+      "updatedAt": "2026-12-05T19:15:02Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -774,7 +774,7 @@
         },
         {
           "key": "DODGE",
-          "value": 4.8051004,
+          "value": 4.8451004,
           "percent": true
         },
         {
@@ -828,7 +828,7 @@
             {
               "name": "Arcane Blast",
               "rank": 1,
-              "description": "Blasts the target with energy, dealing 91 to 100 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+              "description": "Blasts the target with energy, dealing 94 to 96 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
             },
             {
               "name": "Arcane Meditation",
@@ -838,7 +838,7 @@
             {
               "name": "Arcane Wrath",
               "rank": 1,
-              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 256 to 300 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 268 to 285 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
             },
             {
               "name": "Presence of Mind",
@@ -1249,7 +1249,7 @@
         },
         {
           "name": "Herbalism",
-          "skill": 225,
+          "skill": 226,
           "max": 300,
           "primary": true
         },
@@ -1285,7 +1285,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-05T17:12:39.704Z",
+    "fetchedAt": "2026-12-05T23:15:13.452Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1924,7 +1924,7 @@
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-05T17:12:39.704Z",
+    "fetchedAt": "2026-12-05T23:15:13.452Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2370,7 +2370,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-05T17:12:39.704Z",
+    "fetchedAt": "2026-12-05T23:15:13.452Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2388,9 +2388,9 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 121,
+      "honorableKills": 123,
       "region": "us",
-      "updatedAt": "2026-12-05T14:56:23Z",
+      "updatedAt": "2026-12-05T19:39:01Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -2429,7 +2429,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 13.29,
+          "value": 13.330001,
           "percent": true
         },
         {
@@ -2459,7 +2459,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 456,
+          "value": 470,
           "percent": false
         },
         {
@@ -2469,7 +2469,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 67.756615,
+          "value": 68.756615,
           "percent": false
         },
         {
@@ -2489,12 +2489,12 @@
         },
         {
           "key": "DODGE",
-          "value": 16.5186,
+          "value": 16.6386,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 10.76,
+          "value": 10.879999,
           "percent": true
         },
         {
@@ -2749,9 +2749,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 276895,
-          "name": "Transformative Cocoon",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237431.jpg",
+          "itemId": 19120,
+          "name": "Rune of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -2761,7 +2761,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Absorb up to 260 to 300 damage and Stun yourself for 5 sec. When the Stun expires, gain 60% increased movement speed for 8 sec. (5 Min Cooldown)",
+          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
@@ -2958,7 +2958,11 @@
           "dps": 35.185184,
           "speed": 2.7,
           "effect": "Chance on hit: Grants an extra attack on your next swing.",
-          "enchant": null
+          "enchant": {
+            "enchantId": 325,
+            "name": "Instant Poison III",
+            "label": "Instant Poison III (30"
+          }
         },
         {
           "slot": "wrist",
@@ -3029,7 +3033,7 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-05T17:12:39.704Z",
+    "fetchedAt": "2026-12-05T23:15:13.452Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3639,7 +3643,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-05T17:12:39.704Z",
+    "fetchedAt": "2026-12-05T23:15:13.452Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3659,7 +3663,7 @@
       "ilvl": null,
       "honorableKills": 1527,
       "region": "us",
-      "updatedAt": "2026-12-05T16:41:01Z",
+      "updatedAt": "2026-12-05T20:24:53Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -3678,7 +3682,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 90,
+          "value": 95,
           "percent": false
         },
         {
@@ -3698,7 +3702,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 11.554199,
+          "value": 13.1542,
           "percent": true
         },
         {
@@ -3728,7 +3732,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 457,
+          "value": 467,
           "percent": false
         },
         {
@@ -3738,7 +3742,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 79.99909,
+          "value": 77.59069,
           "percent": false
         },
         {
@@ -3758,17 +3762,17 @@
         },
         {
           "key": "DODGE",
-          "value": 6.0941997,
+          "value": 6.1341996,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 4.8,
+          "value": 4.84,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.8,
+          "value": 4.84,
           "percent": true
         }
       ],
@@ -3865,7 +3869,7 @@
             {
               "name": "Maelstrom Weapon",
               "rank": 5,
-              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 53% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec."
+              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 62% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec."
             },
             {
               "name": "Rage of the Farseer",
@@ -4190,19 +4194,21 @@
         {
           "slot": "mainhand",
           "armorySlot": "weapon",
-          "itemId": 17730,
-          "name": "Gatorbite Axe",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132395.jpg",
+          "itemId": 9413,
+          "name": "The Rockpounder",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133049.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 48,
+          "req": 44,
           "armorType": null,
-          "weaponType": "axe",
+          "weaponType": "mace",
           "inventoryType": "TWOHWEAPON",
-          "stats": {},
-          "dps": 45.78125,
-          "speed": 3.2,
-          "effect": "Chance on hit: Wounds the target causing them to bleed for 210 damage over 7 sec.",
+          "stats": {
+            "str": 5
+          },
+          "dps": 42.702698,
+          "speed": 3.7,
+          "effect": null,
           "enchant": {
             "enchantId": 8217,
             "name": "Enchant Weapon - Revelation",
@@ -4271,7 +4277,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-05T17:12:39.704Z",
+    "fetchedAt": "2026-12-05T23:15:13.452Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
