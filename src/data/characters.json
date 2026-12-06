@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-05T23:15:13.452Z",
+    "fetchedAt": "2026-12-06T03:58:56.646Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -23,16 +23,16 @@
       "ilvl": null,
       "honorableKills": 137,
       "region": "us",
-      "updatedAt": "2026-12-05T19:15:07Z",
+      "updatedAt": "2026-12-06T02:31:20Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 2029,
+          "value": 2166,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2672,
+          "value": 2597,
           "percent": false
         },
         {
@@ -47,22 +47,22 @@
         },
         {
           "key": "AGILITY",
-          "value": 42,
+          "value": 49,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 126,
+          "value": 121,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 108,
+          "value": 117,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 4.2696,
+          "value": 4.7912,
           "percent": true
         },
         {
@@ -107,22 +107,22 @@
         },
         {
           "key": "SPELLPOWER",
-          "value": 125,
+          "value": 124,
           "percent": false
         },
         {
           "key": "MANAREGEN",
-          "value": 114,
+          "value": 122,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1581,
+          "value": 1603,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 4.1096,
+          "value": 4.6312003,
           "percent": true
         },
         {
@@ -132,7 +132,7 @@
         },
         {
           "key": "BLOCK",
-          "value": 4.52,
+          "value": 4.56,
           "percent": true
         }
       ],
@@ -219,7 +219,7 @@
             {
               "name": "Riptide",
               "rank": 1,
-              "description": "Heals a friendly target for 646 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%."
+              "description": "Heals a friendly target for 652 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%."
             }
           ]
         }
@@ -325,7 +325,11 @@
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": null
+          "enchant": {
+            "enchantId": 1887,
+            "name": "Enchant Gloves - Agility",
+            "label": "Enchanted: Agility +7"
+          }
         },
         {
           "slot": "head",
@@ -394,19 +398,22 @@
         {
           "slot": "legs",
           "armorySlot": "leg",
-          "itemId": 7062,
-          "name": "Crimson Silk Pantaloons",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg",
-          "quality": "uncommon",
+          "itemId": 9407,
+          "name": "Stoneweaver Leggings",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134581.jpg",
+          "quality": "rare",
           "ilvl": 0,
-          "req": 34,
+          "req": 37,
           "armorType": "cloth",
           "weaponType": null,
           "inventoryType": "LEGS",
           "stats": {
-            "int": 13,
-            "sp": 8,
-            "armor": 45
+            "int": 8,
+            "sta": 9,
+            "sd": 7,
+            "heal": 20,
+            "spi": 12,
+            "armor": 53
           },
           "dps": null,
           "speed": null,
@@ -613,14 +620,14 @@
       "professions": [
         {
           "name": "Skinning",
-          "skill": 267,
+          "skill": 268,
           "max": 300,
           "primary": true
         },
         {
           "name": "Enchanting",
-          "skill": 225,
-          "max": 225,
+          "skill": 250,
+          "max": 300,
           "primary": true
         },
         {
@@ -647,15 +654,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_troll.jpg"
     },
     "renderFile": "characters/daz-dingomon.png",
-    "renderHash": "a7e175730db9",
+    "renderHash": "02c94deee2fb",
     "avatarFile": "characters/daz-dingomon-avatar.jpg",
-    "avatarHash": "3e033536c378"
+    "avatarHash": "2b50b819f138"
   },
   {
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-05T23:15:13.452Z",
+    "fetchedAt": "2026-12-06T03:58:56.646Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -675,7 +682,7 @@
       "ilvl": null,
       "honorableKills": 140,
       "region": "us",
-      "updatedAt": "2026-12-05T19:15:02Z",
+      "updatedAt": "2026-12-06T02:31:21Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -714,7 +721,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 7.4451,
+          "value": 7.4851007,
           "percent": true
         },
         {
@@ -774,7 +781,7 @@
         },
         {
           "key": "DODGE",
-          "value": 4.8451004,
+          "value": 4.9251003,
           "percent": true
         },
         {
@@ -828,7 +835,7 @@
             {
               "name": "Arcane Blast",
               "rank": 1,
-              "description": "Blasts the target with energy, dealing 94 to 96 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+              "description": "Blasts the target with energy, dealing 98 to 98 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
             },
             {
               "name": "Arcane Meditation",
@@ -838,7 +845,7 @@
             {
               "name": "Arcane Wrath",
               "rank": 1,
-              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 268 to 285 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 263 to 301 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
             },
             {
               "name": "Presence of Mind",
@@ -1086,22 +1093,21 @@
         {
           "slot": "ranged",
           "armorySlot": "ranged",
-          "itemId": 10766,
-          "name": "Plaguerot Sprig",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135465.jpg",
+          "itemId": 274425,
+          "name": "White Obsidian Wand",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135469.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 37,
+          "req": 39,
           "armorType": null,
           "weaponType": "wand",
           "inventoryType": "RANGEDRIGHT",
           "stats": {
-            "sp": 6,
-            "shadowRes": 5
+            "sp": 6
           },
-          "dps": 39.375,
-          "speed": 1.6,
-          "effect": null,
+          "dps": 41.47059,
+          "speed": 1.7,
+          "effect": "Equip: Chance on hit to reduce the mana cost of your next spell cast within 10 sec by 24.",
           "enchant": null
         },
         {
@@ -1210,11 +1216,7 @@
           "dps": 25.735294,
           "speed": 3.4,
           "effect": null,
-          "enchant": {
-            "enchantId": 8711,
-            "name": "Scroll of Imbue Accuracy",
-            "label": "Accuracy"
-          }
+          "enchant": null
         },
         {
           "slot": "wrist",
@@ -1277,15 +1279,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_troll.jpg"
     },
     "renderFile": "characters/mrs-dingomon.png",
-    "renderHash": "f919a5bb23ba",
+    "renderHash": "7b174c823b7b",
     "avatarFile": "characters/mrs-dingomon-avatar.jpg",
-    "avatarHash": "108f55ae0fd2"
+    "avatarHash": "11f426af389a"
   },
   {
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-05T23:15:13.452Z",
+    "fetchedAt": "2026-12-06T03:58:56.646Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1305,7 +1307,7 @@
       "ilvl": null,
       "honorableKills": 73,
       "region": "us",
-      "updatedAt": "2026-12-05T08:56:36Z",
+      "updatedAt": "2026-12-06T01:39:43Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -1888,7 +1890,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 294,
+          "skill": 295,
           "max": 300,
           "primary": true
         },
@@ -1916,15 +1918,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "49320a8aebde",
+    "renderHash": "79cbe05aa172",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "9801a0a365b3"
+    "avatarHash": "0a68240cd1ed"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-05T23:15:13.452Z",
+    "fetchedAt": "2026-12-06T03:58:56.646Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2370,7 +2372,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-05T23:15:13.452Z",
+    "fetchedAt": "2026-12-06T03:58:56.646Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2390,7 +2392,7 @@
       "ilvl": null,
       "honorableKills": 123,
       "region": "us",
-      "updatedAt": "2026-12-05T19:39:01Z",
+      "updatedAt": "2026-12-06T02:27:22Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -2749,9 +2751,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 19120,
-          "name": "Rune of the Guard Captain",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
+          "itemId": 276895,
+          "name": "Transformative Cocoon",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237431.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -2761,7 +2763,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
+          "effect": "Use: Absorb up to 260 to 300 damage and Stun yourself for 5 sec. When the Stun expires, gain 60% increased movement speed for 8 sec. (5 Min Cooldown)",
           "enchant": null
         },
         {
@@ -2882,9 +2884,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 17774,
-          "name": "Mark of the Chosen",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
+          "itemId": 19120,
+          "name": "Rune of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -2894,7 +2896,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min.",
+          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
@@ -2961,7 +2963,7 @@
           "enchant": {
             "enchantId": 325,
             "name": "Instant Poison III",
-            "label": "Instant Poison III (30"
+            "label": "Instant Poison III (68"
           }
         },
         {
@@ -3025,15 +3027,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "6a5a67c3a54b",
+    "renderHash": "d9b52682414b",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "289fafb68085"
+    "avatarHash": "cee30b0ffdbe"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-05T23:15:13.452Z",
+    "fetchedAt": "2026-12-06T03:58:56.646Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3643,7 +3645,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-05T23:15:13.452Z",
+    "fetchedAt": "2026-12-06T03:58:56.646Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3663,7 +3665,7 @@
       "ilvl": null,
       "honorableKills": 1527,
       "region": "us",
-      "updatedAt": "2026-12-05T20:24:53Z",
+      "updatedAt": "2026-12-06T03:58:12Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -3702,7 +3704,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 13.1542,
+          "value": 13.434198,
           "percent": true
         },
         {
@@ -3762,17 +3764,17 @@
         },
         {
           "key": "DODGE",
-          "value": 6.1341996,
+          "value": 6.1741996,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 4.84,
+          "value": 4.88,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.84,
+          "value": 4.88,
           "percent": true
         }
       ],
@@ -4269,15 +4271,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "d6bb45f499f8",
+    "renderHash": "ede1fb190938",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "0bf5b587e0be"
+    "avatarHash": "49b9d1dcda80"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-05T23:15:13.452Z",
+    "fetchedAt": "2026-12-06T03:58:56.646Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
