@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-06T21:51:34.976Z",
+    "fetchedAt": "2026-12-07T03:28:50.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -662,7 +662,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-06T21:51:34.976Z",
+    "fetchedAt": "2026-12-07T03:28:50.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1288,7 +1288,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-06T21:51:34.976Z",
+    "fetchedAt": "2026-12-07T03:28:50.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1296,7 +1296,7 @@
     "character": {
       "name": "Ffsparky",
       "surname": "Jr",
-      "level": 51,
+      "level": 52,
       "classId": "druid",
       "className": "Druid",
       "race": "Windshaper Skyborne",
@@ -1308,16 +1308,16 @@
       "ilvl": null,
       "honorableKills": 74,
       "region": "us",
-      "updatedAt": "2026-12-06T20:12:05Z",
+      "updatedAt": "2026-12-07T00:22:28Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3409,
+          "value": 3466,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2479,
+          "value": 2539,
           "percent": false
         },
         {
@@ -1327,27 +1327,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 75,
+          "value": 76,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 132,
+          "value": 133,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 112,
+          "value": 114,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 174,
+          "value": 175,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 3.3551998,
+          "value": 3.0941007,
           "percent": true
         },
         {
@@ -1377,7 +1377,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 168,
+          "value": 170,
           "percent": false
         },
         {
@@ -1387,7 +1387,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 57.778576,
+          "value": 59.063053,
           "percent": false
         },
         {
@@ -1397,17 +1397,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 95,
+          "value": 96,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1070,
+          "value": 1072,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 22.6352,
+          "value": 22.3741,
           "percent": true
         },
         {
@@ -1498,7 +1498,7 @@
         {
           "id": "restoration",
           "name": "Restoration",
-          "spent": 12,
+          "spent": 13,
           "active": true,
           "talents": [
             {
@@ -1513,8 +1513,8 @@
             },
             {
               "name": "Naturalist",
-              "rank": 1,
-              "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.1 sec and increases all damage you deal by 2%."
+              "rank": 2,
+              "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.2 sec and increases all damage you deal by 4%."
             },
             {
               "name": "Natural Shapeshifter",
@@ -1856,7 +1856,7 @@
           "stats": {},
           "dps": 43.52941,
           "speed": 3.4,
-          "effect": "Chance on hit: Deal 299 Physical damage and stun for1.5 sec. Trolls take 2 times as much damage and stun duration.",
+          "effect": "Chance on hit: Deal 305 Physical damage and stun for1.5 sec. Trolls take 2 times as much damage and stun duration.",
           "enchant": null
         },
         {
@@ -1919,15 +1919,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "9157da447c51",
+    "renderHash": "fd847f43fb7c",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "e3c1c0f829a1"
+    "avatarHash": "0a68240cd1ed"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-06T21:51:34.976Z",
+    "fetchedAt": "2026-12-07T03:28:50.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2373,7 +2373,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-06T21:51:34.976Z",
+    "fetchedAt": "2026-12-07T03:28:50.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -3037,7 +3037,7 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-06T21:51:34.976Z",
+    "fetchedAt": "2026-12-07T03:28:50.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3647,7 +3647,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-06T21:51:34.976Z",
+    "fetchedAt": "2026-12-07T03:28:50.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3665,9 +3665,9 @@
       "rulesetId": 1,
       "guild": null,
       "ilvl": null,
-      "honorableKills": 1527,
+      "honorableKills": 1528,
       "region": "us",
-      "updatedAt": "2026-12-06T11:46:58Z",
+      "updatedAt": "2026-12-07T00:55:14Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -4273,15 +4273,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "2f66b86332bf",
+    "renderHash": "bd031193624b",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "3f65a8327087"
+    "avatarHash": "08d99d322008"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-06T21:51:34.976Z",
+    "fetchedAt": "2026-12-07T03:28:50.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
