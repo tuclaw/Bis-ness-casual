@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-08T16:41:57.197Z",
+    "fetchedAt": "2026-12-09T02:36:31.958Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -674,7 +674,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-08T16:41:57.197Z",
+    "fetchedAt": "2026-12-09T02:36:31.958Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1300,7 +1300,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-08T16:41:57.197Z",
+    "fetchedAt": "2026-12-09T02:36:31.958Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1308,7 +1308,7 @@
     "character": {
       "name": "Ffsparky",
       "surname": "Jr",
-      "level": 53,
+      "level": 54,
       "classId": "druid",
       "className": "Druid",
       "race": "Windshaper Skyborne",
@@ -1320,16 +1320,16 @@
       "ilvl": null,
       "honorableKills": 77,
       "region": "us",
-      "updatedAt": "2026-12-08T08:02:51Z",
+      "updatedAt": "2026-12-09T02:25:48Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3659,
+          "value": 3718,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2734,
+          "value": 2779,
           "percent": false
         },
         {
@@ -1339,7 +1339,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 85,
+          "value": 86,
           "percent": false
         },
         {
@@ -1349,17 +1349,17 @@
         },
         {
           "key": "INTELLECT",
-          "value": 126,
+          "value": 128,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 185,
+          "value": 186,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 2.7201002,
+          "value": 2.5601,
           "percent": true
         },
         {
@@ -1389,7 +1389,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 168,
+          "value": 170,
           "percent": false
         },
         {
@@ -1399,7 +1399,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 60.044403,
+          "value": 60.198875,
           "percent": false
         },
         {
@@ -1409,7 +1409,7 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 98,
+          "value": 99,
           "percent": false
         },
         {
@@ -1419,7 +1419,7 @@
         },
         {
           "key": "DODGE",
-          "value": 22.320099,
+          "value": 22.240099,
           "percent": true
         },
         {
@@ -1510,7 +1510,7 @@
         {
           "id": "restoration",
           "name": "Restoration",
-          "spent": 14,
+          "spent": 15,
           "active": true,
           "talents": [
             {
@@ -1530,8 +1530,8 @@
             },
             {
               "name": "Natural Shapeshifter",
-              "rank": 2,
-              "description": "Reduces the mana cost of all shapeshifting by 20%."
+              "rank": 3,
+              "description": "Reduces the mana cost of all shapeshifting by 30%."
             },
             {
               "name": "Bloom",
@@ -1925,8 +1925,8 @@
         },
         {
           "name": "First Aid",
-          "skill": 215,
-          "max": 225,
+          "skill": 260,
+          "max": 300,
           "primary": false
         }
       ],
@@ -1935,15 +1935,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "7aeb6654330b",
+    "renderHash": "76e62f56ded8",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "0f51675dbe56"
+    "avatarHash": "75de3347c548"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-08T16:41:57.197Z",
+    "fetchedAt": "2026-12-09T02:36:31.958Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2389,7 +2389,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-08T16:41:57.197Z",
+    "fetchedAt": "2026-12-09T02:36:31.958Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2409,7 +2409,7 @@
       "ilvl": null,
       "honorableKills": 135,
       "region": "us",
-      "updatedAt": "2026-12-08T14:08:03Z",
+      "updatedAt": "2026-12-08T21:45:36Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -2981,7 +2981,11 @@
           "dps": 35.185184,
           "speed": 2.7,
           "effect": "Chance on hit: Grants an extra attack on your next swing.",
-          "enchant": null
+          "enchant": {
+            "enchantId": 623,
+            "name": "Instant Poison IV",
+            "label": "Instant Poison IV (118"
+          }
         },
         {
           "slot": "wrist",
@@ -3044,15 +3048,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "d7ff3e16f3aa",
+    "renderHash": "1ae982189e3e",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "d705208e6421"
+    "avatarHash": "01f19772bf7c"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-08T16:41:57.197Z",
+    "fetchedAt": "2026-12-09T02:36:31.958Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3662,7 +3666,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-08T16:41:57.197Z",
+    "fetchedAt": "2026-12-09T02:36:31.958Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3670,7 +3674,7 @@
     "character": {
       "name": "Sleepy",
       "surname": "Sleepyy",
-      "level": 53,
+      "level": 54,
       "classId": "shaman",
       "className": "Shaman",
       "race": "Windshaper Skyborne",
@@ -3680,18 +3684,18 @@
       "rulesetId": 1,
       "guild": null,
       "ilvl": null,
-      "honorableKills": 1540,
+      "honorableKills": 1541,
       "region": "us",
-      "updatedAt": "2026-12-08T06:31:08Z",
+      "updatedAt": "2026-12-09T01:30:45Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3234,
+          "value": 3179,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 3912,
+          "value": 3841,
           "percent": false
         },
         {
@@ -3701,27 +3705,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 107,
+          "value": 109,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 79,
+          "value": 91,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 190,
+          "value": 183,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 168,
+          "value": 162,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 11.734099,
+          "value": 11.8379,
           "percent": true
         },
         {
@@ -3751,7 +3755,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 514,
+          "value": 531,
           "percent": false
         },
         {
@@ -3761,27 +3765,27 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 88.18386,
+          "value": 89.422585,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 100,
+          "value": 87,
           "percent": false
         },
         {
           "key": "MANAREGEN",
-          "value": 136,
+          "value": 148,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1688,
+          "value": 1711,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 6.1541004,
+          "value": 6.7579007,
           "percent": true
         },
         {
@@ -3799,7 +3803,7 @@
         {
           "id": "elemental-combat",
           "name": "Elemental Combat",
-          "spent": 13,
+          "spent": 14,
           "active": true,
           "talents": [
             {
@@ -3814,8 +3818,8 @@
             },
             {
               "name": "Reverberation",
-              "rank": 4,
-              "description": "Reduces the cooldown of your Shock spells by 0.8 sec."
+              "rank": 5,
+              "description": "Reduces the cooldown of your Shock spells by 1.0 sec."
             },
             {
               "name": "Elemental Focus",
@@ -3902,19 +3906,20 @@
         {
           "slot": "back",
           "armorySlot": "back",
-          "itemId": 11858,
-          "name": "Battlehard Cape",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133760.jpg",
+          "itemId": 10802,
+          "name": "Wingveil Cloak",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
           "quality": "uncommon",
           "ilvl": 0,
-          "req": null,
+          "req": 47,
           "armorType": "cloth",
           "weaponType": null,
           "inventoryType": "CLOAK",
           "stats": {
-            "sta": 8,
-            "ap": 10,
-            "armor": 30
+            "sd": 2,
+            "heal": 7,
+            "spi": 11,
+            "armor": 34
           },
           "dps": null,
           "speed": null,
@@ -3996,21 +4001,20 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 10833,
-          "name": "Horns of Eranikus",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133127.jpg",
+          "itemId": 11124,
+          "name": "Helm of Exile",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133123.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 51,
+          "req": null,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "int": 27,
-            "sd": 4,
-            "heal": 11,
-            "spi": 10,
-            "armor": 271
+            "int": 18,
+            "agi": 11,
+            "spi": 17,
+            "armor": 266
           },
           "dps": null,
           "speed": null,
@@ -4042,10 +4046,10 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 270225,
-          "name": "Jewel of the Guard Captain",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
-          "quality": "uncommon",
+          "itemId": 274444,
+          "name": "Greater Insignia of the Horde",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133453.jpg",
+          "quality": "rare",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
@@ -4054,7 +4058,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas.",
+          "effect": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
           "enchant": null
         },
         {
@@ -4290,15 +4294,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "ea5db7726dda",
+    "renderHash": "ae46085beb62",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "e079685ce967"
+    "avatarHash": "14cbbcfe278d"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-08T16:41:57.197Z",
+    "fetchedAt": "2026-12-09T02:36:31.958Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
