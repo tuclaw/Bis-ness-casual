@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-09T16:38:18.914Z",
+    "fetchedAt": "2026-12-10T06:52:08.152Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -674,7 +674,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-09T16:38:18.914Z",
+    "fetchedAt": "2026-12-10T06:52:08.152Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1300,7 +1300,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-09T16:38:18.914Z",
+    "fetchedAt": "2026-12-10T06:52:08.152Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1308,7 +1308,7 @@
     "character": {
       "name": "Ffsparky",
       "surname": "Jr",
-      "level": 54,
+      "level": 55,
       "classId": "druid",
       "className": "Druid",
       "race": "Windshaper Skyborne",
@@ -1320,16 +1320,16 @@
       "ilvl": null,
       "honorableKills": 77,
       "region": "us",
-      "updatedAt": "2026-12-09T06:31:15Z",
+      "updatedAt": "2026-12-10T05:45:33Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3478,
+          "value": 3538,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2779,
+          "value": 2854,
           "percent": false
         },
         {
@@ -1339,27 +1339,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 98,
+          "value": 99,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 136,
+          "value": 137,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 128,
+          "value": 132,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 170,
+          "value": 171,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 2.9584007,
+          "value": 2.6898005,
           "percent": true
         },
         {
@@ -1389,7 +1389,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 194,
+          "value": 196,
           "percent": false
         },
         {
@@ -1399,7 +1399,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 62.052547,
+          "value": 62.20702,
           "percent": false
         },
         {
@@ -1409,17 +1409,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 99,
+          "value": 100,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1177,
+          "value": 1179,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 23.99908,
+          "value": 23.690483,
           "percent": true
         },
         {
@@ -1510,7 +1510,7 @@
         {
           "id": "restoration",
           "name": "Restoration",
-          "spent": 15,
+          "spent": 16,
           "active": true,
           "talents": [
             {
@@ -1520,8 +1520,8 @@
             },
             {
               "name": "Heart of the Wild",
-              "rank": 3,
-              "description": "Increases your Intellect by 6%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 12% and while in Cat Form your Strength is increased by 6%."
+              "rank": 4,
+              "description": "Increases your Intellect by 8%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 16% and while in Cat Form your Strength is increased by 8%."
             },
             {
               "name": "Naturalist",
@@ -1934,15 +1934,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "f581406a340a",
+    "renderHash": "750d368fe6a8",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "cae51acbac8c"
+    "avatarHash": "8fd939b04122"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-09T16:38:18.914Z",
+    "fetchedAt": "2026-12-10T06:52:08.152Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2388,7 +2388,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-09T16:38:18.914Z",
+    "fetchedAt": "2026-12-10T06:52:08.152Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2396,7 +2396,7 @@
     "character": {
       "name": "Spooky",
       "surname": "Guyy",
-      "level": 52,
+      "level": 53,
       "classId": "rogue",
       "className": "Rogue",
       "race": "Undead",
@@ -2406,13 +2406,13 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 142,
+      "honorableKills": 144,
       "region": "us",
-      "updatedAt": "2026-12-09T15:08:23Z",
+      "updatedAt": "2026-12-10T05:33:37Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3245,
+          "value": 3305,
           "percent": false
         },
         {
@@ -2427,27 +2427,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 91,
+          "value": 92,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 202,
+          "value": 205,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 30,
+          "value": 31,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 158,
+          "value": 159,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 14.202001,
+          "value": 14.119999,
           "percent": true
         },
         {
@@ -2477,7 +2477,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 540,
+          "value": 574,
           "percent": false
         },
         {
@@ -2487,7 +2487,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 73.756615,
+          "value": 76.18519,
           "percent": false
         },
         {
@@ -2502,17 +2502,17 @@
         },
         {
           "key": "ARMOR",
-          "value": 1282,
+          "value": 1288,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 16.324,
+          "value": 16.080002,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 10.76,
+          "value": 10.68,
           "percent": true
         },
         {
@@ -2525,7 +2525,7 @@
         {
           "id": "assassination",
           "name": "Assassination",
-          "spent": 7,
+          "spent": 8,
           "active": true,
           "talents": [
             {
@@ -2537,6 +2537,11 @@
               "name": "Malice",
               "rank": 5,
               "description": "Increases your critical strike chance with all attacks and Poisons by 5%."
+            },
+            {
+              "name": "Ruthlessness",
+              "rank": 1,
+              "description": "Gives your finishing moves a 20% chance to add a Combo Point to your target."
             }
           ]
         },
@@ -2980,11 +2985,7 @@
           "dps": 35.185184,
           "speed": 2.7,
           "effect": "Chance on hit: Grants an extra attack on your next swing.",
-          "enchant": {
-            "enchantId": 623,
-            "name": "Instant Poison IV",
-            "label": "Instant Poison IV (130"
-          }
+          "enchant": null
         },
         {
           "slot": "wrist",
@@ -3047,15 +3048,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "cd326d5645fa",
+    "renderHash": "8703fe393804",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "acfbd809c1a7"
+    "avatarHash": "d5b61128ef59"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-09T16:38:18.914Z",
+    "fetchedAt": "2026-12-10T06:52:08.152Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3665,7 +3666,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-09T16:38:18.914Z",
+    "fetchedAt": "2026-12-10T06:52:08.152Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3673,7 +3674,7 @@
     "character": {
       "name": "Sleepy",
       "surname": "Sleepyy",
-      "level": 55,
+      "level": 56,
       "classId": "shaman",
       "className": "Shaman",
       "race": "Windshaper Skyborne",
@@ -3683,18 +3684,18 @@
       "rulesetId": 1,
       "guild": null,
       "ilvl": null,
-      "honorableKills": 1542,
+      "honorableKills": 1843,
       "region": "us",
-      "updatedAt": "2026-12-09T14:11:52Z",
+      "updatedAt": "2026-12-10T04:37:33Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3540,
+          "value": 3502,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 3800,
+          "value": 4239,
           "percent": false
         },
         {
@@ -3704,27 +3705,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 112,
+          "value": 115,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 130,
+          "value": 81,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 179,
+          "value": 207,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 183,
+          "value": 178,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 14.309999,
+          "value": 11.3421,
           "percent": true
         },
         {
@@ -3754,7 +3755,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 537,
+          "value": 571,
           "percent": false
         },
         {
@@ -3764,37 +3765,37 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 89.85979,
+          "value": 92.337234,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 92,
+          "value": 150,
           "percent": false
         },
         {
           "key": "MANAREGEN",
-          "value": 152,
+          "value": 156,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 2026,
+          "value": 1933,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 8.610001,
+          "value": 5.7220993,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 4.76,
+          "value": 4.64,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.76,
+          "value": 4.64,
           "percent": true
         }
       ],
@@ -3802,7 +3803,7 @@
         {
           "id": "elemental-combat",
           "name": "Elemental Combat",
-          "spent": 15,
+          "spent": 16,
           "active": true,
           "talents": [
             {
@@ -3829,6 +3830,11 @@
               "name": "Elemental Focus",
               "rank": 1,
               "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%."
+            },
+            {
+              "name": "Earthbound",
+              "rank": 1,
+              "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast."
             }
           ]
         },
@@ -3981,9 +3987,9 @@
         {
           "slot": "hands",
           "armorySlot": "hand",
-          "itemId": 16676,
-          "name": "Beaststalker's Gloves",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132944.jpg",
+          "itemId": 16672,
+          "name": "Gauntlets of Elements",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132945.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": 54,
@@ -3992,9 +3998,9 @@
           "inventoryType": "HAND",
           "stats": {
             "int": 10,
-            "agi": 14,
-            "sta": 10,
-            "spi": 10,
+            "sta": 4,
+            "sp": 6,
+            "spi": 16,
             "armor": 218
           },
           "dps": null,
@@ -4005,20 +4011,21 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 11124,
-          "name": "Helm of Exile",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133123.jpg",
+          "itemId": 10833,
+          "name": "Horns of Eranikus",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133127.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": null,
+          "req": 51,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "int": 18,
-            "agi": 11,
-            "spi": 17,
-            "armor": 266
+            "int": 27,
+            "sd": 4,
+            "heal": 11,
+            "spi": 10,
+            "armor": 271
           },
           "dps": null,
           "speed": null,
@@ -4050,9 +4057,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 270225,
-          "name": "Jewel of the Guard Captain",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
+          "itemId": 19120,
+          "name": "Rune of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -4062,7 +4069,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas.",
+          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
@@ -4118,19 +4125,19 @@
         {
           "slot": "ranged",
           "armorySlot": "ranged",
-          "itemId": 22395,
-          "name": "Totem of Rage",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134919.jpg",
+          "itemId": 249398,
+          "name": "Polished Driftwood Icon",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/310733.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 52,
+          "req": 20,
           "armorType": "totem",
           "weaponType": null,
           "inventoryType": "RELIC",
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: Increases the damage of your Shock spells by 2%.",
+          "effect": "Equip: Allows 8% of your Mana regeneration to continue while casting.",
           "enchant": null
         },
         {
@@ -4157,9 +4164,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 19120,
-          "name": "Rune of the Guard Captain",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
+          "itemId": 270225,
+          "name": "Jewel of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -4169,7 +4176,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
+          "effect": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
@@ -4199,9 +4206,9 @@
         {
           "slot": "waist",
           "armorySlot": "waist",
-          "itemId": 16680,
-          "name": "Beaststalker's Belt",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132517.jpg",
+          "itemId": 16673,
+          "name": "Cord of Elements",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132505.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": 53,
@@ -4209,11 +4216,10 @@
           "weaponType": null,
           "inventoryType": "WAIST",
           "stats": {
-            "int": 9,
-            "agi": 10,
-            "str": 8,
+            "int": 17,
+            "str": 9,
             "sta": 6,
-            "spi": 11,
+            "spi": 7,
             "armor": 193
           },
           "dps": null,
@@ -4250,9 +4256,9 @@
         {
           "slot": "wrist",
           "armorySlot": "wrist",
-          "itemId": 16681,
-          "name": "Beaststalker's Bindings",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132616.jpg",
+          "itemId": 16671,
+          "name": "Bindings of Elements",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132601.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": 52,
@@ -4260,8 +4266,10 @@
           "weaponType": null,
           "inventoryType": "WRIST",
           "stats": {
-            "agi": 15,
-            "sta": 8,
+            "int": 8,
+            "sta": 7,
+            "sp": 5,
+            "spi": 10,
             "armor": 148
           },
           "dps": null,
@@ -4301,15 +4309,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "ef9b48b2af8f",
+    "renderHash": "b295df9f60ae",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "51188171d9dc"
+    "avatarHash": "44b54a52572f"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-09T16:38:18.914Z",
+    "fetchedAt": "2026-12-10T06:52:08.152Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
