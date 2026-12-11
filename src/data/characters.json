@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-11T00:08:12.621Z",
+    "fetchedAt": "2026-12-11T15:00:49.147Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -674,7 +674,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-11T00:08:12.621Z",
+    "fetchedAt": "2026-12-11T15:00:49.147Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1300,7 +1300,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-11T00:08:12.621Z",
+    "fetchedAt": "2026-12-11T15:00:49.147Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1308,7 +1308,7 @@
     "character": {
       "name": "Ffsparky",
       "surname": "Jr",
-      "level": 55,
+      "level": 56,
       "classId": "druid",
       "className": "Druid",
       "race": "Windshaper Skyborne",
@@ -1320,16 +1320,16 @@
       "ilvl": null,
       "honorableKills": 77,
       "region": "us",
-      "updatedAt": "2026-12-10T22:27:55Z",
+      "updatedAt": "2026-12-11T08:20:41Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3718,
+          "value": 3779,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2854,
+          "value": 2944,
           "percent": false
         },
         {
@@ -1339,27 +1339,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 96,
+          "value": 97,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 135,
+          "value": 136,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 132,
+          "value": 137,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 183,
+          "value": 184,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 2.5790005,
+          "value": 2.3791995,
           "percent": true
         },
         {
@@ -1389,7 +1389,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 186,
+          "value": 188,
           "percent": false
         },
         {
@@ -1399,7 +1399,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 61.43466,
+          "value": 61.58913,
           "percent": false
         },
         {
@@ -1409,17 +1409,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 100,
+          "value": 101,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1196,
+          "value": 1198,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 23.939682,
+          "value": 23.979881,
           "percent": true
         },
         {
@@ -1510,7 +1510,7 @@
         {
           "id": "restoration",
           "name": "Restoration",
-          "spent": 16,
+          "spent": 17,
           "active": true,
           "talents": [
             {
@@ -1520,8 +1520,8 @@
             },
             {
               "name": "Heart of the Wild",
-              "rank": 4,
-              "description": "Increases your Intellect by 8%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 16% and while in Cat Form your Strength is increased by 8%."
+              "rank": 5,
+              "description": "Increases your Intellect by 10%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by 20% and while in Cat Form your Strength is increased by 10%."
             },
             {
               "name": "Naturalist",
@@ -1789,9 +1789,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 276895,
-          "name": "Transformative Cocoon",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/237431.jpg",
+          "itemId": 11122,
+          "name": "Carrot on a Stick",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -1801,7 +1801,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Absorb up to 260 to 300 damage and Stun yourself for 5 sec. When the Stun expires, gain 60% increased movement speed for 8 sec. (5 Min Cooldown)",
+          "effect": "Equip: Increases mount speed by 3%.",
           "enchant": null
         },
         {
@@ -1929,15 +1929,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "750d368fe6a8",
+    "renderHash": "96cd25a44622",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "8fd939b04122"
+    "avatarHash": "21584e37c20b"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-11T00:08:12.621Z",
+    "fetchedAt": "2026-12-11T15:00:49.147Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2383,7 +2383,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-11T00:08:12.621Z",
+    "fetchedAt": "2026-12-11T15:00:49.147Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2401,9 +2401,9 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 147,
+      "honorableKills": 148,
       "region": "us",
-      "updatedAt": "2026-12-10T22:07:40Z",
+      "updatedAt": "2026-12-11T12:20:12Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -2442,7 +2442,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 13.874399,
+          "value": 14.114399,
           "percent": true
         },
         {
@@ -2502,12 +2502,12 @@
         },
         {
           "key": "DODGE",
-          "value": 15.868799,
+          "value": 16.108799,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 10.639999,
+          "value": 10.879999,
           "percent": true
         },
         {
@@ -2980,7 +2980,11 @@
           "dps": 35.185184,
           "speed": 2.7,
           "effect": "Chance on hit: Grants an extra attack on your next swing.",
-          "enchant": null
+          "enchant": {
+            "enchantId": 624,
+            "name": "Instant Poison V",
+            "label": "Instant Poison V (64"
+          }
         },
         {
           "slot": "wrist",
@@ -3033,7 +3037,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 255,
+          "skill": 300,
           "max": 300,
           "primary": false
         }
@@ -3043,15 +3047,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "8703fe393804",
+    "renderHash": "ff6805800caf",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "d5b61128ef59"
+    "avatarHash": "cfb7c7a379b4"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-11T00:08:12.621Z",
+    "fetchedAt": "2026-12-11T15:00:49.147Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3661,7 +3665,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-11T00:08:12.621Z",
+    "fetchedAt": "2026-12-11T15:00:49.147Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3679,18 +3683,18 @@
       "rulesetId": 1,
       "guild": null,
       "ilvl": null,
-      "honorableKills": 1936,
+      "honorableKills": 1948,
       "region": "us",
-      "updatedAt": "2026-12-10T19:30:33Z",
+      "updatedAt": "2026-12-11T13:07:20Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3502,
+          "value": 3442,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 4239,
+          "value": 4254,
           "percent": false
         },
         {
@@ -3700,7 +3704,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 115,
+          "value": 112,
           "percent": false
         },
         {
@@ -3710,17 +3714,17 @@
         },
         {
           "key": "INTELLECT",
-          "value": 207,
+          "value": 208,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 178,
+          "value": 174,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 10.8821,
+          "value": 11.5421,
           "percent": true
         },
         {
@@ -3735,7 +3739,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 80,
+          "value": 40,
           "percent": false
         },
         {
@@ -3750,7 +3754,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 529,
+          "value": 566,
           "percent": false
         },
         {
@@ -3760,37 +3764,37 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 89.27685,
+          "value": 91.9729,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 126,
+          "value": 167,
           "percent": false
         },
         {
           "key": "MANAREGEN",
-          "value": 156,
+          "value": 155,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1933,
+          "value": 1934,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 5.7620997,
+          "value": 5.8820996,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 4.6800003,
+          "value": 4.8,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.6800003,
+          "value": 4.8,
           "percent": true
         }
       ],
@@ -3911,19 +3915,20 @@
         {
           "slot": "back",
           "armorySlot": "back",
-          "itemId": 11677,
-          "name": "Graverot Cape",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133771.jpg",
+          "itemId": 19085,
+          "name": "Frostwolf Advisor's Cloak",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133768.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 50,
+          "req": 55,
           "armorType": "cloth",
           "weaponType": null,
           "inventoryType": "CLOAK",
           "stats": {
-            "sta": 15,
-            "spi": 5,
-            "armor": 39
+            "sta": 11,
+            "sp": 14,
+            "frostRes": 5,
+            "armor": 43
           },
           "dps": null,
           "speed": null,
@@ -4052,21 +4057,19 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 17905,
-          "name": "Frostwolf Insignia Rank 2",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133283.jpg",
+          "itemId": 270225,
+          "name": "Jewel of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
-          "stats": {
-            "frostRes": 5
-          },
+          "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Returns you to the sanctuary of Frostwolf Keep. (2 Min Cooldown)",
+          "effect": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
@@ -4161,10 +4164,10 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 274444,
-          "name": "Greater Insignia of the Horde",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133453.jpg",
-          "quality": "rare",
+          "itemId": 19120,
+          "name": "Rune of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
@@ -4173,27 +4176,26 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
+          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
           "slot": "shoulder",
           "armorySlot": "shoulder",
-          "itemId": 9411,
-          "name": "Rockshard Pauldrons",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135033.jpg",
+          "itemId": 11842,
+          "name": "Lead Surveyor's Mantle",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135046.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 41,
+          "req": 50,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "SHOULDER",
           "stats": {
-            "int": 13,
-            "str": 3,
-            "sp": 12,
-            "spi": 6,
-            "armor": 209
+            "int": 14,
+            "sp": 15,
+            "spi": 9,
+            "armor": 246
           },
           "dps": null,
           "speed": null,
@@ -4306,15 +4308,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "b295df9f60ae",
+    "renderHash": "7e82c4e049ec",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "44b54a52572f"
+    "avatarHash": "ad9052022726"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-11T00:08:12.621Z",
+    "fetchedAt": "2026-12-11T15:00:49.147Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
