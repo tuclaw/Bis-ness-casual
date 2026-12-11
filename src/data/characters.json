@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-10T06:52:08.152Z",
+    "fetchedAt": "2026-12-11T00:08:12.621Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -674,7 +674,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-10T06:52:08.152Z",
+    "fetchedAt": "2026-12-11T00:08:12.621Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1300,7 +1300,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-10T06:52:08.152Z",
+    "fetchedAt": "2026-12-11T00:08:12.621Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1320,11 +1320,11 @@
       "ilvl": null,
       "honorableKills": 77,
       "region": "us",
-      "updatedAt": "2026-12-10T05:45:33Z",
+      "updatedAt": "2026-12-10T22:27:55Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3538,
+          "value": 3718,
           "percent": false
         },
         {
@@ -1339,12 +1339,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 99,
+          "value": 96,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 137,
+          "value": 135,
           "percent": false
         },
         {
@@ -1354,12 +1354,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 171,
+          "value": 183,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 2.6898005,
+          "value": 2.5790005,
           "percent": true
         },
         {
@@ -1374,7 +1374,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 154,
+          "value": 138,
           "percent": false
         },
         {
@@ -1389,7 +1389,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 196,
+          "value": 186,
           "percent": false
         },
         {
@@ -1399,7 +1399,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 62.20702,
+          "value": 61.43466,
           "percent": false
         },
         {
@@ -1414,12 +1414,12 @@
         },
         {
           "key": "ARMOR",
-          "value": 1179,
+          "value": 1196,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 23.690483,
+          "value": 23.939682,
           "percent": true
         },
         {
@@ -1708,9 +1708,9 @@
         {
           "slot": "legs",
           "armorySlot": "leg",
-          "itemId": 9624,
-          "name": "Triprunner Dungarees",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg",
+          "itemId": 270115,
+          "name": "Leggings of Freedom and Sorrow",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134591.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": null,
@@ -1718,19 +1718,14 @@
           "weaponType": null,
           "inventoryType": "LEGS",
           "stats": {
-            "agi": 18,
-            "str": 3,
-            "sta": 6,
-            "armor": 101
+            "agi": 16,
+            "sta": 18,
+            "armor": 138
           },
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": {
-            "enchantId": 8483,
-            "name": "Forceful Medium Armor Kit",
-            "label": "Enchanted: Attack Power +4 and Armor +16"
-          }
+          "enchant": null
         },
         {
           "slot": "neck",
@@ -1900,7 +1895,7 @@
       "professions": [
         {
           "name": "Leatherworking",
-          "skill": 230,
+          "skill": 250,
           "max": 300,
           "primary": true
         },
@@ -1942,7 +1937,7 @@
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-10T06:52:08.152Z",
+    "fetchedAt": "2026-12-11T00:08:12.621Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2388,7 +2383,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-10T06:52:08.152Z",
+    "fetchedAt": "2026-12-11T00:08:12.621Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2396,7 +2391,7 @@
     "character": {
       "name": "Spooky",
       "surname": "Guyy",
-      "level": 53,
+      "level": 54,
       "classId": "rogue",
       "className": "Rogue",
       "race": "Undead",
@@ -2406,13 +2401,13 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 144,
+      "honorableKills": 147,
       "region": "us",
-      "updatedAt": "2026-12-10T05:33:37Z",
+      "updatedAt": "2026-12-10T22:07:40Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3305,
+          "value": 3366,
           "percent": false
         },
         {
@@ -2427,12 +2422,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 92,
+          "value": 94,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 205,
+          "value": 207,
           "percent": false
         },
         {
@@ -2442,12 +2437,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 159,
+          "value": 160,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 14.119999,
+          "value": 13.874399,
           "percent": true
         },
         {
@@ -2477,7 +2472,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 574,
+          "value": 580,
           "percent": false
         },
         {
@@ -2487,7 +2482,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 76.18519,
+          "value": 76.613754,
           "percent": false
         },
         {
@@ -2502,17 +2497,17 @@
         },
         {
           "key": "ARMOR",
-          "value": 1288,
+          "value": 1292,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 16.080002,
+          "value": 15.868799,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 10.68,
+          "value": 10.639999,
           "percent": true
         },
         {
@@ -2525,7 +2520,7 @@
         {
           "id": "assassination",
           "name": "Assassination",
-          "spent": 8,
+          "spent": 9,
           "active": true,
           "talents": [
             {
@@ -2540,8 +2535,8 @@
             },
             {
               "name": "Ruthlessness",
-              "rank": 1,
-              "description": "Gives your finishing moves a 20% chance to add a Combo Point to your target."
+              "rank": 2,
+              "description": "Gives your finishing moves a 40% chance to add a Combo Point to your target."
             }
           ]
         },
@@ -2775,9 +2770,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 17774,
-          "name": "Mark of the Chosen",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
+          "itemId": 2820,
+          "name": "Nifty Stopwatch",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134376.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -2787,7 +2782,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min.",
+          "effect": "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)",
           "enchant": null
         },
         {
@@ -3056,7 +3051,7 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-10T06:52:08.152Z",
+    "fetchedAt": "2026-12-11T00:08:12.621Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3666,7 +3661,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-10T06:52:08.152Z",
+    "fetchedAt": "2026-12-11T00:08:12.621Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3684,9 +3679,9 @@
       "rulesetId": 1,
       "guild": null,
       "ilvl": null,
-      "honorableKills": 1843,
+      "honorableKills": 1936,
       "region": "us",
-      "updatedAt": "2026-12-10T04:37:33Z",
+      "updatedAt": "2026-12-10T19:30:33Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -3725,7 +3720,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 11.3421,
+          "value": 10.8821,
           "percent": true
         },
         {
@@ -3755,7 +3750,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 571,
+          "value": 529,
           "percent": false
         },
         {
@@ -3765,12 +3760,12 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 92.337234,
+          "value": 89.27685,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 150,
+          "value": 126,
           "percent": false
         },
         {
@@ -3785,17 +3780,17 @@
         },
         {
           "key": "DODGE",
-          "value": 5.7220993,
+          "value": 5.7620997,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 4.64,
+          "value": 4.6800003,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.64,
+          "value": 4.6800003,
           "percent": true
         }
       ],
@@ -4057,19 +4052,21 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 19120,
-          "name": "Rune of the Guard Captain",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
+          "itemId": 17905,
+          "name": "Frostwolf Insignia Rank 2",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133283.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
-          "stats": {},
+          "stats": {
+            "frostRes": 5
+          },
           "dps": null,
           "speed": null,
-          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
+          "effect": "Use: Returns you to the sanctuary of Frostwolf Keep. (2 Min Cooldown)",
           "enchant": null
         },
         {
@@ -4164,10 +4161,10 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 270225,
-          "name": "Jewel of the Guard Captain",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
-          "quality": "uncommon",
+          "itemId": 274444,
+          "name": "Greater Insignia of the Horde",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133453.jpg",
+          "quality": "rare",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
@@ -4176,7 +4173,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas.",
+          "effect": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
           "enchant": null
         },
         {
@@ -4317,7 +4314,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-10T06:52:08.152Z",
+    "fetchedAt": "2026-12-11T00:08:12.621Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
