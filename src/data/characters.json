@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-13T00:05:32.331Z",
+    "fetchedAt": "2026-12-13T13:26:01.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -11,7 +11,7 @@
     "character": {
       "name": "Daz",
       "surname": "Dingomon",
-      "level": 45,
+      "level": 46,
       "classId": "shaman",
       "className": "Shaman",
       "race": "Troll",
@@ -23,16 +23,16 @@
       "ilvl": null,
       "honorableKills": 138,
       "region": "us",
-      "updatedAt": "2026-12-12T07:42:28Z",
+      "updatedAt": "2026-12-13T07:37:56Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 2336,
+          "value": 2312,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2815,
+          "value": 2894,
           "percent": false
         },
         {
@@ -42,27 +42,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 67,
+          "value": 68,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 43,
+          "value": 44,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 132,
+          "value": 135,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 124,
+          "value": 120,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 6.058,
+          "value": 7.0667996,
           "percent": true
         },
         {
@@ -92,7 +92,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 559,
+          "value": 208,
           "percent": false
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 60.837666,
+          "value": 35.76623,
           "percent": false
         },
         {
@@ -112,17 +112,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 127,
+          "value": 131,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1711,
+          "value": 1770,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 4.1380005,
+          "value": 3.9868002,
           "percent": true
         },
         {
@@ -132,7 +132,7 @@
         },
         {
           "key": "BLOCK",
-          "value": 4.6,
+          "value": 4.44,
           "percent": true
         }
       ],
@@ -140,13 +140,13 @@
         {
           "id": "enhancement",
           "name": "Enhancement",
-          "spent": 3,
+          "spent": 4,
           "active": true,
           "talents": [
             {
               "name": "Thundering Strikes",
-              "rank": 3,
-              "description": "Improves your chance to get a critical strike with all spells and attacks by 3%."
+              "rank": 4,
+              "description": "Improves your chance to get a critical strike with all spells and attacks by 4%."
             }
           ]
         },
@@ -531,20 +531,20 @@
         {
           "slot": "shoulder",
           "armorySlot": "shoulder",
-          "itemId": 4197,
-          "name": "Berylline Pads",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135036.jpg",
-          "quality": "rare",
+          "itemId": 16739,
+          "name": "Rugwood Mantle",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135038.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
           "req": null,
-          "armorType": "cloth",
+          "armorType": "leather",
           "weaponType": null,
           "inventoryType": "SHOULDER",
           "stats": {
-            "int": 10,
-            "sta": 5,
+            "int": 11,
             "sp": 7,
-            "armor": 39
+            "spi": 4,
+            "armor": 96
           },
           "dps": null,
           "speed": null,
@@ -590,11 +590,7 @@
           "dps": 20.90909,
           "speed": 2.2,
           "effect": "Equip: Chance on harmful spell cast to blast a target for 64 to 90 Fire damage.",
-          "enchant": {
-            "enchantId": 1663,
-            "name": null,
-            "label": "Rockbiter 5"
-          }
+          "enchant": null
         },
         {
           "slot": "wrist",
@@ -627,7 +623,7 @@
       "professions": [
         {
           "name": "Skinning",
-          "skill": 276,
+          "skill": 278,
           "max": 300,
           "primary": true
         },
@@ -663,13 +659,13 @@
     "renderFile": "characters/daz-dingomon.png",
     "renderHash": "a2410ea36b61",
     "avatarFile": "characters/daz-dingomon-avatar.jpg",
-    "avatarHash": "2b50b819f138"
+    "avatarHash": "24b348623f44"
   },
   {
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-13T00:05:32.331Z",
+    "fetchedAt": "2026-12-13T13:26:01.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -689,7 +685,7 @@
       "ilvl": null,
       "honorableKills": 141,
       "region": "us",
-      "updatedAt": "2026-12-12T07:42:30Z",
+      "updatedAt": "2026-12-13T06:12:01Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -698,7 +694,7 @@
         },
         {
           "key": "MANA",
-          "value": 3978,
+          "value": 4038,
           "percent": false
         },
         {
@@ -718,7 +714,7 @@
         },
         {
           "key": "INTELLECT",
-          "value": 220,
+          "value": 224,
           "percent": false
         },
         {
@@ -728,7 +724,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 7.32,
+          "value": 7.36,
           "percent": true
         },
         {
@@ -773,22 +769,22 @@
         },
         {
           "key": "SPELLPOWER",
-          "value": 142,
+          "value": 150,
           "percent": false
         },
         {
           "key": "MANAREGEN",
-          "value": 123,
+          "value": 113,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 483,
+          "value": 480,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 4.84,
+          "value": 4.88,
           "percent": true
         },
         {
@@ -842,7 +838,7 @@
             {
               "name": "Arcane Blast",
               "rank": 1,
-              "description": "Blasts the target with energy, dealing 100 to 106 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
+              "description": "Blasts the target with energy, dealing 100 to 103 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application."
             },
             {
               "name": "Arcane Meditation",
@@ -852,7 +848,7 @@
             {
               "name": "Arcane Wrath",
               "rank": 1,
-              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 277 to 284 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
+              "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 277 to 295 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana."
             },
             {
               "name": "Presence of Mind",
@@ -946,19 +942,19 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 13100,
-          "name": "Furen's Boots",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132537.jpg",
-          "quality": "rare",
+          "itemId": 20641,
+          "name": "Southsea Mojo Boots",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
-          "req": 39,
+          "req": null,
           "armorType": "cloth",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "int": 7,
-            "spi": 16,
-            "armor": 44
+            "int": 11,
+            "sp": 8,
+            "armor": 41
           },
           "dps": null,
           "speed": null,
@@ -1296,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-13T00:05:32.331Z",
+    "fetchedAt": "2026-12-13T13:26:01.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1304,7 +1300,7 @@
     "character": {
       "name": "Ffsparky",
       "surname": "Jr",
-      "level": 57,
+      "level": 58,
       "classId": "druid",
       "className": "Druid",
       "race": "Windshaper Skyborne",
@@ -1314,18 +1310,18 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 79,
+      "honorableKills": 80,
       "region": "us",
-      "updatedAt": "2026-12-12T23:19:42Z",
+      "updatedAt": "2026-12-13T08:58:23Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3916,
+          "value": 4299,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 3139,
+          "value": 3004,
           "percent": false
         },
         {
@@ -1335,27 +1331,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 98,
+          "value": 114,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 128,
+          "value": 131,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 148,
+          "value": 138,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 190,
+          "value": 213,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 1.7191993,
+          "value": 0,
           "percent": true
         },
         {
@@ -1370,7 +1366,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 114,
+          "value": 98,
           "percent": false
         },
         {
@@ -1385,7 +1381,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 176,
+          "value": 208,
           "percent": false
         },
         {
@@ -1395,7 +1391,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 61.80686,
+          "value": 66.2287,
           "percent": false
         },
         {
@@ -1405,17 +1401,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 103,
+          "value": 104,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1173,
+          "value": 1205,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 23.399881,
+          "value": 24.30988,
           "percent": true
         },
         {
@@ -1479,7 +1475,7 @@
             {
               "name": "Lacerate",
               "rank": 1,
-              "description": "Lacerates the enemy target, making them bleed for 21 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+              "description": "Lacerates the enemy target, making them bleed for 22 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
             },
             {
               "name": "Blood Frenzy",
@@ -1506,7 +1502,7 @@
         {
           "id": "restoration",
           "name": "Restoration",
-          "spent": 18,
+          "spent": 19,
           "active": true,
           "talents": [
             {
@@ -1521,8 +1517,8 @@
             },
             {
               "name": "Naturalist",
-              "rank": 4,
-              "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.4 sec and increases all damage you deal by 8%."
+              "rank": 5,
+              "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.5 sec and increases all damage you deal by 10%."
             },
             {
               "name": "Natural Shapeshifter",
@@ -1564,29 +1560,24 @@
         {
           "slot": "chest",
           "armorySlot": "chest",
-          "itemId": 273038,
-          "name": "Garb of Fallen Felbark",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135013.jpg",
-          "quality": "rare",
+          "itemId": 10781,
+          "name": "Hakkari Breastplate",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132717.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
-          "req": 29,
+          "req": null,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "CHEST",
           "stats": {
-            "int": 13,
-            "agi": 9,
-            "sta": 7,
-            "armor": 110
+            "agi": 4,
+            "sta": 17,
+            "armor": 135
           },
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": {
-            "enchantId": 8481,
-            "name": "Medium Armor Kit",
-            "label": "Enchanted: Stamina +2 and Armor +16"
-          }
+          "enchant": null
         },
         {
           "slot": "feet",
@@ -1636,20 +1627,20 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 275002,
-          "name": "War Handler's Gaze",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133098.jpg",
+          "itemId": 270117,
+          "name": "Shapeshifter's Helm",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 40,
+          "req": null,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "int": 10,
-            "agi": 11,
-            "sta": 17,
-            "armor": 109
+            "int": 12,
+            "agi": 18,
+            "sta": 12,
+            "armor": 126
           },
           "dps": null,
           "speed": null,
@@ -1844,19 +1835,22 @@
         {
           "slot": "mainhand",
           "armorySlot": "weapon",
-          "itemId": 9477,
-          "name": "The Chief's Enforcer",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135225.jpg",
+          "itemId": 10799,
+          "name": "Headspike",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135129.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 45,
+          "req": 46,
           "armorType": null,
-          "weaponType": "staff",
+          "weaponType": "polearm",
           "inventoryType": "TWOHWEAPON",
-          "stats": {},
-          "dps": 43.52941,
-          "speed": 3.4,
-          "effect": "Chance on hit: Deal 317 Physical damage and stun for1.5 sec. Trolls take 2 times as much damage and stun duration.",
+          "stats": {
+            "str": 15,
+            "sta": 18
+          },
+          "dps": 44.166664,
+          "speed": 3,
+          "effect": null,
           "enchant": null
         },
         {
@@ -1928,7 +1922,7 @@
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-13T00:05:32.331Z",
+    "fetchedAt": "2026-12-13T13:26:01.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2374,7 +2368,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-13T00:05:32.331Z",
+    "fetchedAt": "2026-12-13T13:26:01.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2382,7 +2376,7 @@
     "character": {
       "name": "Spooky",
       "surname": "Guyy",
-      "level": 56,
+      "level": 57,
       "classId": "rogue",
       "className": "Rogue",
       "race": "Undead",
@@ -2392,13 +2386,13 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 151,
+      "honorableKills": 157,
       "region": "us",
-      "updatedAt": "2026-12-12T20:02:18Z",
+      "updatedAt": "2026-12-13T06:09:24Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3766,
+          "value": 3605,
           "percent": false
         },
         {
@@ -2413,12 +2407,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 98,
+          "value": 90,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 227,
+          "value": 221,
           "percent": false
         },
         {
@@ -2428,12 +2422,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 181,
+          "value": 167,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 16.4725,
+          "value": 16.0128,
           "percent": true
         },
         {
@@ -2463,7 +2457,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 639,
+          "value": 651,
           "percent": false
         },
         {
@@ -2473,7 +2467,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 80.82804,
+          "value": 81.68519,
           "percent": false
         },
         {
@@ -2488,17 +2482,17 @@
         },
         {
           "key": "ARMOR",
-          "value": 1411,
+          "value": 1417,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 16.7223,
+          "value": 15.883501,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 10.719999,
+          "value": 10.639999,
           "percent": true
         },
         {
@@ -2511,7 +2505,7 @@
         {
           "id": "assassination",
           "name": "Assassination",
-          "spent": 11,
+          "spent": 12,
           "active": true,
           "talents": [
             {
@@ -2531,8 +2525,8 @@
             },
             {
               "name": "Lethality",
-              "rank": 1,
-              "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 10%."
+              "rank": 2,
+              "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%."
             }
           ]
         },
@@ -2852,21 +2846,22 @@
         {
           "slot": "ranged",
           "armorySlot": "ranged",
-          "itemId": 270106,
-          "name": "Vicious Throwing Stars",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135427.jpg",
-          "quality": "uncommon",
+          "itemId": 11629,
+          "name": "Houndmaster's Rifle",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135616.jpg",
+          "quality": "rare",
           "ilvl": 0,
-          "req": null,
+          "req": 48,
           "armorType": null,
-          "weaponType": "thrown",
-          "inventoryType": "THROWN",
+          "weaponType": "gun",
+          "inventoryType": "RANGEDRIGHT",
           "stats": {
-            "agi": 5,
-            "str": 5
+            "agi": 3,
+            "ap": 12,
+            "apBeast": 12
           },
-          "dps": 26.666666,
-          "speed": 1.8,
+          "dps": 27.391302,
+          "speed": 2.3,
           "effect": null,
           "enchant": null
         },
@@ -2912,20 +2907,18 @@
         {
           "slot": "shoulder",
           "armorySlot": "shoulder",
-          "itemId": 10774,
-          "name": "Fleshhide Shoulders",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135059.jpg",
-          "quality": "rare",
+          "itemId": 12082,
+          "name": "Wyrmhide Spaulders",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135047.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
-          "req": 37,
+          "req": null,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "SHOULDER",
           "stats": {
-            "agi": 6,
-            "str": 5,
-            "sta": 15,
-            "armor": 95
+            "ap": 12,
+            "armor": 113
           },
           "dps": null,
           "speed": null,
@@ -3046,7 +3039,7 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-13T00:05:32.331Z",
+    "fetchedAt": "2026-12-13T13:26:01.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3656,7 +3649,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-13T00:05:32.331Z",
+    "fetchedAt": "2026-12-13T13:26:01.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3664,7 +3657,7 @@
     "character": {
       "name": "Sleepy",
       "surname": "Sleepyy",
-      "level": 57,
+      "level": 58,
       "classId": "shaman",
       "className": "Shaman",
       "race": "Windshaper Skyborne",
@@ -3674,18 +3667,18 @@
       "rulesetId": 1,
       "guild": "Glurp Glurp",
       "ilvl": null,
-      "honorableKills": 2439,
+      "honorableKills": 2441,
       "region": "us",
-      "updatedAt": "2026-12-12T23:52:14Z",
+      "updatedAt": "2026-12-13T05:12:27Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3810,
+          "value": 3829,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 4378,
+          "value": 4352,
           "percent": false
         },
         {
@@ -3695,27 +3688,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 111,
+          "value": 116,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 59,
+          "value": 74,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 214,
+          "value": 211,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 196,
+          "value": 194,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 12.678799,
+          "value": 16.0568,
           "percent": true
         },
         {
@@ -3745,7 +3738,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 562,
+          "value": 571,
           "percent": false
         },
         {
@@ -3755,37 +3748,37 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 98.61555,
+          "value": 99.27135,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 165,
+          "value": 140,
           "percent": false
         },
         {
           "key": "MANAREGEN",
-          "value": 152,
+          "value": 138,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1890,
+          "value": 2037,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 11.530046,
+          "value": 6.2480464,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 4.76,
+          "value": 4.6800003,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.76,
+          "value": 4.6800003,
           "percent": true
         }
       ],
@@ -3793,7 +3786,7 @@
         {
           "id": "elemental-combat",
           "name": "Elemental Combat",
-          "spent": 16,
+          "spent": 15,
           "active": true,
           "talents": [
             {
@@ -3808,30 +3801,25 @@
             },
             {
               "name": "Reverberation",
-              "rank": 5,
-              "description": "Reduces the cooldown of your Shock spells by 1.0 sec."
+              "rank": 3,
+              "description": "Reduces the cooldown of your Shock spells by 0.6 sec."
             },
             {
               "name": "Call of Flame",
-              "rank": 1,
-              "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 5%, as well as increases the duration of your Flame Shock spell by 3 sec."
+              "rank": 3,
+              "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec."
             },
             {
               "name": "Elemental Focus",
               "rank": 1,
               "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%."
-            },
-            {
-              "name": "Earthbound",
-              "rank": 1,
-              "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast."
             }
           ]
         },
         {
           "id": "enhancement",
           "name": "Enhancement",
-          "spent": 32,
+          "spent": 34,
           "active": true,
           "talents": [
             {
@@ -3841,8 +3829,8 @@
             },
             {
               "name": "Ancestral Knowledge",
-              "rank": 4,
-              "description": "Increases your Intellect by 8%."
+              "rank": 3,
+              "description": "Increases your Intellect by 6%."
             },
             {
               "name": "Mental Dexterity",
@@ -3860,14 +3848,9 @@
               "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%."
             },
             {
-              "name": "Anticipation",
-              "rank": 3,
-              "description": "Increases your chance to dodge by an additional 6%."
-            },
-            {
-              "name": "Toughness",
-              "rank": 2,
-              "description": "Increases your Stamina by 4%."
+              "name": "Flurry",
+              "rank": 5,
+              "description": "Increases your attack speed by 30% for your next 3 swings after dealing a melee critical strike."
             },
             {
               "name": "Stormstrike",
@@ -3890,9 +3873,14 @@
               "description": "Increases your spell damage and healing by up to 30% of your Intellect."
             },
             {
+              "name": "Improved Stormstrike",
+              "rank": 2,
+              "description": "When you Stormstrike, you have a 100% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 100% chance to reset each time you Dodge or Parry."
+            },
+            {
               "name": "Maelstrom Weapon",
-              "rank": 4,
-              "description": "Increases your chance to hit with spells by 7% and when you deal damage with a melee attack, you have a 54% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 12%. Stacks up to 5 times. Lasts 30 sec."
+              "rank": 5,
+              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 60% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec."
             },
             {
               "name": "Rage of the Farseer",
@@ -3929,22 +3917,19 @@
         {
           "slot": "chest",
           "armorySlot": "chest",
-          "itemId": 10764,
-          "name": "Deathchill Armor",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132747.jpg",
+          "itemId": 11926,
+          "name": "Deathdealer Breastplate",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132629.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 39,
+          "req": 52,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "CHEST",
           "stats": {
-            "int": 9,
-            "sta": 3,
-            "sd": 7,
-            "heal": 20,
-            "spi": 15,
-            "armor": 266
+            "str": 8,
+            "sta": 11,
+            "armor": 338
           },
           "dps": null,
           "speed": null,
@@ -3954,21 +3939,20 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 10846,
-          "name": "Bloodshot Greaves",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
+          "itemId": 22240,
+          "name": "Greaves of Withering Despair",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132547.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 49,
+          "req": 48,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "int": 13,
-            "agi": 6,
-            "str": 5,
-            "sta": 14,
-            "armor": 221
+            "int": 10,
+            "sta": 10,
+            "sp": 11,
+            "armor": 218
           },
           "dps": null,
           "speed": null,
@@ -4002,21 +3986,19 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 10833,
-          "name": "Horns of Eranikus",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133127.jpg",
-          "quality": "rare",
+          "itemId": 252605,
+          "name": "Black Dragonscale Helm",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
+          "quality": "epic",
           "ilvl": 0,
-          "req": 51,
+          "req": 56,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "int": 27,
-            "sd": 4,
-            "heal": 11,
-            "spi": 10,
-            "armor": 271
+            "int": 38,
+            "agi": 21,
+            "armor": 319
           },
           "dps": null,
           "speed": null,
@@ -4299,7 +4281,7 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "46d848ae824a",
+    "renderHash": "6feb34498072",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
     "avatarHash": "dfd20295fc98"
   },
@@ -4307,7 +4289,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-13T00:05:32.331Z",
+    "fetchedAt": "2026-12-13T13:26:01.928Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
