@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-14T05:04:05.732Z",
+    "fetchedAt": "2026-12-14T22:35:21.562Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -665,7 +665,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-14T05:04:05.732Z",
+    "fetchedAt": "2026-12-14T22:35:21.562Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-14T05:04:05.732Z",
+    "fetchedAt": "2026-12-14T22:35:21.562Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1300,7 +1300,7 @@
     "character": {
       "name": "Ffsparky",
       "surname": "Jr",
-      "level": 58,
+      "level": 59,
       "classId": "druid",
       "className": "Druid",
       "race": "Windshaper Skyborne",
@@ -1312,16 +1312,16 @@
       "ilvl": null,
       "honorableKills": 80,
       "region": "us",
-      "updatedAt": "2026-12-14T01:23:38Z",
+      "updatedAt": "2026-12-14T17:16:27Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4374,
+          "value": 4438,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 3004,
+          "value": 3049,
           "percent": false
         },
         {
@@ -1331,22 +1331,22 @@
         },
         {
           "key": "STRENGTH",
-          "value": 131,
+          "value": 132,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 143,
+          "value": 144,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 138,
+          "value": 140,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 218,
+          "value": 219,
           "percent": false
         },
         {
@@ -1381,7 +1381,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 284,
+          "value": 286,
           "percent": false
         },
         {
@@ -1391,7 +1391,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 72.319916,
+          "value": 72.48022,
           "percent": false
         },
         {
@@ -1401,17 +1401,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 104,
+          "value": 105,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1245,
+          "value": 1247,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 24.70828,
+          "value": 24.51508,
           "percent": true
         },
         {
@@ -1429,7 +1429,7 @@
         {
           "id": "feral-combat",
           "name": "Feral Combat",
-          "spent": 30,
+          "spent": 31,
           "active": true,
           "talents": [
             {
@@ -1469,8 +1469,8 @@
             },
             {
               "name": "Predatory Strikes",
-              "rank": 2,
-              "description": "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 100% of your level."
+              "rank": 3,
+              "description": "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 150% of your level."
             },
             {
               "name": "Lacerate",
@@ -1917,15 +1917,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "5a42b49cf7c1",
+    "renderHash": "4b5fafdac3b2",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "5e09413751b9"
+    "avatarHash": "1f5f1502531a"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-14T05:04:05.732Z",
+    "fetchedAt": "2026-12-14T22:35:21.562Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2371,7 +2371,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-14T05:04:05.732Z",
+    "fetchedAt": "2026-12-14T22:35:21.562Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2379,7 +2379,7 @@
     "character": {
       "name": "Spooky",
       "surname": "Guyy",
-      "level": 58,
+      "level": 59,
       "classId": "rogue",
       "className": "Rogue",
       "race": "Undead",
@@ -2389,18 +2389,18 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 157,
+      "honorableKills": 158,
       "region": "us",
-      "updatedAt": "2026-12-14T02:05:42Z",
+      "updatedAt": "2026-12-14T21:26:14Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3670,
+          "value": 3741,
           "percent": false
         },
         {
           "key": "ENERGY",
-          "value": 105,
+          "value": 110,
           "percent": false
         },
         {
@@ -2410,27 +2410,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 91,
+          "value": 93,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 224,
+          "value": 226,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 32,
+          "value": 33,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 168,
+          "value": 170,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 15.744,
+          "value": 15.937799,
           "percent": true
         },
         {
@@ -2460,7 +2460,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 657,
+          "value": 663,
           "percent": false
         },
         {
@@ -2470,7 +2470,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 82.11376,
+          "value": 82.54233,
           "percent": false
         },
         {
@@ -2485,17 +2485,17 @@
         },
         {
           "key": "ARMOR",
-          "value": 1423,
+          "value": 1427,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 15.545599,
+          "value": 15.698199,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 10.44,
+          "value": 10.719999,
           "percent": true
         },
         {
@@ -2508,7 +2508,7 @@
         {
           "id": "assassination",
           "name": "Assassination",
-          "spent": 13,
+          "spent": 14,
           "active": true,
           "talents": [
             {
@@ -2528,8 +2528,8 @@
             },
             {
               "name": "Vigor",
-              "rank": 1,
-              "description": "Increases your maximum Energy by 5."
+              "rank": 2,
+              "description": "Increases your maximum Energy by 10."
             },
             {
               "name": "Lethality",
@@ -3039,15 +3039,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "d18413ee8fb3",
+    "renderHash": "621aeb5548c4",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "61d4552ff1f9"
+    "avatarHash": "611ab403b948"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-14T05:04:05.732Z",
+    "fetchedAt": "2026-12-14T22:35:21.562Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3657,7 +3657,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-14T05:04:05.732Z",
+    "fetchedAt": "2026-12-14T22:35:21.562Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3675,18 +3675,18 @@
       "rulesetId": 1,
       "guild": "Glurp Glurp",
       "ilvl": null,
-      "honorableKills": 2444,
+      "honorableKills": 2677,
       "region": "us",
-      "updatedAt": "2026-12-14T04:40:42Z",
+      "updatedAt": "2026-12-14T18:13:40Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3944,
+          "value": 4724,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 4491,
+          "value": 3876,
           "percent": false
         },
         {
@@ -3696,27 +3696,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 126,
+          "value": 146,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 75,
+          "value": 81,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 218,
+          "value": 177,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 199,
+          "value": 251,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 16.05,
+          "value": 14.364401,
           "percent": true
         },
         {
@@ -3746,7 +3746,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 600,
+          "value": 599,
           "percent": false
         },
         {
@@ -3756,12 +3756,12 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 101.38445,
+          "value": 101.311584,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 128,
+          "value": 105,
           "percent": false
         },
         {
@@ -3771,12 +3771,12 @@
         },
         {
           "key": "ARMOR",
-          "value": 2058,
+          "value": 2057,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 6.401246,
+          "value": 12.715647,
           "percent": true
         },
         {
@@ -3794,7 +3794,7 @@
         {
           "id": "elemental-combat",
           "name": "Elemental Combat",
-          "spent": 15,
+          "spent": 16,
           "active": true,
           "talents": [
             {
@@ -3809,25 +3809,30 @@
             },
             {
               "name": "Reverberation",
-              "rank": 3,
-              "description": "Reduces the cooldown of your Shock spells by 0.6 sec."
+              "rank": 5,
+              "description": "Reduces the cooldown of your Shock spells by 1.0 sec."
             },
             {
               "name": "Call of Flame",
-              "rank": 3,
-              "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec."
+              "rank": 1,
+              "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 5%, as well as increases the duration of your Flame Shock spell by 3 sec."
             },
             {
               "name": "Elemental Focus",
               "rank": 1,
               "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%."
+            },
+            {
+              "name": "Earthbound",
+              "rank": 1,
+              "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast."
             }
           ]
         },
         {
           "id": "enhancement",
           "name": "Enhancement",
-          "spent": 35,
+          "spent": 34,
           "active": true,
           "talents": [
             {
@@ -3856,9 +3861,14 @@
               "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%."
             },
             {
-              "name": "Flurry",
-              "rank": 5,
-              "description": "Increases your attack speed by 30% for your next 3 swings after dealing a melee critical strike."
+              "name": "Anticipation",
+              "rank": 3,
+              "description": "Increases your chance to dodge by an additional 6%."
+            },
+            {
+              "name": "Toughness",
+              "rank": 2,
+              "description": "Increases your Stamina by 4%."
             },
             {
               "name": "Stormstrike",
@@ -3882,8 +3892,8 @@
             },
             {
               "name": "Improved Stormstrike",
-              "rank": 2,
-              "description": "When you Stormstrike, you have a 100% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 100% chance to reset each time you Dodge or Parry."
+              "rank": 1,
+              "description": "When you Stormstrike, you have a 50% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 50% chance to reset each time you Dodge or Parry."
             },
             {
               "name": "Maelstrom Weapon",
@@ -3925,19 +3935,20 @@
         {
           "slot": "chest",
           "armorySlot": "chest",
-          "itemId": 11926,
-          "name": "Deathdealer Breastplate",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132629.jpg",
+          "itemId": 272625,
+          "name": "Premier Linked Hauberk",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132638.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 52,
+          "req": 55,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "CHEST",
           "stats": {
-            "str": 8,
-            "sta": 11,
-            "armor": 338
+            "int": 10,
+            "str": 11,
+            "sta": 25,
+            "armor": 354
           },
           "dps": null,
           "speed": null,
@@ -3947,20 +3958,20 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 22240,
-          "name": "Greaves of Withering Despair",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132547.jpg",
+          "itemId": 11731,
+          "name": "Savage Gladiator Greaves",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 48,
+          "req": 52,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "int": 10,
-            "sta": 10,
-            "sp": 11,
-            "armor": 218
+            "agi": 15,
+            "str": 9,
+            "sta": 13,
+            "armor": 233
           },
           "dps": null,
           "speed": null,
@@ -3994,19 +4005,20 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 252605,
-          "name": "Black Dragonscale Helm",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
-          "quality": "epic",
+          "itemId": 11729,
+          "name": "Savage Gladiator Helm",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133069.jpg",
+          "quality": "rare",
           "ilvl": 0,
-          "req": 56,
+          "req": 52,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "int": 38,
-            "agi": 21,
-            "armor": 319
+            "agi": 12,
+            "str": 8,
+            "sta": 26,
+            "armor": 275
           },
           "dps": null,
           "speed": null,
@@ -4289,15 +4301,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "eb63eb7fbc8e",
+    "renderHash": "6bdc8f96bf14",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "b74a13454b70"
+    "avatarHash": "ec6a671634ea"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-14T05:04:05.732Z",
+    "fetchedAt": "2026-12-14T22:35:21.562Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
