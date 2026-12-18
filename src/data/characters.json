@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-17T23:37:58.495Z",
+    "fetchedAt": "2026-12-18T05:18:24.044Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-17T23:37:58.495Z",
+    "fetchedAt": "2026-12-18T05:18:24.044Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-17T23:37:58.495Z",
+    "fetchedAt": "2026-12-18T05:18:24.044Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1310,9 +1310,9 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 96,
+      "honorableKills": 97,
       "region": "us",
-      "updatedAt": "2026-12-17T21:06:57Z",
+      "updatedAt": "2026-12-18T00:10:56Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -1351,7 +1351,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 0,
+          "value": 0.010000612,
           "percent": true
         },
         {
@@ -1381,7 +1381,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 284,
+          "value": 312,
           "percent": false
         },
         {
@@ -1391,7 +1391,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 79.36351,
+          "value": 81.60774,
           "percent": false
         },
         {
@@ -1928,15 +1928,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "323864241fb8",
+    "renderHash": "6782cf887971",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "0c00db224729"
+    "avatarHash": "e5f7c52fb439"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-17T23:37:58.495Z",
+    "fetchedAt": "2026-12-18T05:18:24.044Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2382,7 +2382,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-17T23:37:58.495Z",
+    "fetchedAt": "2026-12-18T05:18:24.044Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -3056,19 +3056,19 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "da747e92cdfe",
+    "renderHash": "b5a33b8c93a5",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "564e004f7eb1"
+    "avatarHash": "1e2d201e4059"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-17T23:37:58.495Z",
+    "fetchedAt": "2026-12-18T05:18:24.044Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
-    "offSpec": null,
+    "offSpec": "warrior-fury",
     "character": {
       "name": "Sir",
       "surname": "Stackers",
@@ -3081,24 +3081,19 @@
       "ruleset": "PvP",
       "rulesetId": 1,
       "guild": "ØnlyDads",
-      "ilvl": 33,
-      "honorableKills": 46,
+      "ilvl": null,
+      "honorableKills": 47,
       "region": "us",
-      "updatedAt": "2026-11-19T15:41:19Z",
+      "updatedAt": "2026-12-18T04:55:33Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 1685,
+          "value": 2245,
           "percent": false
         },
         {
           "key": "RAGE",
           "value": 100,
-          "percent": false
-        },
-        {
-          "key": "ITEMLEVEL",
-          "value": 35,
           "percent": false
         },
         {
@@ -3128,7 +3123,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 4.024,
+          "value": 11.184,
           "percent": true
         },
         {
@@ -3188,17 +3183,17 @@
         },
         {
           "key": "DODGE",
-          "value": 4.184,
+          "value": 4.264,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 7.92,
+          "value": 8,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.92,
+          "value": 5,
           "percent": true
         }
       ],
@@ -3206,7 +3201,7 @@
         {
           "id": "arms",
           "name": "Arms",
-          "spent": 28,
+          "spent": 31,
           "active": true,
           "talents": [
             {
@@ -3242,7 +3237,7 @@
             {
               "name": "Spearing Strike",
               "rank": 1,
-              "description": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted."
+              "description": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted."
             },
             {
               "name": "Two-Handed Weapon Specialization",
@@ -3266,13 +3261,31 @@
             },
             {
               "name": "Weaponmaster",
-              "rank": 3,
-              "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Polearm: Increases your\r\n    critical strike chance by 3%.\r\n\r\n    Mace/Staff: Your attacks ignore\r\n    9% of your target's armor.\r\n\r\n    Sword: Your successful melee \r\n    attacks have a 3% chance to \r\n    trigger an extra attack on the \r\n    target."
+              "rank": 5,
+              "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Polearm: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace/Staff: Your attacks ignore\r\n    15% of your target's armor.\r\n\r\n    Sword: Your successful melee \r\n    attacks have a 5% chance to \r\n    trigger an extra attack on the \r\n    target."
             },
             {
               "name": "Improved Slam",
               "rank": 1,
               "description": "Reduces the cooldown of your Slam ability by 2.5 sec, the cast time and global cooldown by 0.25 sec, and Slam no longer interrupts or delays your melee swing."
+            },
+            {
+              "name": "Mortal Strike",
+              "rank": 1,
+              "description": "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
+            }
+          ]
+        },
+        {
+          "id": "fury",
+          "name": "Fury",
+          "spent": 2,
+          "active": true,
+          "talents": [
+            {
+              "name": "Cruelty",
+              "rank": 2,
+              "description": "Improves your chance to get a critical strike with melee attacks by 2%."
             }
           ]
         }
@@ -3285,7 +3298,7 @@
           "name": "Brigade Cloak of Strength",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133770.jpg",
           "quality": "uncommon",
-          "ilvl": 41,
+          "ilvl": 0,
           "req": 36,
           "armorType": "cloth",
           "weaponType": null,
@@ -3306,7 +3319,7 @@
           "name": "Shining Silver Breastplate",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132750.jpg",
           "quality": "rare",
-          "ilvl": 29,
+          "ilvl": 0,
           "req": 24,
           "armorType": "mail",
           "weaponType": null,
@@ -3332,7 +3345,7 @@
           "name": "Vilewalkers",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132551.jpg",
           "quality": "rare",
-          "ilvl": 22,
+          "ilvl": 0,
           "req": 17,
           "armorType": "mail",
           "weaponType": null,
@@ -3358,7 +3371,7 @@
           "name": "Warsong Gauntlets",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132949.jpg",
           "quality": "rare",
-          "ilvl": 27,
+          "ilvl": 0,
           "req": null,
           "armorType": "mail",
           "weaponType": null,
@@ -3384,7 +3397,7 @@
           "name": "Tusken Helm",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
           "quality": "rare",
-          "ilvl": 34,
+          "ilvl": 0,
           "req": 29,
           "armorType": "mail",
           "weaponType": null,
@@ -3405,7 +3418,7 @@
           "name": "Forest Hoop of the Bear",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133354.jpg",
           "quality": "uncommon",
-          "ilvl": 41,
+          "ilvl": 0,
           "req": 36,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -3426,7 +3439,7 @@
           "name": "Lookie's Spyglass",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134440.jpg",
           "quality": "rare",
-          "ilvl": 23,
+          "ilvl": 0,
           "req": 18,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -3446,7 +3459,7 @@
           "name": "Dual Reinforced Leggings",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg",
           "quality": "rare",
-          "ilvl": 37,
+          "ilvl": 0,
           "req": null,
           "armorType": "mail",
           "weaponType": null,
@@ -3467,7 +3480,7 @@
           "name": "Jet Chain of the Bandit",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133293.jpg",
           "quality": "uncommon",
-          "ilvl": 39,
+          "ilvl": 0,
           "req": 34,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -3489,7 +3502,7 @@
           "name": "Gravespike Repeater",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135535.jpg",
           "quality": "rare",
-          "ilvl": 31,
+          "ilvl": 0,
           "req": 26,
           "armorType": null,
           "weaponType": "crossbow",
@@ -3509,7 +3522,7 @@
           "name": "Seal of Sylvanas",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
           "quality": "rare",
-          "ilvl": 29,
+          "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -3530,7 +3543,7 @@
           "name": "Satchel of Potions",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
           "quality": "uncommon",
-          "ilvl": 33,
+          "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
@@ -3548,7 +3561,7 @@
           "name": "Battle Spaulders",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135054.jpg",
           "quality": "rare",
-          "ilvl": 36,
+          "ilvl": 0,
           "req": null,
           "armorType": "mail",
           "weaponType": null,
@@ -3571,7 +3584,7 @@
           "name": "Renegade Belt of Power",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132515.jpg",
           "quality": "uncommon",
-          "ilvl": 35,
+          "ilvl": 0,
           "req": 30,
           "armorType": "mail",
           "weaponType": null,
@@ -3592,7 +3605,7 @@
           "name": "Whirlwind Axe",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132403.jpg",
           "quality": "rare",
-          "ilvl": 40,
+          "ilvl": 0,
           "req": null,
           "armorType": null,
           "weaponType": "axe",
@@ -3613,7 +3626,7 @@
           "name": "Darkspear Armsplints",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132608.jpg",
           "quality": "uncommon",
-          "ilvl": 37,
+          "ilvl": 0,
           "req": null,
           "armorType": "mail",
           "weaponType": null,
@@ -3657,7 +3670,7 @@
         {
           "name": "First Aid",
           "skill": 225,
-          "max": 225,
+          "max": 300,
           "primary": false
         }
       ],
@@ -3674,7 +3687,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-17T23:37:58.495Z",
+    "fetchedAt": "2026-12-18T05:18:24.044Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3692,18 +3705,18 @@
       "rulesetId": 1,
       "guild": "Glurp Glurp",
       "ilvl": null,
-      "honorableKills": 3496,
+      "honorableKills": 3662,
       "region": "us",
-      "updatedAt": "2026-12-17T22:08:52Z",
+      "updatedAt": "2026-12-18T04:39:04Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 5335,
+          "value": 5590,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 4375,
+          "value": 4240,
           "percent": false
         },
         {
@@ -3713,7 +3726,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 163,
+          "value": 155,
           "percent": false
         },
         {
@@ -3723,17 +3736,17 @@
         },
         {
           "key": "INTELLECT",
-          "value": 209,
+          "value": 200,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 289,
+          "value": 306,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 16.0208,
+          "value": 9.900801,
           "percent": true
         },
         {
@@ -3763,7 +3776,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 707,
+          "value": 1380,
           "percent": false
         },
         {
@@ -3773,22 +3786,22 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 109.181076,
+          "value": 144.77046,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 124,
+          "value": 114,
           "percent": false
         },
         {
           "key": "MANAREGEN",
-          "value": 116,
+          "value": 110,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 2272,
+          "value": 4583,
           "percent": false
         },
         {
@@ -3915,7 +3928,7 @@
             {
               "name": "Maelstrom Weapon",
               "rank": 1,
-              "description": "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a 36% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec."
+              "description": "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a 18% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec."
             },
             {
               "name": "Rage of the Farseer",
@@ -4137,21 +4150,42 @@
           "enchant": null
         },
         {
+          "slot": "offhand",
+          "armorySlot": "offhand",
+          "itemId": 19321,
+          "name": "The Immovable Object",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135835.jpg",
+          "quality": "epic",
+          "ilvl": 0,
+          "req": 60,
+          "armorType": "shield",
+          "weaponType": null,
+          "inventoryType": "SHIELD",
+          "stats": {
+            "sta": 14,
+            "armor": 2291
+          },
+          "dps": null,
+          "speed": null,
+          "effect": null,
+          "enchant": null
+        },
+        {
           "slot": "ranged",
           "armorySlot": "ranged",
-          "itemId": 249398,
-          "name": "Polished Driftwood Icon",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/310733.jpg",
+          "itemId": 22395,
+          "name": "Totem of Rage",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134919.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 20,
+          "req": 52,
           "armorType": "totem",
           "weaponType": null,
           "inventoryType": "RELIC",
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: Allows 8% of your Mana regeneration to continue while casting.",
+          "effect": "Equip: Increases the damage of your Shock spells by 2%.",
           "enchant": null
         },
         {
@@ -4196,20 +4230,21 @@
         {
           "slot": "shoulder",
           "armorySlot": "shoulder",
-          "itemId": 11842,
-          "name": "Lead Surveyor's Mantle",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135046.jpg",
+          "itemId": 272489,
+          "name": "Premier Linked Shoulders",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135035.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 50,
+          "req": 55,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "SHOULDER",
           "stats": {
-            "int": 14,
-            "sp": 15,
-            "spi": 9,
-            "armor": 246
+            "int": 6,
+            "str": 10,
+            "sta": 19,
+            "sp": 7,
+            "armor": 266
           },
           "dps": null,
           "speed": null,
@@ -4243,26 +4278,23 @@
         {
           "slot": "mainhand",
           "armorySlot": "weapon",
-          "itemId": 19323,
-          "name": "The Unstoppable Force",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133050.jpg",
+          "itemId": 19324,
+          "name": "The Lobotomizer",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135330.jpg",
           "quality": "epic",
           "ilvl": 0,
           "req": 55,
           "armorType": null,
-          "weaponType": "mace",
-          "inventoryType": "TWOHWEAPON",
-          "stats": {
-            "str": 18,
-            "sta": 17
-          },
-          "dps": 56.527775,
-          "speed": 3.6,
-          "effect": "Chance on hit: Stuns target for 1 sec.",
+          "weaponType": "dagger",
+          "inventoryType": "WEAPON",
+          "stats": {},
+          "dps": 43.333332,
+          "speed": 1.8,
+          "effect": "Chance on hit: Wounds the target for 200 to 300 damage and increases the casting time of all spells by 25% for 30 sec.",
           "enchant": {
-            "enchantId": 1900,
-            "name": "Enchant Weapon - Crusader",
-            "label": "Enchanted: Crusader"
+            "enchantId": 1664,
+            "name": null,
+            "label": "Rockbiter 7"
           }
         },
         {
@@ -4321,7 +4353,7 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "138e0cef3b48",
+    "renderHash": "a530657190b1",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
     "avatarHash": "496cec87cb6a"
   },
@@ -4329,7 +4361,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-17T23:37:58.495Z",
+    "fetchedAt": "2026-12-18T05:18:24.044Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
