@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-18T05:18:24.044Z",
+    "fetchedAt": "2026-12-18T12:41:19.292Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-18T05:18:24.044Z",
+    "fetchedAt": "2026-12-18T12:41:19.292Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-18T05:18:24.044Z",
+    "fetchedAt": "2026-12-18T12:41:19.292Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1312,11 +1312,11 @@
       "ilvl": null,
       "honorableKills": 97,
       "region": "us",
-      "updatedAt": "2026-12-18T00:10:56Z",
+      "updatedAt": "2026-12-18T06:54:26Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4548,
+          "value": 4788,
           "percent": false
         },
         {
@@ -1331,12 +1331,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 145,
+          "value": 144,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 155,
+          "value": 149,
           "percent": false
         },
         {
@@ -1346,12 +1346,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 223,
+          "value": 239,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 0.010000612,
+          "value": 1,
           "percent": true
         },
         {
@@ -1366,7 +1366,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 98,
+          "value": 60,
           "percent": false
         },
         {
@@ -1381,7 +1381,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 312,
+          "value": 328,
           "percent": false
         },
         {
@@ -1391,7 +1391,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 81.60774,
+          "value": 83.95499,
           "percent": false
         },
         {
@@ -1401,17 +1401,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 105,
+          "value": 119,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1340,
+          "value": 1369,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 25.593079,
+          "value": 28.774792,
           "percent": true
         },
         {
@@ -1550,20 +1550,19 @@
         {
           "slot": "back",
           "armorySlot": "back",
-          "itemId": 11812,
-          "name": "Cape of the Fire Salamander",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133770.jpg",
+          "itemId": 12967,
+          "name": "Bloodmoon Cloak",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133757.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 53,
+          "req": 58,
           "armorType": "cloth",
           "weaponType": null,
           "inventoryType": "CLOAK",
           "stats": {
-            "sta": 9,
-            "fireRes": 12,
-            "spi": 6,
-            "armor": 41
+            "sta": 17,
+            "arcaneRes": 5,
+            "armor": 45
           },
           "dps": null,
           "speed": null,
@@ -1596,20 +1595,19 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 18043,
-          "name": "Coal Miner Boots",
+          "itemId": 18716,
+          "name": "Ash Covered Boots",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132542.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 52,
+          "req": 56,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "str": 9,
-            "sta": 17,
-            "fireRes": 6,
-            "armor": 112
+            "agi": 13,
+            "sta": 13,
+            "armor": 118
           },
           "dps": null,
           "speed": null,
@@ -1619,20 +1617,20 @@
         {
           "slot": "hands",
           "armorySlot": "hand",
-          "itemId": 15708,
-          "name": "Blight Leather Gloves",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132959.jpg",
-          "quality": "uncommon",
+          "itemId": 226802,
+          "name": "Feralheart Grips",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132951.jpg",
+          "quality": "epic",
           "ilvl": 0,
           "req": null,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "HAND",
           "stats": {
-            "agi": 13,
-            "str": 8,
-            "sta": 8,
-            "armor": 94
+            "agi": 7,
+            "str": 11,
+            "sta": 15,
+            "armor": 108
           },
           "dps": null,
           "speed": null,
@@ -1705,19 +1703,18 @@
         {
           "slot": "legs",
           "armorySlot": "leg",
-          "itemId": 270115,
-          "name": "Leggings of Freedom and Sorrow",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134591.jpg",
+          "itemId": 12963,
+          "name": "Blademaster Leggings",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": null,
+          "req": 58,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "LEGS",
           "stats": {
-            "agi": 16,
-            "sta": 18,
-            "armor": 138
+            "ap": 24,
+            "armor": 154
           },
           "dps": null,
           "speed": null,
@@ -1786,21 +1783,19 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 1490,
-          "name": "Guardian Talisman",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133438.jpg",
-          "quality": "uncommon",
+          "itemId": 12846,
+          "name": "Argent Dawn Commission",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133440.jpg",
+          "quality": "common",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
-          "stats": {
-            "sta": 9
-          },
+          "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Reduces the range enemies detect you by 10 yds for 15 sec. (15 Min Cooldown)",
+          "effect": null,
           "enchant": null
         },
         {
@@ -1829,20 +1824,20 @@
         {
           "slot": "waist",
           "armorySlot": "waist",
-          "itemId": 252460,
-          "name": "Warden's Leather Belt",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132495.jpg",
+          "itemId": 226797,
+          "name": "Feralheart Waistguard",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132504.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 30,
+          "req": null,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "WAIST",
           "stats": {
-            "agi": 6,
-            "str": 6,
-            "sta": 9,
-            "armor": 63
+            "agi": 9,
+            "str": 11,
+            "sta": 18,
+            "armor": 102
           },
           "dps": null,
           "speed": null,
@@ -1852,19 +1847,23 @@
         {
           "slot": "mainhand",
           "armorySlot": "weapon",
-          "itemId": 14531,
-          "name": "Frightskull Shaft",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133050.jpg",
+          "itemId": 276403,
+          "name": "Scarlet Bonebreaker",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133488.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 54,
+          "req": 55,
           "armorType": null,
           "weaponType": "mace",
           "inventoryType": "TWOHWEAPON",
-          "stats": {},
-          "dps": 50.441174,
-          "speed": 3.4,
-          "effect": "Chance on hit: Deals 16 Shadow damage every 2 sec for 14 sec and lowers their attack power by 92 for 14 sec.",
+          "stats": {
+            "sta": 23,
+            "ap": 22,
+            "spi": 15
+          },
+          "dps": 51.388885,
+          "speed": 3.6,
+          "effect": null,
           "enchant": null
         },
         {
@@ -1930,13 +1929,13 @@
     "renderFile": "characters/ffsparky-jr.png",
     "renderHash": "6782cf887971",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "e5f7c52fb439"
+    "avatarHash": "1d87b3cf84ab"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-18T05:18:24.044Z",
+    "fetchedAt": "2026-12-18T12:41:19.292Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2382,7 +2381,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-18T05:18:24.044Z",
+    "fetchedAt": "2026-12-18T12:41:19.292Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -2400,13 +2399,13 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 169,
+      "honorableKills": 171,
       "region": "us",
-      "updatedAt": "2026-12-17T19:30:54Z",
+      "updatedAt": "2026-12-18T06:22:14Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3853,
+          "value": 3988,
           "percent": false
         },
         {
@@ -2426,7 +2425,7 @@
         },
         {
           "key": "AGILITY",
-          "value": 236,
+          "value": 258,
           "percent": false
         },
         {
@@ -2436,12 +2435,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 174,
+          "value": 183,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 17.642,
+          "value": 18.401,
           "percent": true
         },
         {
@@ -2471,7 +2470,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 671,
+          "value": 681,
           "percent": false
         },
         {
@@ -2481,7 +2480,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 83.113754,
+          "value": 83.82804,
           "percent": false
         },
         {
@@ -2496,17 +2495,17 @@
         },
         {
           "key": "ARMOR",
-          "value": 1508,
+          "value": 1566,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 17.124,
+          "value": 18.682,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 4.84,
+          "value": 4.88,
           "percent": true
         },
         {
@@ -2932,18 +2931,19 @@
         {
           "slot": "shoulder",
           "armorySlot": "shoulder",
-          "itemId": 12082,
-          "name": "Wyrmhide Spaulders",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135047.jpg",
-          "quality": "uncommon",
+          "itemId": 16708,
+          "name": "Shadowcraft Spaulders",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135038.jpg",
+          "quality": "rare",
           "ilvl": 0,
-          "req": null,
+          "req": 55,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "SHOULDER",
           "stats": {
-            "ap": 12,
-            "armor": 113
+            "agi": 22,
+            "sta": 9,
+            "armor": 127
           },
           "dps": null,
           "speed": null,
@@ -3058,13 +3058,13 @@
     "renderFile": "characters/spooky-guyy.png",
     "renderHash": "b5a33b8c93a5",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "1e2d201e4059"
+    "avatarHash": "f2a8f41e2e72"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-18T05:18:24.044Z",
+    "fetchedAt": "2026-12-18T12:41:19.292Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3674,20 +3674,20 @@
           "primary": false
         }
       ],
-      "portraitUrl": "https://render.worldofwarcraft.com/forever-us/character/155/8913819-avatar.jpg",
-      "modelUrl": "https://render.worldofwarcraft.com/forever-us/character/155/8913819-main-raw.png",
+      "portraitUrl": "https://render.worldofwarcraft.com/forever-us/character/6924/155/8913819-avatar.jpg",
+      "modelUrl": "https://render.worldofwarcraft.com/forever-us/character/6924/155/8913819-main-raw.png",
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "827cd9613cec",
+    "renderHash": "6a8d613f25f8",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "1e6d6e29f534"
+    "avatarHash": "122f5d56ceda"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-18T05:18:24.044Z",
+    "fetchedAt": "2026-12-18T12:41:19.292Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -4353,15 +4353,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "a530657190b1",
+    "renderHash": "1cd312a0cee1",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "496cec87cb6a"
+    "avatarHash": "2d9aee84c5ec"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-18T05:18:24.044Z",
+    "fetchedAt": "2026-12-18T12:41:19.292Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
