@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-18T12:41:19.292Z",
+    "fetchedAt": "2026-12-18T18:05:59.767Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-18T12:41:19.292Z",
+    "fetchedAt": "2026-12-18T18:05:59.767Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-18T12:41:19.292Z",
+    "fetchedAt": "2026-12-18T18:05:59.767Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1927,15 +1927,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "6782cf887971",
+    "renderHash": "b57a6c898c27",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "1d87b3cf84ab"
+    "avatarHash": "22b0770c5c3d"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-18T12:41:19.292Z",
+    "fetchedAt": "2026-12-18T18:05:59.767Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2381,7 +2381,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-18T12:41:19.292Z",
+    "fetchedAt": "2026-12-18T18:05:59.767Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -3056,15 +3056,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "b5a33b8c93a5",
+    "renderHash": "5994ad1c32d3",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "f2a8f41e2e72"
+    "avatarHash": "cc879c0e0d9c"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-18T12:41:19.292Z",
+    "fetchedAt": "2026-12-18T18:05:59.767Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3072,7 +3072,7 @@
     "character": {
       "name": "Sir",
       "surname": "Stackers",
-      "level": 37,
+      "level": 38,
       "classId": "warrior",
       "className": "Warrior",
       "race": "Undead",
@@ -3082,13 +3082,13 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 47,
+      "honorableKills": 48,
       "region": "us",
-      "updatedAt": "2026-12-18T04:55:33Z",
+      "updatedAt": "2026-12-18T16:31:49Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 2245,
+          "value": 2416,
           "percent": false
         },
         {
@@ -3103,12 +3103,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 170,
+          "value": 172,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 52,
+          "value": 53,
           "percent": false
         },
         {
@@ -3118,12 +3118,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 132,
+          "value": 141,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 11.184,
+          "value": 12.968201,
           "percent": true
         },
         {
@@ -3138,7 +3138,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 296,
+          "value": 176,
           "percent": false
         },
         {
@@ -3153,7 +3153,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 486,
+          "value": 493,
           "percent": false
         },
         {
@@ -3163,7 +3163,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 74.48604,
+          "value": 75.01604,
           "percent": false
         },
         {
@@ -3178,22 +3178,22 @@
         },
         {
           "key": "ARMOR",
-          "value": 1695,
+          "value": 1602,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 4.264,
+          "value": 4.0882,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 8,
+          "value": 7.88,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 5,
+          "value": 4.88,
           "percent": true
         }
       ],
@@ -3279,13 +3279,13 @@
         {
           "id": "fury",
           "name": "Fury",
-          "spent": 2,
+          "spent": 3,
           "active": true,
           "talents": [
             {
               "name": "Cruelty",
-              "rank": 2,
-              "description": "Improves your chance to get a critical strike with melee attacks by 2%."
+              "rank": 3,
+              "description": "Improves your chance to get a critical strike with melee attacks by 3%."
             }
           ]
         }
@@ -3393,18 +3393,19 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 6686,
-          "name": "Tusken Helm",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
+          "itemId": 7719,
+          "name": "Raging Berserker's Helm",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133127.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 29,
+          "req": 37,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
             "str": 13,
-            "armor": 188
+            "sta": 8,
+            "armor": 213
           },
           "dps": null,
           "speed": null,
@@ -3687,7 +3688,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-18T12:41:19.292Z",
+    "fetchedAt": "2026-12-18T18:05:59.767Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -3705,13 +3706,13 @@
       "rulesetId": 1,
       "guild": "Glurp Glurp",
       "ilvl": null,
-      "honorableKills": 3662,
+      "honorableKills": 3875,
       "region": "us",
-      "updatedAt": "2026-12-18T04:39:04Z",
+      "updatedAt": "2026-12-18T16:27:16Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 5590,
+          "value": 5650,
           "percent": false
         },
         {
@@ -3726,7 +3727,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 155,
+          "value": 173,
           "percent": false
         },
         {
@@ -3741,12 +3742,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 306,
+          "value": 310,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 9.900801,
+          "value": 16.0208,
           "percent": true
         },
         {
@@ -3776,7 +3777,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 1380,
+          "value": 718,
           "percent": false
         },
         {
@@ -3786,7 +3787,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 144.77046,
+          "value": 109.9826,
           "percent": false
         },
         {
@@ -3801,7 +3802,7 @@
         },
         {
           "key": "ARMOR",
-          "value": 4583,
+          "value": 2292,
           "percent": false
         },
         {
@@ -3928,7 +3929,7 @@
             {
               "name": "Maelstrom Weapon",
               "rank": 1,
-              "description": "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a 18% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec."
+              "description": "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a 36% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec."
             },
             {
               "name": "Rage of the Farseer",
@@ -4150,27 +4151,6 @@
           "enchant": null
         },
         {
-          "slot": "offhand",
-          "armorySlot": "offhand",
-          "itemId": 19321,
-          "name": "The Immovable Object",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135835.jpg",
-          "quality": "epic",
-          "ilvl": 0,
-          "req": 60,
-          "armorType": "shield",
-          "weaponType": null,
-          "inventoryType": "SHIELD",
-          "stats": {
-            "sta": 14,
-            "armor": 2291
-          },
-          "dps": null,
-          "speed": null,
-          "effect": null,
-          "enchant": null
-        },
-        {
           "slot": "ranged",
           "armorySlot": "ranged",
           "itemId": 22395,
@@ -4278,23 +4258,26 @@
         {
           "slot": "mainhand",
           "armorySlot": "weapon",
-          "itemId": 19324,
-          "name": "The Lobotomizer",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135330.jpg",
+          "itemId": 19323,
+          "name": "The Unstoppable Force",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133050.jpg",
           "quality": "epic",
           "ilvl": 0,
           "req": 55,
           "armorType": null,
-          "weaponType": "dagger",
-          "inventoryType": "WEAPON",
-          "stats": {},
-          "dps": 43.333332,
-          "speed": 1.8,
-          "effect": "Chance on hit: Wounds the target for 200 to 300 damage and increases the casting time of all spells by 25% for 30 sec.",
+          "weaponType": "mace",
+          "inventoryType": "TWOHWEAPON",
+          "stats": {
+            "str": 18,
+            "sta": 17
+          },
+          "dps": 56.527775,
+          "speed": 3.6,
+          "effect": "Chance on hit: Stuns target for 1 sec.",
           "enchant": {
-            "enchantId": 1664,
-            "name": null,
-            "label": "Rockbiter 7"
+            "enchantId": 1900,
+            "name": "Enchant Weapon - Crusader",
+            "label": "Enchanted: Crusader"
           }
         },
         {
@@ -4361,7 +4344,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-18T12:41:19.292Z",
+    "fetchedAt": "2026-12-18T18:05:59.767Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
