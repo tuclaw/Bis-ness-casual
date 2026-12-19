@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-19T06:19:36.863Z",
+    "fetchedAt": "2026-12-19T13:13:50.904Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-19T06:19:36.863Z",
+    "fetchedAt": "2026-12-19T13:13:50.904Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-19T06:19:36.863Z",
+    "fetchedAt": "2026-12-19T13:13:50.904Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1310,18 +1310,18 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 141,
+      "honorableKills": 142,
       "region": "us",
-      "updatedAt": "2026-12-19T03:53:27Z",
+      "updatedAt": "2026-12-19T08:01:01Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4698,
+          "value": 4758,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2584,
+          "value": 2659,
           "percent": false
         },
         {
@@ -1331,27 +1331,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 179,
+          "value": 172,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 149,
+          "value": 153,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 108,
+          "value": 113,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 233,
+          "value": 237,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 4,
+          "value": 4.3100004,
           "percent": true
         },
         {
@@ -1381,7 +1381,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 376,
+          "value": 362,
           "percent": false
         },
         {
@@ -1391,7 +1391,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 90.661964,
+          "value": 89.53986,
           "percent": false
         },
         {
@@ -1401,17 +1401,17 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 116,
+          "value": 112,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1369,
+          "value": 1377,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 18.774792,
+          "value": 18.974792,
           "percent": true
         },
         {
@@ -1685,19 +1685,25 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 19120,
-          "name": "Rune of the Guard Captain",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
-          "quality": "uncommon",
+          "itemId": 280074,
+          "name": "Scalding Flamehoof",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134060.jpg",
+          "quality": "rare",
           "ilvl": 0,
-          "req": null,
+          "req": 57,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
-          "stats": {},
+          "stats": {
+            "int": 4,
+            "agi": 4,
+            "str": 4,
+            "sta": 4,
+            "spi": 4
+          },
           "dps": null,
           "speed": null,
-          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
+          "effect": "Use: Increases Fire damage taken by 14% and movement speed by 14% for 20 sec. (5 Min Cooldown)",
           "enchant": null
         },
         {
@@ -1783,22 +1789,19 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 280060,
-          "name": "Lucky Shovelnose Tuft",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132184.jpg",
-          "quality": "rare",
+          "itemId": 19120,
+          "name": "Rune of the Guard Captain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
-          "req": 55,
+          "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
-          "stats": {
-            "str": 11,
-            "spi": 11
-          },
+          "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Increases your chance to Dodge by 5% for 15 sec. (5 Min Cooldown)",
+          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
           "enchant": null
         },
         {
@@ -1929,15 +1932,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "2de2bdcb509e",
+    "renderHash": "b93176ed6c08",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "4ce87f2b4cdc"
+    "avatarHash": "22b0770c5c3d"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-19T06:19:36.863Z",
+    "fetchedAt": "2026-12-19T13:13:50.904Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2383,7 +2386,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-19T06:19:36.863Z",
+    "fetchedAt": "2026-12-19T13:13:50.904Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -3078,15 +3081,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "3871222385ee",
+    "renderHash": "617d1161885c",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "1c5589e2e9a0"
+    "avatarHash": "cc879c0e0d9c"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-19T06:19:36.863Z",
+    "fetchedAt": "2026-12-19T13:13:50.904Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3710,15 +3713,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "fe427654f892",
+    "renderHash": "108425a0fc6a",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "e5e52e7374fa"
+    "avatarHash": "0b7895175382"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-19T06:19:36.863Z",
+    "fetchedAt": "2026-12-19T13:13:50.904Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -4366,15 +4369,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "f92bb26ced45",
+    "renderHash": "8ed99bb554f7",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "a14430efac83"
+    "avatarHash": "14efeb7e5ca7"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-19T06:19:36.863Z",
+    "fetchedAt": "2026-12-19T13:13:50.904Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
