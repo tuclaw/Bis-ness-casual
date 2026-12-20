@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-20T16:08:20.932Z",
+    "fetchedAt": "2026-12-20T20:03:03.696Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-20T16:08:20.932Z",
+    "fetchedAt": "2026-12-20T20:03:03.696Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-20T16:08:20.932Z",
+    "fetchedAt": "2026-12-20T20:03:03.696Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1935,15 +1935,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "b6797171c4d4",
+    "renderHash": "4cb0ddf21e69",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "40c6d4bc4730"
+    "avatarHash": "264990d82162"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-20T16:08:20.932Z",
+    "fetchedAt": "2026-12-20T20:03:03.696Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2389,10 +2389,10 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-20T16:08:20.932Z",
+    "fetchedAt": "2026-12-20T20:03:03.696Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
-    "mainSpec": "rogue-subtlety",
+    "mainSpec": "rogue-combat",
     "offSpec": "rogue-assassination",
     "character": {
       "name": "Spooky",
@@ -2407,9 +2407,9 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 236,
+      "honorableKills": 238,
       "region": "us",
-      "updatedAt": "2026-12-20T06:46:25Z",
+      "updatedAt": "2026-12-20T19:06:01Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -2448,7 +2448,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 18.7805,
+          "value": 20.7805,
           "percent": true
         },
         {
@@ -2488,7 +2488,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 92.78572,
+          "value": 89.92858,
           "percent": false
         },
         {
@@ -2508,7 +2508,7 @@
         },
         {
           "key": "DODGE",
-          "value": 18.480999,
+          "value": 19.481,
           "percent": true
         },
         {
@@ -2526,18 +2526,13 @@
         {
           "id": "assassination",
           "name": "Assassination",
-          "spent": 13,
+          "spent": 21,
           "active": true,
           "talents": [
             {
-              "name": "Improved Gouge",
-              "rank": 3,
-              "description": "Increases the duration of your Gouge ability by 1.5 sec."
-            },
-            {
               "name": "Malice",
-              "rank": 4,
-              "description": "Increases your critical strike chance with all attacks and Poisons by 4%."
+              "rank": 5,
+              "description": "Increases your critical strike chance with all attacks and Poisons by 5%."
             },
             {
               "name": "Ruthlessness",
@@ -2545,21 +2540,41 @@
               "description": "Gives your finishing moves a 60% chance to add a Combo Point to your target."
             },
             {
+              "name": "Improved Slice and Dice",
+              "rank": 3,
+              "description": "Increases the duration of your Slice and Dice ability by 45%."
+            },
+            {
               "name": "Vigor",
               "rank": 2,
               "description": "Increases your maximum Energy by 10."
             },
             {
-              "name": "Blood Splatter",
+              "name": "Lethality",
+              "rank": 2,
+              "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%."
+            },
+            {
+              "name": "Vile Poisons",
+              "rank": 4,
+              "description": "Increases the damage dealt by your poisons by 16% and gives your poisons an additional 32% chance to resist dispel effects."
+            },
+            {
+              "name": "Cold Blood",
               "rank": 1,
-              "description": "Increases the duration of your Rupture ability by 6 sec and your Garrote ability by 9 sec."
+              "description": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%."
+            },
+            {
+              "name": "Venom",
+              "rank": 1,
+              "description": "Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec."
             }
           ]
         },
         {
           "id": "combat",
           "name": "Combat",
-          "spent": 7,
+          "spent": 30,
           "active": true,
           "talents": [
             {
@@ -2573,92 +2588,64 @@
               "description": "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5."
             },
             {
+              "name": "Lightning Reflexes",
+              "rank": 1,
+              "description": "Increases your Dodge chance by 1%."
+            },
+            {
+              "name": "Precision",
+              "rank": 3,
+              "description": "Improves your chance to hit by 3%."
+            },
+            {
               "name": "Improved Sprint",
               "rank": 2,
               "description": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability."
-            }
-          ]
-        },
-        {
-          "id": "subtlety",
-          "name": "Subtlety",
-          "spent": 31,
-          "active": true,
-          "talents": [
+            },
             {
-              "name": "Master of Deception",
+              "name": "Endurance",
               "rank": 2,
-              "description": "Reduces the chance enemies have to detect you while in Stealth mode as if you were 2 levels higher."
+              "description": "Reduces the cooldown of your Sprint and Evasion abilities by 60%."
             },
             {
-              "name": "Opportunity",
-              "rank": 3,
-              "description": "Increases the damage dealt by your Backstab, Garrote, Ambush, and Mutilate abilities by 12%."
-            },
-            {
-              "name": "Dirty Deeds",
+              "name": "Composure",
               "rank": 2,
-              "description": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target."
+              "description": "Increases the Energy cost reduction of your Poised ability by 10."
             },
             {
-              "name": "Camouflage",
-              "rank": 3,
-              "description": "Reduces your speed penalty from your Stealth ability by 15% and reduces its cooldown by 6 sec."
+              "name": "Flawless Execution",
+              "rank": 1,
+              "description": "Reduces the Energy cost of your Eviscerate ability by 15."
             },
             {
-              "name": "Dirty Tricks",
+              "name": "Weapon Expertise",
               "rank": 2,
-              "description": "Reduces the Energy cost of your Sap and Blind abilities by 50%."
+              "description": "Reduces the chance for your attacks to be Dodged or Parried by 2%."
             },
             {
-              "name": "Initiative",
+              "name": "Aggression",
               "rank": 3,
-              "description": "Gives you a 100% chance to add an additional combo point to your target when using your Ambush, Garrote, or Cheap Shot ability."
+              "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
             },
             {
-              "name": "Premeditation",
-              "rank": 1,
-              "description": "Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost."
-            },
-            {
-              "name": "Serrated Blades",
-              "rank": 3,
-              "description": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%."
-            },
-            {
-              "name": "Elusiveness",
-              "rank": 1,
-              "description": "Reduces the cooldown of your Vanish and Blind abilities by 45 sec."
-            },
-            {
-              "name": "Ghostly Strike",
-              "rank": 1,
-              "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth.  Awards 1 combo point."
-            },
-            {
-              "name": "Quick Getaway",
+              "name": "Dual Wield Specialization",
               "rank": 2,
-              "description": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 30% for 3 sec after Sapping a target."
+              "description": "Increases the damage done by your off-hand weapon by 100%."
             },
             {
-              "name": "Preparation",
+              "name": "Blade Flurry",
               "rank": 1,
-              "description": "When activated, this ability immediately finishes the cooldown on your other Rogue abilities."
+              "description": "Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec."
             },
             {
-              "name": "Hemorrhage",
+              "name": "Hack and Slash",
               "rank": 1,
-              "description": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+              "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Sword: Your successful\r\n    melee attacks have a 1% chance\r\n    to trigger an extra attack on the \r\n    target.\r\n\r\n    Dagger/Fist: Increases your\r\n    critical strike chance by 1%.\r\n\r\n    Mace: Your attacks ignore 3% of\r\n    your target's armor."
             },
             {
-              "name": "Boot Knife",
+              "name": "Flash of Steel",
               "rank": 5,
-              "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
-            },
-            {
-              "name": "Death Mark",
-              "rank": 1,
-              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 410 damage cap\r\n   2 points: 24% stored, 686 damage cap\r\n   3 points: 36% stored, 962 damage cap\r\n   4 points: 48% stored, 1,237 damage cap\r\n   5 points: 60% stored, 1,513 damage cap"
+              "description": "Increases the Energy generated by your Shank ability by 15 and reduces its cooldown by 2.0 sec."
             }
           ]
         }
@@ -2807,10 +2794,10 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 10455,
-          "name": "Chained Essence of Eranikus",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135229.jpg",
-          "quality": "uncommon",
+          "itemId": 13965,
+          "name": "Blackhand's Breadth",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133604.jpg",
+          "quality": "rare",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
@@ -2819,7 +2806,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)",
+          "effect": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%. Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)",
           "enchant": null
         },
         {
@@ -2887,11 +2874,7 @@
           "dps": 40.588234,
           "speed": 1.7,
           "effect": null,
-          "enchant": {
-            "enchantId": 1643,
-            "name": "Dense Sharpening Stone",
-            "label": "Sharpened +8"
-          }
+          "enchant": null
         },
         {
           "slot": "ranged",
@@ -3085,15 +3068,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "e83326ad6894",
+    "renderHash": "16a4a156bc71",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "009cb0d49836"
+    "avatarHash": "4104df3366d8"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-20T16:08:20.932Z",
+    "fetchedAt": "2026-12-20T20:03:03.696Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3733,7 +3716,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-20T16:08:20.932Z",
+    "fetchedAt": "2026-12-20T20:03:03.696Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -4371,15 +4354,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "8ed99bb554f7",
+    "renderHash": "24dee3f9c775",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "14efeb7e5ca7"
+    "avatarHash": "498433a6b2df"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-20T16:08:20.932Z",
+    "fetchedAt": "2026-12-20T20:03:03.696Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
