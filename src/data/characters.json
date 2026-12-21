@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-20T23:31:24.111Z",
+    "fetchedAt": "2026-12-21T05:36:24.900Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-20T23:31:24.111Z",
+    "fetchedAt": "2026-12-21T05:36:24.900Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-20T23:31:24.111Z",
+    "fetchedAt": "2026-12-21T05:36:24.900Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1935,15 +1935,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "4cb0ddf21e69",
+    "renderHash": "e70915ada7f1",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "264990d82162"
+    "avatarHash": "50641e935c0c"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-20T23:31:24.111Z",
+    "fetchedAt": "2026-12-21T05:36:24.900Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2389,10 +2389,10 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-20T23:31:24.111Z",
+    "fetchedAt": "2026-12-21T05:36:24.900Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
-    "mainSpec": "rogue-combat",
+    "mainSpec": "rogue-subtlety",
     "offSpec": "rogue-assassination",
     "character": {
       "name": "Spooky",
@@ -2409,16 +2409,16 @@
       "ilvl": null,
       "honorableKills": 238,
       "region": "us",
-      "updatedAt": "2026-12-20T21:01:45Z",
+      "updatedAt": "2026-12-21T04:17Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3853,
+          "value": 4138,
           "percent": false
         },
         {
           "key": "ENERGY",
-          "value": 110,
+          "value": 100,
           "percent": false
         },
         {
@@ -2428,12 +2428,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 92,
+          "value": 107,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 269,
+          "value": 283,
           "percent": false
         },
         {
@@ -2443,12 +2443,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 174,
+          "value": 193,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 19.280499,
+          "value": 21.2635,
           "percent": true
         },
         {
@@ -2478,7 +2478,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 687,
+          "value": 694,
           "percent": false
         },
         {
@@ -2488,7 +2488,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 90.857155,
+          "value": 91.35714,
           "percent": false
         },
         {
@@ -2503,12 +2503,12 @@
         },
         {
           "key": "ARMOR",
-          "value": 1453,
+          "value": 1624,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 19.481,
+          "value": 19.447,
           "percent": true
         },
         {
@@ -2526,7 +2526,7 @@
         {
           "id": "assassination",
           "name": "Assassination",
-          "spent": 21,
+          "spent": 12,
           "active": true,
           "talents": [
             {
@@ -2541,40 +2541,25 @@
             },
             {
               "name": "Improved Slice and Dice",
-              "rank": 3,
-              "description": "Increases the duration of your Slice and Dice ability by 45%."
+              "rank": 2,
+              "description": "Increases the duration of your Slice and Dice ability by 30%."
             },
             {
-              "name": "Vigor",
-              "rank": 2,
-              "description": "Increases your maximum Energy by 10."
+              "name": "Blood Splatter",
+              "rank": 1,
+              "description": "Increases the duration of your Rupture ability by 6 sec and your Garrote ability by 9 sec."
             },
             {
               "name": "Lethality",
-              "rank": 2,
-              "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%."
-            },
-            {
-              "name": "Vile Poisons",
-              "rank": 4,
-              "description": "Increases the damage dealt by your poisons by 16% and gives your poisons an additional 32% chance to resist dispel effects."
-            },
-            {
-              "name": "Cold Blood",
               "rank": 1,
-              "description": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%."
-            },
-            {
-              "name": "Venom",
-              "rank": 1,
-              "description": "Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec."
+              "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 10%."
             }
           ]
         },
         {
           "id": "combat",
           "name": "Combat",
-          "spent": 30,
+          "spent": 8,
           "active": true,
           "talents": [
             {
@@ -2588,64 +2573,87 @@
               "description": "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5."
             },
             {
-              "name": "Lightning Reflexes",
-              "rank": 1,
-              "description": "Increases your Dodge chance by 1%."
-            },
-            {
               "name": "Precision",
               "rank": 3,
               "description": "Improves your chance to hit by 3%."
-            },
+            }
+          ]
+        },
+        {
+          "id": "subtlety",
+          "name": "Subtlety",
+          "spent": 31,
+          "active": true,
+          "talents": [
             {
-              "name": "Improved Sprint",
-              "rank": 2,
-              "description": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability."
-            },
-            {
-              "name": "Endurance",
-              "rank": 2,
-              "description": "Reduces the cooldown of your Sprint and Evasion abilities by 60%."
-            },
-            {
-              "name": "Composure",
-              "rank": 2,
-              "description": "Increases the Energy cost reduction of your Poised ability by 10."
-            },
-            {
-              "name": "Flawless Execution",
+              "name": "Master of Deception",
               "rank": 1,
-              "description": "Reduces the Energy cost of your Eviscerate ability by 15."
+              "description": "Reduces the chance enemies have to detect you while in Stealth mode as if you were 1 level higher."
             },
             {
-              "name": "Weapon Expertise",
-              "rank": 2,
-              "description": "Reduces the chance for your attacks to be Dodged or Parried by 2%."
-            },
-            {
-              "name": "Aggression",
-              "rank": 3,
-              "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
-            },
-            {
-              "name": "Dual Wield Specialization",
-              "rank": 2,
-              "description": "Increases the damage done by your off-hand weapon by 100%."
-            },
-            {
-              "name": "Blade Flurry",
-              "rank": 1,
-              "description": "Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec."
-            },
-            {
-              "name": "Hack and Slash",
-              "rank": 1,
-              "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Sword: Your successful\r\n    melee attacks have a 1% chance\r\n    to trigger an extra attack on the \r\n    target.\r\n\r\n    Dagger/Fist: Increases your\r\n    critical strike chance by 1%.\r\n\r\n    Mace: Your attacks ignore 3% of\r\n    your target's armor."
-            },
-            {
-              "name": "Flash of Steel",
+              "name": "Opportunity",
               "rank": 5,
-              "description": "Increases the Energy generated by your Shank ability by 15 and reduces its cooldown by 2.0 sec."
+              "description": "Increases the damage dealt by your Backstab, Garrote, Ambush, and Mutilate abilities by 20%."
+            },
+            {
+              "name": "Dirty Deeds",
+              "rank": 2,
+              "description": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target."
+            },
+            {
+              "name": "Camouflage",
+              "rank": 3,
+              "description": "Reduces your speed penalty from your Stealth ability by 15% and reduces its cooldown by 6 sec."
+            },
+            {
+              "name": "Dirty Tricks",
+              "rank": 2,
+              "description": "Reduces the Energy cost of your Sap and Blind abilities by 50%."
+            },
+            {
+              "name": "Initiative",
+              "rank": 3,
+              "description": "Gives you a 100% chance to add an additional combo point to your target when using your Ambush, Garrote, or Cheap Shot ability."
+            },
+            {
+              "name": "Premeditation",
+              "rank": 1,
+              "description": "Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost."
+            },
+            {
+              "name": "Serrated Blades",
+              "rank": 3,
+              "description": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%."
+            },
+            {
+              "name": "Ghostly Strike",
+              "rank": 1,
+              "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth.  Awards 1 combo point."
+            },
+            {
+              "name": "Quick Getaway",
+              "rank": 2,
+              "description": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 30% for 3 sec after Sapping a target."
+            },
+            {
+              "name": "Preparation",
+              "rank": 1,
+              "description": "When activated, this ability immediately finishes the cooldown on your other Rogue abilities."
+            },
+            {
+              "name": "Hemorrhage",
+              "rank": 1,
+              "description": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point."
+            },
+            {
+              "name": "Boot Knife",
+              "rank": 5,
+              "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
+            },
+            {
+              "name": "Death Mark",
+              "rank": 1,
+              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 421 damage cap\r\n   2 points: 24% stored, 704 damage cap\r\n   3 points: 36% stored, 987 damage cap\r\n   4 points: 48% stored, 1,270 damage cap\r\n   5 points: 60% stored, 1,553 damage cap"
             }
           ]
         }
@@ -2751,16 +2759,20 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 21524,
-          "name": "Red Winter Hat",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133169.jpg",
-          "quality": "uncommon",
+          "itemId": 12587,
+          "name": "Eye of Rend",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133148.jpg",
+          "quality": "rare",
           "ilvl": 0,
-          "req": null,
-          "armorType": "cosmetic",
+          "req": 58,
+          "armorType": "leather",
           "weaponType": null,
           "inventoryType": "HEAD",
-          "stats": {},
+          "stats": {
+            "str": 15,
+            "sta": 17,
+            "armor": 143
+          },
           "dps": null,
           "speed": null,
           "effect": null,
@@ -2897,18 +2909,18 @@
         {
           "slot": "finger",
           "armorySlot": "finger2",
-          "itemId": 275044,
-          "name": "Bloodsport Band",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133346.jpg",
+          "itemId": 272408,
+          "name": "Cutthroat's Signet",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": null,
+          "req": 60,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "FINGER",
           "stats": {
-            "sta": 6,
-            "ap": 22
+            "agi": 14,
+            "sta": 8
           },
           "dps": null,
           "speed": null,
@@ -3064,15 +3076,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "16a4a156bc71",
+    "renderHash": "4e19497c09fb",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "4104df3366d8"
+    "avatarHash": "63f099e32aee"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-20T23:31:24.111Z",
+    "fetchedAt": "2026-12-21T05:36:24.900Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3092,11 +3104,11 @@
       "ilvl": null,
       "honorableKills": 58,
       "region": "us",
-      "updatedAt": "2026-12-20T20:05:22Z",
+      "updatedAt": "2026-12-21T03:53:06Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3270,
+          "value": 3285,
           "percent": false
         },
         {
@@ -3111,7 +3123,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 191,
+          "value": 185,
           "percent": false
         },
         {
@@ -3126,12 +3138,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 189,
+          "value": 190,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 16.857498,
+          "value": 16.8975,
           "percent": true
         },
         {
@@ -3161,7 +3173,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 534,
+          "value": 542,
           "percent": false
         },
         {
@@ -3171,7 +3183,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 78.12032,
+          "value": 78.726036,
           "percent": false
         },
         {
@@ -3191,17 +3203,17 @@
         },
         {
           "key": "DODGE",
-          "value": 6.1375003,
+          "value": 6.1775002,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 9.12,
+          "value": 9.16,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 5.1200004,
+          "value": 5.1600003,
           "percent": true
         }
       ],
@@ -3424,18 +3436,19 @@
         {
           "slot": "finger",
           "armorySlot": "finger1",
-          "itemId": 12011,
-          "name": "Forest Hoop of the Bear",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133354.jpg",
-          "quality": "uncommon",
+          "itemId": 13095,
+          "name": "Assault Band",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133346.jpg",
+          "quality": "rare",
           "ilvl": 0,
-          "req": 36,
+          "req": 39,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "FINGER",
           "stats": {
-            "str": 6,
-            "sta": 6
+            "sta": 7,
+            "ap": 20,
+            "spi": 5
           },
           "dps": null,
           "speed": null,
@@ -3669,7 +3682,7 @@
       "professions": [
         {
           "name": "Mining",
-          "skill": 203,
+          "skill": 204,
           "max": 225,
           "primary": true
         },
@@ -3705,13 +3718,13 @@
     "renderFile": "characters/sir-stackers.png",
     "renderHash": "73a3a28038ef",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "0b7895175382"
+    "avatarHash": "76887fdd4f1d"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-20T23:31:24.111Z",
+    "fetchedAt": "2026-12-21T05:36:24.900Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -3731,16 +3744,16 @@
       "ilvl": null,
       "honorableKills": 3975,
       "region": "us",
-      "updatedAt": "2026-12-20T22:11:30Z",
+      "updatedAt": "2026-12-21T05:10:32Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4855,
+          "value": 5200,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 4435,
+          "value": 4285,
           "percent": false
         },
         {
@@ -3750,7 +3763,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 165,
+          "value": 178,
           "percent": false
         },
         {
@@ -3760,12 +3773,12 @@
         },
         {
           "key": "INTELLECT",
-          "value": 213,
+          "value": 203,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 257,
+          "value": 280,
           "percent": false
         },
         {
@@ -3800,7 +3813,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 715,
+          "value": 731,
           "percent": false
         },
         {
@@ -3810,37 +3823,37 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 109.764,
+          "value": 110.92985,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 107,
-          "percent": false
-        },
-        {
-          "key": "MANAREGEN",
           "value": 108,
           "percent": false
         },
         {
+          "key": "MANAREGEN",
+          "value": 100,
+          "percent": false
+        },
+        {
           "key": "ARMOR",
-          "value": 2268,
+          "value": 2325,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 6.0686016,
+          "value": 6.1086016,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 5.04,
+          "value": 5.08,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 5.04,
+          "value": 5.08,
           "percent": true
         }
       ],
@@ -3974,19 +3987,19 @@
         {
           "slot": "back",
           "armorySlot": "back",
-          "itemId": 12968,
-          "name": "Frostweaver Cape",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133770.jpg",
+          "itemId": 272411,
+          "name": "Arcanoweave Cloak",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133757.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 58,
+          "req": 60,
           "armorType": "cloth",
           "weaponType": null,
           "inventoryType": "CLOAK",
           "stats": {
-            "int": 13,
-            "frostRes": 10,
-            "armor": 45
+            "int": 8,
+            "sp": 16,
+            "armor": 46
           },
           "dps": null,
           "speed": null,
@@ -4019,25 +4032,30 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 22240,
-          "name": "Greaves of Withering Despair",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132547.jpg",
+          "itemId": 272609,
+          "name": "Premier Linked Greaves",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132541.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 48,
+          "req": 55,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "int": 10,
-            "sta": 10,
-            "sp": 11,
-            "armor": 218
+            "int": 5,
+            "str": 8,
+            "sta": 17,
+            "sp": 7,
+            "armor": 244
           },
           "dps": null,
           "speed": null,
-          "effect": null,
-          "enchant": null
+          "effect": "Equip: Increases the speed of your Ghost Wolf ability by 15%.",
+          "enchant": {
+            "enchantId": 8737,
+            "name": "Enchant Boots - Speed",
+            "label": "Enchanted: Speed Increase"
+          }
         },
         {
           "slot": "hands",
@@ -4255,21 +4273,20 @@
         {
           "slot": "waist",
           "armorySlot": "waist",
-          "itemId": 227018,
-          "name": "Girdle of The Five Thunders",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132505.jpg",
-          "quality": "rare",
+          "itemId": 272540,
+          "name": "Premier Legionnaire's Linked Waistband",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132503.jpg",
+          "quality": "epic",
           "ilvl": 0,
-          "req": null,
+          "req": 60,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "WAIST",
           "stats": {
-            "int": 11,
-            "str": 10,
-            "sta": 11,
-            "sp": 8,
-            "armor": 214
+            "int": 12,
+            "str": 15,
+            "sta": 27,
+            "armor": 244
           },
           "dps": null,
           "speed": null,
@@ -4357,15 +4374,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "24dee3f9c775",
+    "renderHash": "597c8a6a7daf",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "498433a6b2df"
+    "avatarHash": "2d9aee84c5ec"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-20T23:31:24.111Z",
+    "fetchedAt": "2026-12-21T05:36:24.900Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
