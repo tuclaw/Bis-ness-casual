@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-22T11:33:20.638Z",
+    "fetchedAt": "2026-12-22T19:17:36.995Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-22T11:33:20.638Z",
+    "fetchedAt": "2026-12-22T19:17:36.995Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-22T11:33:20.638Z",
+    "fetchedAt": "2026-12-22T19:17:36.995Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1941,15 +1941,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "f8fb7a4b43c4",
+    "renderHash": "e590f06f9890",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "6bedbd90d65f"
+    "avatarHash": "08038c9aa6de"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-22T11:33:20.638Z",
+    "fetchedAt": "2026-12-22T19:17:36.995Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2395,7 +2395,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-22T11:33:20.638Z",
+    "fetchedAt": "2026-12-22T19:17:36.995Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-combat",
@@ -3075,15 +3075,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "0e699adb8843",
+    "renderHash": "5cab57379cb6",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "f08a438a2326"
+    "avatarHash": "1125ffafa548"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-22T11:33:20.638Z",
+    "fetchedAt": "2026-12-22T19:17:36.995Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3103,7 +3103,7 @@
       "ilvl": null,
       "honorableKills": 64,
       "region": "us",
-      "updatedAt": "2026-12-22T06:03:49Z",
+      "updatedAt": "2026-12-22T18:58:44Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -3142,7 +3142,7 @@
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 6,
+          "value": 10.4286,
           "percent": true
         },
         {
@@ -3202,17 +3202,17 @@
         },
         {
           "key": "DODGE",
-          "value": 4.6686,
+          "value": 4.8286004,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 9.879999,
+          "value": 10.04,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.88,
+          "value": 5.04,
           "percent": true
         }
       ],
@@ -3715,15 +3715,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "d19b8c986b6a",
+    "renderHash": "13308834ff4f",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "f0fe9f9d17ac"
+    "avatarHash": "4c14b4b3ddf8"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-22T11:33:20.638Z",
+    "fetchedAt": "2026-12-22T19:17:36.995Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -3743,11 +3743,11 @@
       "ilvl": null,
       "honorableKills": 3978,
       "region": "us",
-      "updatedAt": "2026-12-22T05:45:44Z",
+      "updatedAt": "2026-12-22T13:54:20Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4855,
+          "value": 4780,
           "percent": false
         },
         {
@@ -3777,7 +3777,7 @@
         },
         {
           "key": "STAMINA",
-          "value": 257,
+          "value": 252,
           "percent": false
         },
         {
@@ -3812,7 +3812,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 709,
+          "value": 691,
           "percent": false
         },
         {
@@ -3822,7 +3822,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 109.326805,
+          "value": 108.01522,
           "percent": false
         },
         {
@@ -4165,18 +4165,18 @@
         {
           "slot": "neck",
           "armorySlot": "neck",
-          "itemId": 19095,
-          "name": "Frostwolf Legionnaire's Pendant",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133303.jpg",
+          "itemId": 16309,
+          "name": "Drakefire Amulet",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133444.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 55,
+          "req": 50,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "NECK",
           "stats": {
-            "sta": 15,
-            "ap": 18
+            "sta": 10,
+            "fireRes": 15
           },
           "dps": null,
           "speed": null,
@@ -4369,15 +4369,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "d2a136bbce87",
+    "renderHash": "0eba1cc27dfb",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "b500ace64d88"
+    "avatarHash": "8d8383add314"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-22T11:33:20.638Z",
+    "fetchedAt": "2026-12-22T19:17:36.995Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
