@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-23T07:13:26.848Z",
+    "fetchedAt": "2026-12-23T14:53:33.402Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-23T07:13:26.848Z",
+    "fetchedAt": "2026-12-23T14:53:33.402Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-23T07:13:26.848Z",
+    "fetchedAt": "2026-12-23T14:53:33.402Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1312,11 +1312,11 @@
       "ilvl": null,
       "honorableKills": 148,
       "region": "us",
-      "updatedAt": "2026-12-23T01:57:40Z",
+      "updatedAt": "2026-12-23T08:19:54Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4728,
+          "value": 4653,
           "percent": false
         },
         {
@@ -1331,12 +1331,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 143,
+          "value": 133,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 177,
+          "value": 158,
           "percent": false
         },
         {
@@ -1346,12 +1346,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 235,
+          "value": 230,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 4.9999995,
+          "value": 6,
           "percent": true
         },
         {
@@ -1381,7 +1381,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 290,
+          "value": 270,
           "percent": false
         },
         {
@@ -1391,7 +1391,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 80.90921,
+          "value": 79.30617,
           "percent": false
         },
         {
@@ -1406,12 +1406,12 @@
         },
         {
           "key": "ARMOR",
-          "value": 1430,
+          "value": 1392,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 26.174793,
+          "value": 25.464794,
           "percent": true
         },
         {
@@ -1650,9 +1650,9 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 11925,
-          "name": "Ghostshroud",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133143.jpg",
+          "itemId": 13404,
+          "name": "Mask of the Unforgiven",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133693.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": 52,
@@ -1660,10 +1660,7 @@
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "agi": 19,
-            "str": 10,
-            "sta": 18,
-            "shadowRes": 5,
+            "sta": 13,
             "armor": 132
           },
           "dps": null,
@@ -1941,15 +1938,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "c3eb6f7c804b",
+    "renderHash": "e18b5ad15a34",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "4cdea24d998d"
+    "avatarHash": "6fe165742228"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-23T07:13:26.848Z",
+    "fetchedAt": "2026-12-23T14:53:33.402Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2395,7 +2392,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-23T07:13:26.848Z",
+    "fetchedAt": "2026-12-23T14:53:33.402Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -2415,8 +2412,119 @@
       "ilvl": null,
       "honorableKills": 244,
       "region": "us",
-      "updatedAt": "2026-12-23T06:14:49Z",
-      "stats": [],
+      "updatedAt": "2026-12-23T13:06:37Z",
+      "stats": [
+        {
+          "key": "HEALTH",
+          "value": 4108,
+          "percent": false
+        },
+        {
+          "key": "ENERGY",
+          "value": 100,
+          "percent": false
+        },
+        {
+          "key": "MOVEMENTSPEED",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "STRENGTH",
+          "value": 107,
+          "percent": false
+        },
+        {
+          "key": "AGILITY",
+          "value": 270,
+          "percent": false
+        },
+        {
+          "key": "INTELLECT",
+          "value": 33,
+          "percent": false
+        },
+        {
+          "key": "STAMINA",
+          "value": 191,
+          "percent": false
+        },
+        {
+          "key": "CRITICALSTRIKE",
+          "value": 21.815,
+          "percent": true
+        },
+        {
+          "key": "HASTE",
+          "value": 0,
+          "percent": true
+        },
+        {
+          "key": "MASTERY",
+          "value": 0,
+          "percent": true
+        },
+        {
+          "key": "BONUSARMOR",
+          "value": 140,
+          "percent": false
+        },
+        {
+          "key": "VERSATILITY",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "AVOIDANCE",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "ATTACKPOWER",
+          "value": 681,
+          "percent": false
+        },
+        {
+          "key": "ATTACKSPEED",
+          "value": 1.8,
+          "percent": false
+        },
+        {
+          "key": "ATTACKDPS",
+          "value": 90.42857,
+          "percent": false
+        },
+        {
+          "key": "SPELLPOWER",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "MANAREGEN",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "ARMOR",
+          "value": 1698,
+          "percent": false
+        },
+        {
+          "key": "DODGE",
+          "value": 18.869999,
+          "percent": true
+        },
+        {
+          "key": "PARRY",
+          "value": 5.2400002,
+          "percent": true
+        },
+        {
+          "key": "BLOCK",
+          "value": 0,
+          "percent": true
+        }
+      ],
       "specs": [
         {
           "id": "assassination",
@@ -2548,7 +2656,7 @@
             {
               "name": "Death Mark",
               "rank": 1,
-              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 397 damage cap\r\n   2 points: 24% stored, 659 damage cap\r\n   3 points: 36% stored, 921 damage cap\r\n   4 points: 48% stored, 1,183 damage cap\r\n   5 points: 60% stored, 1,446 damage cap"
+              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 422 damage cap\r\n   2 points: 24% stored, 705 damage cap\r\n   3 points: 36% stored, 988 damage cap\r\n   4 points: 48% stored, 1,271 damage cap\r\n   5 points: 60% stored, 1,555 damage cap"
             }
           ]
         }
@@ -2972,15 +3080,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "bb72f82a3e4a",
+    "renderHash": "34c009a6ab7c",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "242bb75d72aa"
+    "avatarHash": "1d384aba1db7"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-23T07:13:26.848Z",
+    "fetchedAt": "2026-12-23T14:53:33.402Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3625,15 +3733,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "af3969f31b6f",
+    "renderHash": "848660b52044",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "60934c087a8c"
+    "avatarHash": "ecdd0f9773a0"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-23T07:13:26.848Z",
+    "fetchedAt": "2026-12-23T14:53:33.402Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -4295,7 +4403,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-23T07:13:26.848Z",
+    "fetchedAt": "2026-12-23T14:53:33.402Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
