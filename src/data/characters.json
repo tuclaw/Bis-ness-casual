@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-23T14:53:33.402Z",
+    "fetchedAt": "2026-12-23T20:39:51.092Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-23T14:53:33.402Z",
+    "fetchedAt": "2026-12-23T20:39:51.092Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-23T14:53:33.402Z",
+    "fetchedAt": "2026-12-23T20:39:51.092Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1312,11 +1312,11 @@
       "ilvl": null,
       "honorableKills": 148,
       "region": "us",
-      "updatedAt": "2026-12-23T08:19:54Z",
+      "updatedAt": "2026-12-23T17:03:40Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4653,
+          "value": 4593,
           "percent": false
         },
         {
@@ -1331,12 +1331,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 133,
+          "value": 140,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 158,
+          "value": 172,
           "percent": false
         },
         {
@@ -1346,7 +1346,7 @@
         },
         {
           "key": "STAMINA",
-          "value": 230,
+          "value": 226,
           "percent": false
         },
         {
@@ -1366,7 +1366,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 60,
+          "value": 50,
           "percent": false
         },
         {
@@ -1381,7 +1381,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 270,
+          "value": 284,
           "percent": false
         },
         {
@@ -1391,7 +1391,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 79.30617,
+          "value": 80.42828,
           "percent": false
         },
         {
@@ -1406,12 +1406,12 @@
         },
         {
           "key": "ARMOR",
-          "value": 1392,
+          "value": 1411,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 25.464794,
+          "value": 25.964794,
           "percent": true
         },
         {
@@ -1560,19 +1560,20 @@
         {
           "slot": "back",
           "armorySlot": "back",
-          "itemId": 11930,
-          "name": "The Emperor's New Cape",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133772.jpg",
+          "itemId": 13397,
+          "name": "Stoneskin Gargoyle Cape",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133771.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 55,
+          "req": 57,
           "armorType": "cloth",
           "weaponType": null,
           "inventoryType": "CLOAK",
           "stats": {
             "agi": 8,
-            "sta": 16,
-            "armor": 43
+            "str": 7,
+            "sta": 14,
+            "armor": 44
           },
           "dps": null,
           "speed": null,
@@ -1671,18 +1672,18 @@
         {
           "slot": "finger",
           "armorySlot": "finger1",
-          "itemId": 276396,
-          "name": "Ezra's Seal of Authenticity",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133363.jpg",
+          "itemId": 272408,
+          "name": "Cutthroat's Signet",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 54,
+          "req": 60,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "FINGER",
           "stats": {
-            "str": 9,
-            "sta": 12
+            "agi": 14,
+            "sta": 8
           },
           "dps": null,
           "speed": null,
@@ -1775,9 +1776,9 @@
         {
           "slot": "finger",
           "armorySlot": "finger2",
-          "itemId": 11669,
-          "name": "Naglering",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133347.jpg",
+          "itemId": 276396,
+          "name": "Ezra's Seal of Authenticity",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133363.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": 54,
@@ -1785,11 +1786,12 @@
           "weaponType": null,
           "inventoryType": "FINGER",
           "stats": {
-            "sta": 10
+            "str": 9,
+            "sta": 12
           },
           "dps": null,
           "speed": null,
-          "effect": "Equip: When struck in combat inflicts 3 Arcane damage to the attacker.",
+          "effect": null,
           "enchant": null
         },
         {
@@ -1946,7 +1948,7 @@
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-23T14:53:33.402Z",
+    "fetchedAt": "2026-12-23T20:39:51.092Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2392,7 +2394,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-23T14:53:33.402Z",
+    "fetchedAt": "2026-12-23T20:39:51.092Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -2412,7 +2414,7 @@
       "ilvl": null,
       "honorableKills": 244,
       "region": "us",
-      "updatedAt": "2026-12-23T13:06:37Z",
+      "updatedAt": "2026-12-23T19:58:42Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -2805,19 +2807,19 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 833,
-          "name": "Lifestone",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134580.jpg",
-          "quality": "epic",
+          "itemId": 2820,
+          "name": "Nifty Stopwatch",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134376.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
-          "req": 51,
+          "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)",
+          "effect": "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)",
           "enchant": null
         },
         {
@@ -3045,8 +3047,8 @@
       ],
       "professions": [
         {
-          "name": "Mining",
-          "skill": 113,
+          "name": "Enchanting",
+          "skill": 130,
           "max": 150,
           "primary": true
         },
@@ -3088,7 +3090,7 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-23T14:53:33.402Z",
+    "fetchedAt": "2026-12-23T20:39:51.092Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3096,7 +3098,7 @@
     "character": {
       "name": "Sir",
       "surname": "Stackers",
-      "level": 45,
+      "level": 46,
       "classId": "warrior",
       "className": "Warrior",
       "race": "Undead",
@@ -3108,11 +3110,11 @@
       "ilvl": null,
       "honorableKills": 65,
       "region": "us",
-      "updatedAt": "2026-12-23T05:08:45Z",
+      "updatedAt": "2026-12-23T19:45:41Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3109,
+          "value": 3181,
           "percent": false
         },
         {
@@ -3127,12 +3129,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 200,
+          "value": 202,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 70,
+          "value": 71,
           "percent": false
         },
         {
@@ -3142,12 +3144,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 170,
+          "value": 172,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 10.651999,
+          "value": 10.4957,
           "percent": true
         },
         {
@@ -3177,7 +3179,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 636,
+          "value": 643,
           "percent": false
         },
         {
@@ -3187,7 +3189,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 93.40813,
+          "value": 93.938126,
           "percent": false
         },
         {
@@ -3202,22 +3204,22 @@
         },
         {
           "key": "ARMOR",
-          "value": 2272,
+          "value": 2274,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 4.812,
+          "value": 4.6957,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 10.079999,
+          "value": 9.96,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 5.08,
+          "value": 4.96,
           "percent": true
         }
       ],
@@ -3321,13 +3323,13 @@
         {
           "id": "protection",
           "name": "Protection",
-          "spent": 1,
+          "spent": 2,
           "active": true,
           "talents": [
             {
               "name": "Improved Bloodrage",
-              "rank": 1,
-              "description": "Increases all the Rage generated by your Bloodrage ability by 25%."
+              "rank": 2,
+              "description": "Increases all the Rage generated by your Bloodrage ability by 50%."
             }
           ]
         }
@@ -3699,13 +3701,13 @@
       "professions": [
         {
           "name": "Enchanting",
-          "skill": 8,
+          "skill": 11,
           "max": 75,
           "primary": true
         },
         {
           "name": "Mining",
-          "skill": 218,
+          "skill": 221,
           "max": 225,
           "primary": true
         },
@@ -3741,7 +3743,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-23T14:53:33.402Z",
+    "fetchedAt": "2026-12-23T20:39:51.092Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -3761,16 +3763,16 @@
       "ilvl": null,
       "honorableKills": 3978,
       "region": "us",
-      "updatedAt": "2026-12-23T04:32:56Z",
+      "updatedAt": "2026-12-23T16:43:42Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 5095,
+          "value": 4990,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 4270,
+          "value": 4345,
           "percent": false
         },
         {
@@ -3780,7 +3782,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 173,
+          "value": 165,
           "percent": false
         },
         {
@@ -3790,12 +3792,12 @@
         },
         {
           "key": "INTELLECT",
-          "value": 202,
+          "value": 207,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 273,
+          "value": 266,
           "percent": false
         },
         {
@@ -3830,7 +3832,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 732,
+          "value": 721,
           "percent": false
         },
         {
@@ -3840,12 +3842,12 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 111.002716,
+          "value": 112.468124,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 116,
+          "value": 122,
           "percent": false
         },
         {
@@ -3855,7 +3857,7 @@
         },
         {
           "key": "ARMOR",
-          "value": 2295,
+          "value": 2269,
           "percent": false
         },
         {
@@ -4049,30 +4051,25 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 272609,
-          "name": "Premier Linked Greaves",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132541.jpg",
+          "itemId": 22240,
+          "name": "Greaves of Withering Despair",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132547.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 55,
+          "req": 48,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "int": 5,
-            "str": 8,
-            "sta": 17,
-            "sp": 7,
-            "armor": 244
+            "int": 10,
+            "sta": 10,
+            "sp": 11,
+            "armor": 218
           },
           "dps": null,
           "speed": null,
-          "effect": "Equip: Increases the speed of your Ghost Wolf ability by 15%.",
-          "enchant": {
-            "enchantId": 8737,
-            "name": "Enchant Boots - Speed",
-            "label": "Enchanted: Speed Increase"
-          }
+          "effect": null,
+          "enchant": null
         },
         {
           "slot": "hands",
@@ -4403,7 +4400,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-23T14:53:33.402Z",
+    "fetchedAt": "2026-12-23T20:39:51.092Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
