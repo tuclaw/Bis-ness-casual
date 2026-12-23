@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-23T00:27:57.912Z",
+    "fetchedAt": "2026-12-23T07:13:26.848Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-23T00:27:57.912Z",
+    "fetchedAt": "2026-12-23T07:13:26.848Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-23T00:27:57.912Z",
+    "fetchedAt": "2026-12-23T07:13:26.848Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1312,7 +1312,7 @@
       "ilvl": null,
       "honorableKills": 148,
       "region": "us",
-      "updatedAt": "2026-12-22T23:12:14Z",
+      "updatedAt": "2026-12-23T01:57:40Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -1331,7 +1331,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 154,
+          "value": 143,
           "percent": false
         },
         {
@@ -1381,7 +1381,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 312,
+          "value": 290,
           "percent": false
         },
         {
@@ -1391,7 +1391,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 82.672554,
+          "value": 80.90921,
           "percent": false
         },
         {
@@ -1401,7 +1401,7 @@
         },
         {
           "key": "MANAREGEN",
-          "value": 119,
+          "value": 112,
           "percent": false
         },
         {
@@ -1798,22 +1798,19 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 280060,
-          "name": "Lucky Shovelnose Tuft",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132184.jpg",
-          "quality": "rare",
+          "itemId": 12846,
+          "name": "Argent Dawn Commission",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133440.jpg",
+          "quality": "common",
           "ilvl": 0,
-          "req": 55,
+          "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
-          "stats": {
-            "str": 11,
-            "spi": 11
-          },
+          "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Increases your chance to Dodge by 5% for 15 sec. (5 Min Cooldown)",
+          "effect": null,
           "enchant": null
         },
         {
@@ -1944,15 +1941,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "f8fb7a4b43c4",
+    "renderHash": "c3eb6f7c804b",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "6bedbd90d65f"
+    "avatarHash": "4cdea24d998d"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-23T00:27:57.912Z",
+    "fetchedAt": "2026-12-23T07:13:26.848Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2398,7 +2395,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-23T00:27:57.912Z",
+    "fetchedAt": "2026-12-23T07:13:26.848Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -2418,119 +2415,8 @@
       "ilvl": null,
       "honorableKills": 244,
       "region": "us",
-      "updatedAt": "2026-12-22T20:50:13Z",
-      "stats": [
-        {
-          "key": "HEALTH",
-          "value": 4108,
-          "percent": false
-        },
-        {
-          "key": "ENERGY",
-          "value": 100,
-          "percent": false
-        },
-        {
-          "key": "MOVEMENTSPEED",
-          "value": 0,
-          "percent": false
-        },
-        {
-          "key": "STRENGTH",
-          "value": 107,
-          "percent": false
-        },
-        {
-          "key": "AGILITY",
-          "value": 270,
-          "percent": false
-        },
-        {
-          "key": "INTELLECT",
-          "value": 33,
-          "percent": false
-        },
-        {
-          "key": "STAMINA",
-          "value": 191,
-          "percent": false
-        },
-        {
-          "key": "CRITICALSTRIKE",
-          "value": 21.815,
-          "percent": true
-        },
-        {
-          "key": "HASTE",
-          "value": 0,
-          "percent": true
-        },
-        {
-          "key": "MASTERY",
-          "value": 0,
-          "percent": true
-        },
-        {
-          "key": "BONUSARMOR",
-          "value": 140,
-          "percent": false
-        },
-        {
-          "key": "VERSATILITY",
-          "value": 0,
-          "percent": false
-        },
-        {
-          "key": "AVOIDANCE",
-          "value": 0,
-          "percent": false
-        },
-        {
-          "key": "ATTACKPOWER",
-          "value": 681,
-          "percent": false
-        },
-        {
-          "key": "ATTACKSPEED",
-          "value": 1.8,
-          "percent": false
-        },
-        {
-          "key": "ATTACKDPS",
-          "value": 90.42857,
-          "percent": false
-        },
-        {
-          "key": "SPELLPOWER",
-          "value": 0,
-          "percent": false
-        },
-        {
-          "key": "MANAREGEN",
-          "value": 0,
-          "percent": false
-        },
-        {
-          "key": "ARMOR",
-          "value": 1698,
-          "percent": false
-        },
-        {
-          "key": "DODGE",
-          "value": 18.869999,
-          "percent": true
-        },
-        {
-          "key": "PARRY",
-          "value": 5.2400002,
-          "percent": true
-        },
-        {
-          "key": "BLOCK",
-          "value": 0,
-          "percent": true
-        }
-      ],
+      "updatedAt": "2026-12-23T06:14:49Z",
+      "stats": [],
       "specs": [
         {
           "id": "assassination",
@@ -2662,7 +2548,7 @@
             {
               "name": "Death Mark",
               "rank": 1,
-              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 422 damage cap\r\n   2 points: 24% stored, 705 damage cap\r\n   3 points: 36% stored, 988 damage cap\r\n   4 points: 48% stored, 1,271 damage cap\r\n   5 points: 60% stored, 1,555 damage cap"
+              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 397 damage cap\r\n   2 points: 24% stored, 659 damage cap\r\n   3 points: 36% stored, 921 damage cap\r\n   4 points: 48% stored, 1,183 damage cap\r\n   5 points: 60% stored, 1,446 damage cap"
             }
           ]
         }
@@ -2811,19 +2697,19 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 13965,
-          "name": "Blackhand's Breadth",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133604.jpg",
-          "quality": "rare",
+          "itemId": 833,
+          "name": "Lifestone",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134580.jpg",
+          "quality": "epic",
           "ilvl": 0,
-          "req": null,
+          "req": 51,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "TRINKET",
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%. Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)",
+          "effect": "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)",
           "enchant": null
         },
         {
@@ -2940,10 +2826,10 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket2",
-          "itemId": 13171,
-          "name": "Smokey's Lighter",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135825.jpg",
-          "quality": "uncommon",
+          "itemId": 13965,
+          "name": "Blackhand's Breadth",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133604.jpg",
+          "quality": "rare",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
@@ -2952,7 +2838,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Flick the lighter, dealing 210 Fire damage to all enemies in a cone in front of you. Deals 2 times as much damage to Plants. (1 Min 30 Sec Cooldown)",
+          "effect": "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%. Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)",
           "enchant": null
         },
         {
@@ -3086,15 +2972,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "0e699adb8843",
+    "renderHash": "bb72f82a3e4a",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "f08a438a2326"
+    "avatarHash": "242bb75d72aa"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-23T00:27:57.912Z",
+    "fetchedAt": "2026-12-23T07:13:26.848Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3102,7 +2988,7 @@
     "character": {
       "name": "Sir",
       "surname": "Stackers",
-      "level": 44,
+      "level": 45,
       "classId": "warrior",
       "className": "Warrior",
       "race": "Undead",
@@ -3112,13 +2998,13 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 64,
+      "honorableKills": 65,
       "region": "us",
-      "updatedAt": "2026-12-22T20:40:19Z",
+      "updatedAt": "2026-12-23T05:08:45Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3039,
+          "value": 3109,
           "percent": false
         },
         {
@@ -3133,27 +3019,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 198,
+          "value": 200,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 69,
+          "value": 70,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 24,
+          "value": 25,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 168,
+          "value": 170,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 10.7086,
+          "value": 10.651999,
           "percent": true
         },
         {
@@ -3183,7 +3069,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 629,
+          "value": 636,
           "percent": false
         },
         {
@@ -3193,7 +3079,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 95.32428,
+          "value": 93.40813,
           "percent": false
         },
         {
@@ -3208,12 +3094,12 @@
         },
         {
           "key": "ARMOR",
-          "value": 2270,
+          "value": 2272,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 4.8686004,
+          "value": 4.812,
           "percent": true
         },
         {
@@ -3321,6 +3207,19 @@
               "name": "Cruelty",
               "rank": 5,
               "description": "Improves your chance to get a critical strike with melee attacks by 5%."
+            }
+          ]
+        },
+        {
+          "id": "protection",
+          "name": "Protection",
+          "spent": 1,
+          "active": true,
+          "talents": [
+            {
+              "name": "Improved Bloodrage",
+              "rank": 1,
+              "description": "Increases all the Rage generated by your Bloodrage ability by 25%."
             }
           ]
         }
@@ -3656,9 +3555,9 @@
           "speed": 3.9,
           "effect": "Chance on hit: Rend earth and stone, dealing 207 Physical damage. Deals 3 times as much damage to Earth Elementals, Golems, and Titan-forged.",
           "enchant": {
-            "enchantId": 1896,
-            "name": "Enchant 2H Weapon - Superior Impact",
-            "label": "Enchanted: Weapon Damage +9"
+            "enchantId": 8721,
+            "name": "Enchant Weapon - Recovery",
+            "label": "Enchanted: Recovery"
           }
         },
         {
@@ -3692,13 +3591,13 @@
       "professions": [
         {
           "name": "Enchanting",
-          "skill": 4,
+          "skill": 8,
           "max": 75,
           "primary": true
         },
         {
           "name": "Mining",
-          "skill": 214,
+          "skill": 218,
           "max": 225,
           "primary": true
         },
@@ -3726,15 +3625,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "d19b8c986b6a",
+    "renderHash": "af3969f31b6f",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "f0fe9f9d17ac"
+    "avatarHash": "60934c087a8c"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-23T00:27:57.912Z",
+    "fetchedAt": "2026-12-23T07:13:26.848Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -3754,11 +3653,11 @@
       "ilvl": null,
       "honorableKills": 3978,
       "region": "us",
-      "updatedAt": "2026-12-22T21:10:11Z",
+      "updatedAt": "2026-12-23T04:32:56Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 5020,
+          "value": 5095,
           "percent": false
         },
         {
@@ -3788,7 +3687,7 @@
         },
         {
           "key": "STAMINA",
-          "value": 268,
+          "value": 273,
           "percent": false
         },
         {
@@ -3823,7 +3722,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 714,
+          "value": 732,
           "percent": false
         },
         {
@@ -3833,7 +3732,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 109.69114,
+          "value": 111.002716,
           "percent": false
         },
         {
@@ -4184,18 +4083,18 @@
         {
           "slot": "neck",
           "armorySlot": "neck",
-          "itemId": 16309,
-          "name": "Drakefire Amulet",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133444.jpg",
+          "itemId": 19095,
+          "name": "Frostwolf Legionnaire's Pendant",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133303.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 50,
+          "req": 55,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "NECK",
           "stats": {
-            "sta": 10,
-            "fireRes": 15
+            "sta": 15,
+            "ap": 18
           },
           "dps": null,
           "speed": null,
@@ -4388,15 +4287,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/sleepy-sleepyy.png",
-    "renderHash": "d2a136bbce87",
+    "renderHash": "35b780d84030",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "b500ace64d88"
+    "avatarHash": "2d9aee84c5ec"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-23T00:27:57.912Z",
+    "fetchedAt": "2026-12-23T07:13:26.848Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
