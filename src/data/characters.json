@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-25T10:27:04.264Z",
+    "fetchedAt": "2026-12-25T17:43:38.750Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-25T10:27:04.264Z",
+    "fetchedAt": "2026-12-25T17:43:38.750Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-25T10:27:04.264Z",
+    "fetchedAt": "2026-12-25T17:43:38.750Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1948,7 +1948,7 @@
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-25T10:27:04.264Z",
+    "fetchedAt": "2026-12-25T17:43:38.750Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2394,7 +2394,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-25T10:27:04.264Z",
+    "fetchedAt": "2026-12-25T17:43:38.750Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -3090,7 +3090,7 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-25T10:27:04.264Z",
+    "fetchedAt": "2026-12-25T17:43:38.750Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3743,7 +3743,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-25T10:27:04.264Z",
+    "fetchedAt": "2026-12-25T17:43:38.750Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -3763,16 +3763,16 @@
       "ilvl": null,
       "honorableKills": 3978,
       "region": "us",
-      "updatedAt": "2026-12-25T05:37:53Z",
+      "updatedAt": "2026-12-25T16:58:15Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4540,
+          "value": 4435,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 4390,
+          "value": 4480,
           "percent": false
         },
         {
@@ -3782,7 +3782,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 150,
+          "value": 142,
           "percent": false
         },
         {
@@ -3792,12 +3792,12 @@
         },
         {
           "key": "INTELLECT",
-          "value": 210,
+          "value": 216,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 236,
+          "value": 229,
           "percent": false
         },
         {
@@ -3832,7 +3832,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 704,
+          "value": 694,
           "percent": false
         },
         {
@@ -3842,12 +3842,12 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 108.96248,
+          "value": 108.23382,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 171,
+          "value": 192,
           "percent": false
         },
         {
@@ -3857,7 +3857,7 @@
         },
         {
           "key": "ARMOR",
-          "value": 2230,
+          "value": 2204,
           "percent": false
         },
         {
@@ -4051,30 +4051,25 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 272609,
-          "name": "Premier Linked Greaves",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132541.jpg",
+          "itemId": 22240,
+          "name": "Greaves of Withering Despair",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132547.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 55,
+          "req": 48,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "int": 5,
-            "str": 8,
-            "sta": 17,
-            "sp": 7,
-            "armor": 244
+            "int": 10,
+            "sta": 10,
+            "sp": 11,
+            "armor": 218
           },
           "dps": null,
           "speed": null,
-          "effect": "Equip: Increases the speed of your Ghost Wolf ability by 15%.",
-          "enchant": {
-            "enchantId": 8737,
-            "name": "Enchant Boots - Speed",
-            "label": "Enchanted: Speed Increase"
-          }
+          "effect": null,
+          "enchant": null
         },
         {
           "slot": "hands",
@@ -4361,7 +4356,11 @@
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": null
+          "enchant": {
+            "enchantId": 7665,
+            "name": "Enchant Bracer - Greater Spellpower",
+            "label": "Enchanted: +16 Spell Power"
+          }
         }
       ],
       "professions": [
@@ -4403,7 +4402,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-25T10:27:04.264Z",
+    "fetchedAt": "2026-12-25T17:43:38.750Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
