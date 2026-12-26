@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-25T22:51:45.241Z",
+    "fetchedAt": "2026-12-26T09:54:18.353Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-25T22:51:45.241Z",
+    "fetchedAt": "2026-12-26T09:54:18.353Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-25T22:51:45.241Z",
+    "fetchedAt": "2026-12-26T09:54:18.353Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1312,7 +1312,7 @@
       "ilvl": null,
       "honorableKills": 148,
       "region": "us",
-      "updatedAt": "2026-12-24T18:23:50Z",
+      "updatedAt": "2026-12-26T04:25:21Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -1940,15 +1940,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "5ddd55168479",
+    "renderHash": "eaf4c5f4a2b1",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "5ebd6990bd84"
+    "avatarHash": "092bb5bc8307"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-25T22:51:45.241Z",
+    "fetchedAt": "2026-12-26T09:54:18.353Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2394,7 +2394,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-25T22:51:45.241Z",
+    "fetchedAt": "2026-12-26T09:54:18.353Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -3090,7 +3090,7 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-25T22:51:45.241Z",
+    "fetchedAt": "2026-12-26T09:54:18.353Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-arms",
@@ -3098,7 +3098,7 @@
     "character": {
       "name": "Sir",
       "surname": "Stackers",
-      "level": 47,
+      "level": 48,
       "classId": "warrior",
       "className": "Warrior",
       "race": "Undead",
@@ -3110,11 +3110,11 @@
       "ilvl": null,
       "honorableKills": 65,
       "region": "us",
-      "updatedAt": "2026-12-25T06:48:45Z",
+      "updatedAt": "2026-12-26T06:12:34Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3400,
+          "value": 3581,
           "percent": false
         },
         {
@@ -3129,27 +3129,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 210,
+          "value": 199,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 82,
+          "value": 97,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 25,
+          "value": 33,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 183,
+          "value": 192,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 11.7018,
+          "value": 10.9401,
           "percent": true
         },
         {
@@ -3179,7 +3179,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 654,
+          "value": 641,
           "percent": false
         },
         {
@@ -3189,12 +3189,12 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 94.77099,
+          "value": 93.7867,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 8,
+          "value": 0,
           "percent": false
         },
         {
@@ -3204,22 +3204,22 @@
         },
         {
           "key": "ARMOR",
-          "value": 2296,
+          "value": 2348,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 5.2418003,
+          "value": 6.0201,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 9.919999,
+          "value": 9.879999,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 4.92,
+          "value": 4.88,
           "percent": true
         }
       ],
@@ -3310,13 +3310,18 @@
         {
           "id": "fury",
           "name": "Fury",
-          "spent": 5,
+          "spent": 6,
           "active": true,
           "talents": [
             {
               "name": "Cruelty",
               "rank": 5,
               "description": "Improves your chance to get a critical strike with melee attacks by 5%."
+            },
+            {
+              "name": "Unbridled Wrath",
+              "rank": 1,
+              "description": "Gives you a 12% chance to generate 1 additional Rage when you deal melee damage with a weapon."
             }
           ]
         },
@@ -3438,19 +3443,20 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 7719,
-          "name": "Raging Berserker's Helm",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133127.jpg",
+          "itemId": 274644,
+          "name": "Undying Headdress",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133119.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 37,
+          "req": 43,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "str": 13,
-            "sta": 8,
-            "armor": 213
+            "int": 8,
+            "sta": 17,
+            "ap": 26,
+            "armor": 235
           },
           "dps": null,
           "speed": null,
@@ -3460,19 +3466,18 @@
         {
           "slot": "finger",
           "armorySlot": "finger1",
-          "itemId": 13095,
-          "name": "Assault Band",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133346.jpg",
+          "itemId": 9533,
+          "name": "Masons Fraternity Ring",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 39,
+          "req": null,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "FINGER",
           "stats": {
-            "sta": 7,
-            "ap": 20,
-            "spi": 5
+            "agi": 14,
+            "sta": 5
           },
           "dps": null,
           "speed": null,
@@ -3482,9 +3487,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 270225,
-          "name": "Jewel of the Guard Captain",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
+          "itemId": 11122,
+          "name": "Carrot on a Stick",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -3494,7 +3499,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas.",
+          "effect": "Equip: Increases mount speed by 3%.",
           "enchant": null
         },
         {
@@ -3701,7 +3706,7 @@
       "professions": [
         {
           "name": "Enchanting",
-          "skill": 20,
+          "skill": 26,
           "max": 75,
           "primary": true
         },
@@ -3735,15 +3740,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "194e203cd06e",
+    "renderHash": "301f475cb676",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "76185b338247"
+    "avatarHash": "39a6439eb7d0"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-25T22:51:45.241Z",
+    "fetchedAt": "2026-12-26T09:54:18.353Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -4402,7 +4407,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-25T22:51:45.241Z",
+    "fetchedAt": "2026-12-26T09:54:18.353Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
