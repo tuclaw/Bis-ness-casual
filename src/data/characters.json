@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-26T20:51:47.893Z",
+    "fetchedAt": "2026-12-27T07:11:33.635Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-26T20:51:47.893Z",
+    "fetchedAt": "2026-12-27T07:11:33.635Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-26T20:51:47.893Z",
+    "fetchedAt": "2026-12-27T07:11:33.635Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1948,7 +1948,7 @@
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-26T20:51:47.893Z",
+    "fetchedAt": "2026-12-27T07:11:33.635Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2394,7 +2394,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-26T20:51:47.893Z",
+    "fetchedAt": "2026-12-27T07:11:33.635Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -2412,9 +2412,9 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 245,
+      "honorableKills": 249,
       "region": "us",
-      "updatedAt": "2026-12-26T20:40:53Z",
+      "updatedAt": "2026-12-27T06:15:39Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -2483,7 +2483,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 732,
+          "value": 704,
           "percent": false
         },
         {
@@ -2493,7 +2493,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 96.92858,
+          "value": 92.071434,
           "percent": false
         },
         {
@@ -2658,7 +2658,7 @@
             {
               "name": "Death Mark",
               "rank": 1,
-              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 426 damage cap\r\n   2 points: 24% stored, 715 damage cap\r\n   3 points: 36% stored, 1,002 damage cap\r\n   4 points: 48% stored, 1,291 damage cap\r\n   5 points: 60% stored, 1,579 damage cap"
+              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 424 damage cap\r\n   2 points: 24% stored, 710 damage cap\r\n   3 points: 36% stored, 995 damage cap\r\n   4 points: 48% stored, 1,281 damage cap\r\n   5 points: 60% stored, 1,566 damage cap"
             }
           ]
         }
@@ -3086,15 +3086,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "390499438a17",
+    "renderHash": "e88c906125ed",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "212ae7c23bf9"
+    "avatarHash": "042e57e2c7c6"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-26T20:51:47.893Z",
+    "fetchedAt": "2026-12-27T07:11:33.635Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-protection",
@@ -3102,7 +3102,7 @@
     "character": {
       "name": "Sir",
       "surname": "Stackers",
-      "level": 48,
+      "level": 49,
       "classId": "warrior",
       "className": "Warrior",
       "race": "Undead",
@@ -3112,13 +3112,13 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 65,
+      "honorableKills": 68,
       "region": "us",
-      "updatedAt": "2026-12-26T20:29:51Z",
+      "updatedAt": "2026-12-27T04:37:52Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3746,
+          "value": 3839,
           "percent": false
         },
         {
@@ -3133,27 +3133,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 199,
+          "value": 205,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 102,
+          "value": 99,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 33,
+          "value": 26,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 203,
+          "value": 206,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 6.6366,
+          "value": 6.3675003,
           "percent": true
         },
         {
@@ -3168,7 +3168,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 128,
+          "value": 358,
           "percent": false
         },
         {
@@ -3183,7 +3183,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 641,
+          "value": 647,
           "percent": false
         },
         {
@@ -3193,12 +3193,12 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 88.86429,
+          "value": 89.33573,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 8,
+          "value": 24,
           "percent": false
         },
         {
@@ -3208,12 +3208,12 @@
         },
         {
           "key": "ARMOR",
-          "value": 3993,
+          "value": 4787,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 7.0965996,
+          "value": 6.8275,
           "percent": true
         },
         {
@@ -3259,7 +3259,7 @@
         {
           "id": "protection",
           "name": "Protection",
-          "spent": 33,
+          "spent": 34,
           "active": true,
           "talents": [
             {
@@ -3269,8 +3269,8 @@
             },
             {
               "name": "Anticipation",
-              "rank": 1,
-              "description": "Increases your Defense Skill by 4."
+              "rank": 2,
+              "description": "Increases your Defense Skill by 8."
             },
             {
               "name": "Improved Revenge",
@@ -3434,20 +3434,19 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 274644,
-          "name": "Undying Headdress",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133119.jpg",
+          "itemId": 17734,
+          "name": "Helm of the Mountain",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133122.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 43,
-          "armorType": "mail",
+          "req": 48,
+          "armorType": "plate",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "int": 8,
-            "sta": 17,
-            "ap": 26,
-            "armor": 235
+            "sta": 3,
+            "natureRes": 10,
+            "armor": 453
           },
           "dps": null,
           "speed": null,
@@ -3543,17 +3542,19 @@
         {
           "slot": "offhand",
           "armorySlot": "offhand",
-          "itemId": 10078,
-          "name": "Lord's Crest of Defense",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135964.jpg",
-          "quality": "uncommon",
+          "itemId": 1203,
+          "name": "Aegis of Stormwind",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134952.jpg",
+          "quality": "rare",
           "ilvl": 0,
-          "req": 48,
+          "req": 49,
           "armorType": "shield",
           "weaponType": null,
           "inventoryType": "SHIELD",
           "stats": {
-            "armor": 1635
+            "str": 6,
+            "sta": 15,
+            "armor": 1867
           },
           "dps": null,
           "speed": null,
@@ -3688,35 +3689,31 @@
         {
           "slot": "wrist",
           "armorySlot": "wrist",
-          "itemId": 9388,
-          "name": "Revelosh's Armguards of the Bandit",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132615.jpg",
+          "itemId": 17746,
+          "name": "Noxxion's Shackles",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132605.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 37,
-          "armorType": "mail",
+          "req": 46,
+          "armorType": "plate",
           "weaponType": null,
           "inventoryType": "WRIST",
           "stats": {
-            "agi": 4,
+            "str": 5,
             "sta": 9,
-            "ap": 11,
-            "armor": 115
+            "natureRes": 10,
+            "armor": 235
           },
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": {
-            "enchantId": 927,
-            "name": "Enchant Bracer - Greater Strength",
-            "label": "Enchanted: Strength +7"
-          }
+          "enchant": null
         }
       ],
       "professions": [
         {
           "name": "Enchanting",
-          "skill": 26,
+          "skill": 28,
           "max": 75,
           "primary": true
         },
@@ -3750,15 +3747,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "301f475cb676",
+    "renderHash": "1f790b471773",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "39a6439eb7d0"
+    "avatarHash": "acf6a3e1af1c"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-26T20:51:47.893Z",
+    "fetchedAt": "2026-12-27T07:11:33.635Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -3778,7 +3775,7 @@
       "ilvl": null,
       "honorableKills": 3978,
       "region": "us",
-      "updatedAt": "2026-12-26T13:52:57Z",
+      "updatedAt": "2026-12-27T04:08:15Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -4416,13 +4413,13 @@
     "renderFile": "characters/sleepy-sleepyy.png",
     "renderHash": "c9da490412f0",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "e47a9c7a88c4"
+    "avatarHash": "169197a56dde"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-26T20:51:47.893Z",
+    "fetchedAt": "2026-12-27T07:11:33.635Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
