@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-29T01:51:46.647Z",
+    "fetchedAt": "2026-12-29T09:31:43.790Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-29T01:51:46.647Z",
+    "fetchedAt": "2026-12-29T09:31:43.790Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,11 +1292,11 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-29T01:51:46.647Z",
+    "fetchedAt": "2026-12-29T09:31:43.790Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
-    "mainSpec": "druid-feral",
-    "offSpec": "druid-restoration",
+    "mainSpec": "druid-restoration",
+    "offSpec": "druid-balance",
     "character": {
       "name": "Ffsparky",
       "surname": "Jr",
@@ -1312,16 +1312,16 @@
       "ilvl": null,
       "honorableKills": 148,
       "region": "us",
-      "updatedAt": "2026-12-28T22:26:04Z",
+      "updatedAt": "2026-12-29T07:09:38Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4593,
+          "value": 4023,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 2659,
+          "value": 4669,
           "percent": false
         },
         {
@@ -1331,27 +1331,27 @@
         },
         {
           "key": "STRENGTH",
-          "value": 140,
+          "value": 88,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 172,
+          "value": 67,
           "percent": false
         },
         {
           "key": "INTELLECT",
-          "value": 113,
+          "value": 247,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 226,
+          "value": 188,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 6,
+          "value": 4.9999995,
           "percent": true
         },
         {
@@ -1366,7 +1366,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 50,
+          "value": 0,
           "percent": false
         },
         {
@@ -1381,7 +1381,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 284,
+          "value": 186,
           "percent": false
         },
         {
@@ -1391,27 +1391,27 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 80.42828,
+          "value": 58.980087,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 0,
+          "value": 135,
           "percent": false
         },
         {
           "key": "MANAREGEN",
-          "value": 112,
+          "value": 218,
           "percent": false
         },
         {
           "key": "ARMOR",
-          "value": 1411,
+          "value": 1161,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 25.964794,
+          "value": 4.25,
           "percent": true
         },
         {
@@ -1429,7 +1429,7 @@
         {
           "id": "balance",
           "name": "Balance",
-          "spent": 9,
+          "spent": 11,
           "active": true,
           "talents": [
             {
@@ -1438,106 +1438,33 @@
               "description": "Increases the periodic damage and healing done by your spells and abilities by 10%."
             },
             {
+              "name": "Moonglow",
+              "rank": 3,
+              "description": "Reduces the Mana cost of your damaging spells by 25%."
+            },
+            {
               "name": "Nature's Majesty",
               "rank": 2,
               "description": "Increases your critical strike chance with spells and melee attacks by 4%."
             },
             {
-              "name": "Nature's Reach",
-              "rank": 2,
-              "description": "Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%."
-            }
-          ]
-        },
-        {
-          "id": "feral-combat",
-          "name": "Feral Combat",
-          "spent": 31,
-          "active": true,
-          "talents": [
-            {
-              "name": "Ferocity",
-              "rank": 5,
-              "description": "Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by 5 Rage or Energy."
-            },
-            {
-              "name": "Feral Swiftness",
-              "rank": 2,
-              "description": "Increases your movement speed while in Cat Form by 30%, and increases your chance to Dodge by 4%."
-            },
-            {
-              "name": "Feral Instinct",
-              "rank": 3,
-              "description": "Increases damage done by your Swipe ability by 30% and reduces the chance enemies have to detect you while Prowling as if you were 3 levels higher."
-            },
-            {
-              "name": "Brutal Impact",
-              "rank": 2,
-              "description": "Increases the stun duration of your Bash and Pounce abilities by 1 sec and reduces the cooldown of Bash by 30 sec."
-            },
-            {
-              "name": "Thick Hide",
-              "rank": 2,
-              "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 2 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
-            },
-            {
-              "name": "Savage Fury",
-              "rank": 2,
-              "description": "Increases the damage caused by your Claw, Rake, Shred, Maul, and Swipe abilities by 10%."
-            },
-            {
-              "name": "Feral Charge",
+              "name": "Nature's Splendor",
               "rank": 1,
-              "description": "Requires Bear Form, Dire Bear Form\r\nCharge an enemy, immobilizing them and interrupting any spell they are casting for 4 sec.\r\n\r\n"
-            },
-            {
-              "name": "Sharpened Claws",
-              "rank": 2,
-              "description": "Increases your critical strike chance while in Bear Form, Dire Bear Form, or Cat Form by 6%."
-            },
-            {
-              "name": "Predatory Strikes",
-              "rank": 3,
-              "description": "Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by 150% of your level."
-            },
-            {
-              "name": "Lacerate",
-              "rank": 1,
-              "description": "Lacerates the enemy target, making them bleed for 24 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
-            },
-            {
-              "name": "Blood Frenzy",
-              "rank": 1,
-              "description": "Gives you a 50% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form. In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a 50% chance to add an additional Combo Point."
-            },
-            {
-              "name": "Leader of the Pack",
-              "rank": 1,
-              "description": "While in Cat Form, Bear Form, or Dire Bear Form, the Leader of the Pack increases the Critical Strike chance of all party or raid members within 45 yards by 3%."
-            },
-            {
-              "name": "Natural Instinct",
-              "rank": 2,
-              "description": "Increases the critical strike damage bonus of your melee abilities by 20% and increases your spell healing by 25% of your Intellect."
-            },
-            {
-              "name": "Natural Reaction",
-              "rank": 3,
-              "description": "Increases your dodge chance by 6%, and gives you a 60% chance to gain 5 Rage each time you dodge."
-            },
-            {
-              "name": "Primal Bite",
-              "rank": 1,
-              "description": "Bite the target, dealing 100% normal damage plus 46 and generating a high amount of threat."
+              "description": "Increases the duration of your Moonfire and Rejuvenation spells by 3 sec, your Regrowth spell by 6 sec, and your Insect Swarm spell by 2 sec."
             }
           ]
         },
         {
           "id": "restoration",
           "name": "Restoration",
-          "spent": 11,
+          "spent": 40,
           "active": true,
           "talents": [
+            {
+              "name": "Nature's Focus",
+              "rank": 5,
+              "description": "Gives your Arcane and Nature spells a 70% chance to not lose casting time when you take damage."
+            },
             {
               "name": "Heart of the Wild",
               "rank": 5,
@@ -1549,9 +1476,54 @@
               "description": "Reduces the cast time of your Healing Touch and Wild Growth spells by 0.5 sec and increases all damage you deal by 10%."
             },
             {
+              "name": "Reflection",
+              "rank": 3,
+              "description": "Allows 50% of your Mana regeneration to continue while casting."
+            },
+            {
+              "name": "Gift of Nature",
+              "rank": 5,
+              "description": "Increases the effect of all your healing spells by 10%."
+            },
+            {
               "name": "Bloom",
               "rank": 1,
               "description": "When your Rejuvenation or Regrowth spell expires due to its duration, the target is instantly healed for an amount equal to 100% of your Spirit. If either spell expires due to being dispelled, the target is healed for 50% of your Spirit instead."
+            },
+            {
+              "name": "Improved Rejuvenation",
+              "rank": 3,
+              "description": "Increases the effect of your Rejuvenation spell by 15%."
+            },
+            {
+              "name": "Swiftmend",
+              "rank": 1,
+              "description": "Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect."
+            },
+            {
+              "name": "Nature's Swiftness",
+              "rank": 1,
+              "description": "When activated, your next Nature spell becomes an instant cast spell."
+            },
+            {
+              "name": "Living Spirit",
+              "rank": 3,
+              "description": "Increases your Spirit by 15%."
+            },
+            {
+              "name": "Improved Tranquility",
+              "rank": 2,
+              "description": "Reduces threat caused by Tranquility by 100% and its cooldown by 60%."
+            },
+            {
+              "name": "Improved Regrowth",
+              "rank": 5,
+              "description": "Increases the critical effect chance of your Regrowth spell by 50%."
+            },
+            {
+              "name": "Wild Growth",
+              "rank": 1,
+              "description": "Heals the target and their party for 587 over 7 sec. Party members must be within 43 yards of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration."
             }
           ]
         }
@@ -1560,20 +1532,21 @@
         {
           "slot": "back",
           "armorySlot": "back",
-          "itemId": 13397,
-          "name": "Stoneskin Gargoyle Cape",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133771.jpg",
+          "itemId": 12608,
+          "name": "Butcher's Apron",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133770.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 57,
+          "req": 53,
           "armorType": "cloth",
           "weaponType": null,
           "inventoryType": "CLOAK",
           "stats": {
-            "agi": 8,
-            "str": 7,
-            "sta": 14,
-            "armor": 44
+            "sta": 7,
+            "sd": 3,
+            "heal": 9,
+            "spi": 15,
+            "armor": 41
           },
           "dps": null,
           "speed": null,
@@ -1583,20 +1556,21 @@
         {
           "slot": "chest",
           "armorySlot": "chest",
-          "itemId": 12793,
-          "name": "Mixologist's Tunic",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132716.jpg",
+          "itemId": 22409,
+          "name": "Tunic of the Crescent Moon",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132723.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 50,
+          "req": 58,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "CHEST",
           "stats": {
-            "agi": 10,
-            "str": 18,
-            "sta": 18,
-            "armor": 158
+            "int": 12,
+            "sta": 14,
+            "sp": 15,
+            "spi": 11,
+            "armor": 176
           },
           "dps": null,
           "speed": null,
@@ -1606,19 +1580,22 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 18716,
-          "name": "Ash Covered Boots",
+          "itemId": 16715,
+          "name": "Wildheart Boots",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132542.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 56,
+          "req": 54,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "agi": 13,
-            "sta": 13,
-            "armor": 118
+            "int": 9,
+            "sta": 10,
+            "sd": 4,
+            "heal": 11,
+            "spi": 17,
+            "armor": 115
           },
           "dps": null,
           "speed": null,
@@ -1628,8 +1605,8 @@
         {
           "slot": "hands",
           "armorySlot": "hand",
-          "itemId": 226802,
-          "name": "Feralheart Grips",
+          "itemId": 226784,
+          "name": "Feralheart Gauntlets",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132951.jpg",
           "quality": "epic",
           "ilvl": 0,
@@ -1638,9 +1615,11 @@
           "weaponType": null,
           "inventoryType": "HAND",
           "stats": {
-            "agi": 7,
-            "str": 11,
-            "sta": 15,
+            "int": 11,
+            "sta": 10,
+            "sd": 8,
+            "heal": 24,
+            "spi": 18,
             "armor": 108
           },
           "dps": null,
@@ -1651,18 +1630,22 @@
         {
           "slot": "head",
           "armorySlot": "head",
-          "itemId": 13404,
-          "name": "Mask of the Unforgiven",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133693.jpg",
+          "itemId": 12960,
+          "name": "Tribal War Feathers of Arcane Resistance",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133126.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 52,
+          "req": 55,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "HEAD",
           "stats": {
-            "sta": 13,
-            "armor": 132
+            "int": 15,
+            "sta": 12,
+            "sd": 11,
+            "heal": 33,
+            "arcaneRes": 15,
+            "armor": 137
           },
           "dps": null,
           "speed": null,
@@ -1672,18 +1655,17 @@
         {
           "slot": "finger",
           "armorySlot": "finger1",
-          "itemId": 272408,
-          "name": "Cutthroat's Signet",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
-          "quality": "rare",
+          "itemId": 12017,
+          "name": "Prismatic Band of Spirit",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133351.jpg",
+          "quality": "uncommon",
           "ilvl": 0,
           "req": 60,
           "armorType": "miscellaneous",
           "weaponType": null,
           "inventoryType": "FINGER",
           "stats": {
-            "agi": 14,
-            "sta": 8
+            "spi": 16
           },
           "dps": null,
           "speed": null,
@@ -1693,6 +1675,108 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
+          "itemId": 12846,
+          "name": "Argent Dawn Commission",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133440.jpg",
+          "quality": "common",
+          "ilvl": 0,
+          "req": null,
+          "armorType": "miscellaneous",
+          "weaponType": null,
+          "inventoryType": "TRINKET",
+          "stats": {},
+          "dps": null,
+          "speed": null,
+          "effect": null,
+          "enchant": null
+        },
+        {
+          "slot": "legs",
+          "armorySlot": "leg",
+          "itemId": 16719,
+          "name": "Wildheart Kilt",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg",
+          "quality": "rare",
+          "ilvl": 0,
+          "req": 56,
+          "armorType": "leather",
+          "weaponType": null,
+          "inventoryType": "LEGS",
+          "stats": {
+            "int": 14,
+            "str": 12,
+            "sta": 14,
+            "sd": 8,
+            "heal": 24,
+            "spi": 14,
+            "armor": 150
+          },
+          "dps": null,
+          "speed": null,
+          "effect": null,
+          "enchant": null
+        },
+        {
+          "slot": "neck",
+          "armorySlot": "neck",
+          "itemId": 12036,
+          "name": "Granite Necklace of the Knight",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133296.jpg",
+          "quality": "uncommon",
+          "ilvl": 0,
+          "req": 57,
+          "armorType": "miscellaneous",
+          "weaponType": null,
+          "inventoryType": "NECK",
+          "stats": {
+            "str": 6,
+            "sta": 11,
+            "sp": 6
+          },
+          "dps": null,
+          "speed": null,
+          "effect": null,
+          "enchant": null
+        },
+        {
+          "slot": "ranged",
+          "armorySlot": "ranged",
+          "itemId": 23198,
+          "name": "Idol of Brutality",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134912.jpg",
+          "quality": "rare",
+          "ilvl": 0,
+          "req": 60,
+          "armorType": "idol",
+          "weaponType": null,
+          "inventoryType": "RELIC",
+          "stats": {},
+          "dps": null,
+          "speed": null,
+          "effect": "Equip: Reduces the Rage cost of Maul and Swipe by 2.",
+          "enchant": null
+        },
+        {
+          "slot": "finger",
+          "armorySlot": "finger2",
+          "itemId": 12017,
+          "name": "Prismatic Band of Concentration",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133351.jpg",
+          "quality": "uncommon",
+          "ilvl": 0,
+          "req": 60,
+          "armorType": "miscellaneous",
+          "weaponType": null,
+          "inventoryType": "FINGER",
+          "stats": {},
+          "dps": null,
+          "speed": null,
+          "effect": null,
+          "enchant": null
+        },
+        {
+          "slot": "trinket",
+          "armorySlot": "trinket2",
           "itemId": 280074,
           "name": "Scalding Flamehoof",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134060.jpg",
@@ -1715,120 +1799,24 @@
           "enchant": null
         },
         {
-          "slot": "legs",
-          "armorySlot": "leg",
-          "itemId": 12963,
-          "name": "Blademaster Leggings",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg",
-          "quality": "rare",
-          "ilvl": 0,
-          "req": 58,
-          "armorType": "leather",
-          "weaponType": null,
-          "inventoryType": "LEGS",
-          "stats": {
-            "ap": 24,
-            "armor": 154
-          },
-          "dps": null,
-          "speed": null,
-          "effect": null,
-          "enchant": null
-        },
-        {
-          "slot": "neck",
-          "armorySlot": "neck",
-          "itemId": 13177,
-          "name": "Talisman of Evasion",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133279.jpg",
+          "slot": "shoulder",
+          "armorySlot": "shoulder",
+          "itemId": 16718,
+          "name": "Wildheart Spaulders",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135032.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": 55,
-          "armorType": "miscellaneous",
-          "weaponType": null,
-          "inventoryType": "NECK",
-          "stats": {
-            "agi": 8
-          },
-          "dps": null,
-          "speed": null,
-          "effect": null,
-          "enchant": null
-        },
-        {
-          "slot": "ranged",
-          "armorySlot": "ranged",
-          "itemId": 263411,
-          "name": "Idol of Shifting Tides",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134914.jpg",
-          "quality": "uncommon",
-          "ilvl": 0,
-          "req": null,
-          "armorType": "idol",
-          "weaponType": null,
-          "inventoryType": "RELIC",
-          "stats": {},
-          "dps": null,
-          "speed": null,
-          "effect": "Equip: Reduces the mana cost of shapeshifting spells by 40.",
-          "enchant": null
-        },
-        {
-          "slot": "finger",
-          "armorySlot": "finger2",
-          "itemId": 276396,
-          "name": "Ezra's Seal of Authenticity",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133363.jpg",
-          "quality": "rare",
-          "ilvl": 0,
-          "req": 54,
-          "armorType": "miscellaneous",
-          "weaponType": null,
-          "inventoryType": "FINGER",
-          "stats": {
-            "str": 9,
-            "sta": 12
-          },
-          "dps": null,
-          "speed": null,
-          "effect": null,
-          "enchant": null
-        },
-        {
-          "slot": "trinket",
-          "armorySlot": "trinket2",
-          "itemId": 12846,
-          "name": "Argent Dawn Commission",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133440.jpg",
-          "quality": "common",
-          "ilvl": 0,
-          "req": null,
-          "armorType": "miscellaneous",
-          "weaponType": null,
-          "inventoryType": "TRINKET",
-          "stats": {},
-          "dps": null,
-          "speed": null,
-          "effect": null,
-          "enchant": null
-        },
-        {
-          "slot": "shoulder",
-          "armorySlot": "shoulder",
-          "itemId": 22241,
-          "name": "Dark Warder's Pauldrons",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135038.jpg",
-          "quality": "rare",
-          "ilvl": 0,
-          "req": 52,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "SHOULDER",
           "stats": {
-            "agi": 17,
-            "str": 11,
-            "sta": 7,
-            "armor": 122
+            "int": 18,
+            "sta": 9,
+            "sd": 7,
+            "heal": 20,
+            "spi": 8,
+            "armor": 127
           },
           "dps": null,
           "speed": null,
@@ -1838,8 +1826,8 @@
         {
           "slot": "waist",
           "armorySlot": "waist",
-          "itemId": 226797,
-          "name": "Feralheart Waistguard",
+          "itemId": 226780,
+          "name": "Feralheart Cord",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132504.jpg",
           "quality": "rare",
           "ilvl": 0,
@@ -1848,9 +1836,11 @@
           "weaponType": null,
           "inventoryType": "WAIST",
           "stats": {
-            "agi": 9,
-            "str": 11,
-            "sta": 18,
+            "int": 13,
+            "sta": 12,
+            "sd": 7,
+            "heal": 20,
+            "spi": 12,
             "armor": 102
           },
           "dps": null,
@@ -1861,41 +1851,43 @@
         {
           "slot": "mainhand",
           "armorySlot": "weapon",
-          "itemId": 280059,
-          "name": "Tuskblade Halberd",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135131.jpg",
+          "itemId": 22394,
+          "name": "Staff of Metanoia",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135166.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 55,
+          "req": 57,
           "armorType": null,
-          "weaponType": "polearm",
+          "weaponType": "staff",
           "inventoryType": "TWOHWEAPON",
           "stats": {
-            "agi": 14,
-            "sta": 18
+            "int": 15,
+            "sta": 15,
+            "spi": 22
           },
-          "dps": 51.388885,
-          "speed": 3.6,
+          "dps": 39.285713,
+          "speed": 2.1,
           "effect": null,
           "enchant": null
         },
         {
           "slot": "wrist",
           "armorySlot": "wrist",
-          "itemId": 226796,
-          "name": "Feralheart Wristguards",
+          "itemId": 16714,
+          "name": "Wildheart Bracers",
           "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132608.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": null,
+          "req": 52,
           "armorType": "leather",
           "weaponType": null,
           "inventoryType": "WRIST",
           "stats": {
-            "agi": 5,
-            "str": 8,
-            "sta": 16,
-            "armor": 79
+            "int": 15,
+            "str": 5,
+            "sd": 3,
+            "heal": 9,
+            "armor": 71
           },
           "dps": null,
           "speed": null,
@@ -1948,7 +1940,7 @@
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-29T01:51:46.647Z",
+    "fetchedAt": "2026-12-29T09:31:43.790Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2394,7 +2386,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-29T01:51:46.647Z",
+    "fetchedAt": "2026-12-29T09:31:43.790Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -3088,15 +3080,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "9c6c8b9c0806",
+    "renderHash": "bcce27b2247f",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
-    "avatarHash": "6798193e5013"
+    "avatarHash": "44ecb4406bec"
   },
   {
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-29T01:51:46.647Z",
+    "fetchedAt": "2026-12-29T09:31:43.790Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-fury",
@@ -3104,7 +3096,7 @@
     "character": {
       "name": "Sir",
       "surname": "Stackers",
-      "level": 52,
+      "level": 53,
       "classId": "warrior",
       "className": "Warrior",
       "race": "Undead",
@@ -3114,13 +3106,13 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 70,
+      "honorableKills": 71,
       "region": "us",
-      "updatedAt": "2026-12-29T01:16:31Z",
+      "updatedAt": "2026-12-29T05:46:27Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 3725,
+          "value": 3811,
           "percent": false
         },
         {
@@ -3135,12 +3127,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 189,
+          "value": 191,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 129,
+          "value": 130,
           "percent": false
         },
         {
@@ -3150,12 +3142,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 188,
+          "value": 190,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 13.3852005,
+          "value": 13.3949995,
           "percent": true
         },
         {
@@ -3185,7 +3177,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 590,
+          "value": 597,
           "percent": false
         },
         {
@@ -3195,7 +3187,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 79.22619,
+          "value": 79.72619,
           "percent": false
         },
         {
@@ -3210,12 +3202,12 @@
         },
         {
           "key": "ARMOR",
-          "value": 3479,
+          "value": 3481,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 9.455595,
+          "value": 9.345396,
           "percent": true
         },
         {
@@ -3233,7 +3225,7 @@
         {
           "id": "arms",
           "name": "Arms",
-          "spent": 16,
+          "spent": 17,
           "active": true,
           "talents": [
             {
@@ -3265,6 +3257,11 @@
               "name": "Deep Wounds",
               "rank": 3,
               "description": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec."
+            },
+            {
+              "name": "Spearing Strike",
+              "rank": 1,
+              "description": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted."
             },
             {
               "name": "Impale",
@@ -3727,13 +3724,13 @@
       "professions": [
         {
           "name": "Enchanting",
-          "skill": 41,
+          "skill": 43,
           "max": 75,
           "primary": true
         },
         {
           "name": "Mining",
-          "skill": 230,
+          "skill": 233,
           "max": 300,
           "primary": true
         },
@@ -3761,15 +3758,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "d45b6e5bf4df",
+    "renderHash": "0b5670303784",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "b980feed74c3"
+    "avatarHash": "807fa1b02ea6"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-29T01:51:46.647Z",
+    "fetchedAt": "2026-12-29T09:31:43.790Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-enhancement",
@@ -3787,18 +3784,18 @@
       "rulesetId": 1,
       "guild": "ØnlyDads",
       "ilvl": null,
-      "honorableKills": 3978,
+      "honorableKills": 3981,
       "region": "us",
-      "updatedAt": "2026-12-28T04:13:52Z",
+      "updatedAt": "2026-12-29T04:50:24Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4435,
+          "value": 4540,
           "percent": false
         },
         {
           "key": "MANA",
-          "value": 4480,
+          "value": 4390,
           "percent": false
         },
         {
@@ -3808,7 +3805,7 @@
         },
         {
           "key": "STRENGTH",
-          "value": 142,
+          "value": 150,
           "percent": false
         },
         {
@@ -3818,12 +3815,12 @@
         },
         {
           "key": "INTELLECT",
-          "value": 216,
+          "value": 210,
           "percent": false
         },
         {
           "key": "STAMINA",
-          "value": 229,
+          "value": 236,
           "percent": false
         },
         {
@@ -3858,7 +3855,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 694,
+          "value": 704,
           "percent": false
         },
         {
@@ -3868,12 +3865,12 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 108.23382,
+          "value": 108.96248,
           "percent": false
         },
         {
           "key": "SPELLPOWER",
-          "value": 192,
+          "value": 187,
           "percent": false
         },
         {
@@ -3883,7 +3880,7 @@
         },
         {
           "key": "ARMOR",
-          "value": 2204,
+          "value": 2230,
           "percent": false
         },
         {
@@ -4077,25 +4074,30 @@
         {
           "slot": "feet",
           "armorySlot": "foot",
-          "itemId": 22240,
-          "name": "Greaves of Withering Despair",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132547.jpg",
+          "itemId": 272609,
+          "name": "Premier Linked Greaves",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132541.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 48,
+          "req": 55,
           "armorType": "mail",
           "weaponType": null,
           "inventoryType": "FEET",
           "stats": {
-            "int": 10,
-            "sta": 10,
-            "sp": 11,
-            "armor": 218
+            "int": 5,
+            "str": 8,
+            "sta": 17,
+            "sp": 7,
+            "armor": 244
           },
           "dps": null,
           "speed": null,
-          "effect": null,
-          "enchant": null
+          "effect": "Equip: Increases the speed of your Ghost Wolf ability by 15%.",
+          "enchant": {
+            "enchantId": 8737,
+            "name": "Enchant Boots - Speed",
+            "label": "Enchanted: Speed Increase"
+          }
         },
         {
           "slot": "hands",
@@ -4422,13 +4424,13 @@
     "renderFile": "characters/sleepy-sleepyy.png",
     "renderHash": "877767cac356",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "ac1ac02f5bd2"
+    "avatarHash": "2d9aee84c5ec"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-29T01:51:46.647Z",
+    "fetchedAt": "2026-12-29T09:31:43.790Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
