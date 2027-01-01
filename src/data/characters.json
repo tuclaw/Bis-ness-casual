@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2027-01-01T08:15:03.815Z",
+    "fetchedAt": "2027-01-01T16:44:01.053Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2027-01-01T08:15:03.815Z",
+    "fetchedAt": "2027-01-01T16:44:01.053Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2027-01-01T08:15:03.815Z",
+    "fetchedAt": "2027-01-01T16:44:01.053Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1929,13 +1929,13 @@
     "renderFile": "characters/ffsparky-jr.png",
     "renderHash": "87b8f7bcb2d7",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
-    "avatarHash": "327891252588"
+    "avatarHash": "d0f7a378908f"
   },
   {
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2027-01-01T08:15:03.815Z",
+    "fetchedAt": "2027-01-01T16:44:01.053Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2381,7 +2381,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2027-01-01T08:15:03.815Z",
+    "fetchedAt": "2027-01-01T16:44:01.053Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -2401,7 +2401,7 @@
       "ilvl": null,
       "honorableKills": 586,
       "region": "us",
-      "updatedAt": "2026-12-31T21:53:52Z",
+      "updatedAt": "2027-01-01T14:21:02Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -2470,7 +2470,7 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 709,
+          "value": 695,
           "percent": false
         },
         {
@@ -2480,7 +2480,7 @@
         },
         {
           "key": "ATTACKDPS",
-          "value": 92.42858,
+          "value": 91.42857,
           "percent": false
         },
         {
@@ -2645,7 +2645,7 @@
             {
               "name": "Death Mark",
               "rank": 1,
-              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 430 damage cap\r\n   2 points: 24% stored, 720 damage cap\r\n   3 points: 36% stored, 1,010 damage cap\r\n   4 points: 48% stored, 1,299 damage cap\r\n   5 points: 60% stored, 1,589 damage cap"
+              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 429 damage cap\r\n   2 points: 24% stored, 718 damage cap\r\n   3 points: 36% stored, 1,006 damage cap\r\n   4 points: 48% stored, 1,295 damage cap\r\n   5 points: 60% stored, 1,583 damage cap"
             }
           ]
         }
@@ -2790,10 +2790,10 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 19120,
-          "name": "Rune of the Guard Captain",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
-          "quality": "uncommon",
+          "itemId": 274444,
+          "name": "Greater Insignia of the Horde",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133453.jpg",
+          "quality": "rare",
           "ilvl": 0,
           "req": null,
           "armorType": "miscellaneous",
@@ -2802,7 +2802,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas.",
+          "effect": "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)",
           "enchant": null
         },
         {
@@ -3077,7 +3077,7 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2027-01-01T08:15:03.815Z",
+    "fetchedAt": "2027-01-01T16:44:01.053Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "warrior-protection",
@@ -3758,7 +3758,7 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "db42498b284f",
+    "renderHash": "d4e3ce495484",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
     "avatarHash": "d3e1e97cd356"
   },
@@ -3766,7 +3766,7 @@
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2027-01-01T08:15:03.815Z",
+    "fetchedAt": "2027-01-01T16:44:01.053Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -4417,7 +4417,7 @@
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2027-01-01T08:15:03.815Z",
+    "fetchedAt": "2027-01-01T16:44:01.053Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
