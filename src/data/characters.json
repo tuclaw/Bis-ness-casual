@@ -3,7 +3,7 @@
     "slug": "daz-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/daz-dingomon",
-    "fetchedAt": "2026-12-31T18:43:00.681Z",
+    "fetchedAt": "2027-01-01T00:31:27.398Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "shaman-restoration",
@@ -666,7 +666,7 @@
     "slug": "mrs-dingomon",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/mrs-dingomon",
-    "fetchedAt": "2026-12-31T18:43:00.681Z",
+    "fetchedAt": "2027-01-01T00:31:27.398Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "mage-arcane",
@@ -1292,7 +1292,7 @@
     "slug": "ffsparky-jr",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ffsparky-jr",
-    "fetchedAt": "2026-12-31T18:43:00.681Z",
+    "fetchedAt": "2027-01-01T00:31:27.398Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "druid-feral",
@@ -1312,7 +1312,7 @@
       "ilvl": null,
       "honorableKills": 151,
       "region": "us",
-      "updatedAt": "2026-12-31T17:31:38Z",
+      "updatedAt": "2026-12-31T21:51:14Z",
       "stats": [
         {
           "key": "HEALTH",
@@ -1927,7 +1927,7 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_skyborne.jpg"
     },
     "renderFile": "characters/ffsparky-jr.png",
-    "renderHash": "e602115eb877",
+    "renderHash": "a3c573656b8d",
     "avatarFile": "characters/ffsparky-jr-avatar.jpg",
     "avatarHash": "327891252588"
   },
@@ -1935,7 +1935,7 @@
     "slug": "ternt-up",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/ternt-up",
-    "fetchedAt": "2026-12-31T18:43:00.681Z",
+    "fetchedAt": "2027-01-01T00:31:27.398Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "paladin-holy",
@@ -2381,7 +2381,7 @@
     "slug": "spooky-guyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/spooky-guyy",
-    "fetchedAt": "2026-12-31T18:43:00.681Z",
+    "fetchedAt": "2027-01-01T00:31:27.398Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-subtlety",
@@ -2401,8 +2401,119 @@
       "ilvl": null,
       "honorableKills": 586,
       "region": "us",
-      "updatedAt": "2026-12-31T05:21:17Z",
-      "stats": [],
+      "updatedAt": "2026-12-31T21:53:52Z",
+      "stats": [
+        {
+          "key": "HEALTH",
+          "value": 4228,
+          "percent": false
+        },
+        {
+          "key": "ENERGY",
+          "value": 100,
+          "percent": false
+        },
+        {
+          "key": "MOVEMENTSPEED",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "STRENGTH",
+          "value": 112,
+          "percent": false
+        },
+        {
+          "key": "AGILITY",
+          "value": 263,
+          "percent": false
+        },
+        {
+          "key": "INTELLECT",
+          "value": 33,
+          "percent": false
+        },
+        {
+          "key": "STAMINA",
+          "value": 199,
+          "percent": false
+        },
+        {
+          "key": "CRITICALSTRIKE",
+          "value": 23.5735,
+          "percent": true
+        },
+        {
+          "key": "HASTE",
+          "value": 0,
+          "percent": true
+        },
+        {
+          "key": "MASTERY",
+          "value": 0,
+          "percent": true
+        },
+        {
+          "key": "BONUSARMOR",
+          "value": 100,
+          "percent": false
+        },
+        {
+          "key": "VERSATILITY",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "AVOIDANCE",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "ATTACKPOWER",
+          "value": 709,
+          "percent": false
+        },
+        {
+          "key": "ATTACKSPEED",
+          "value": 1.8,
+          "percent": false
+        },
+        {
+          "key": "ATTACKDPS",
+          "value": 92.42858,
+          "percent": false
+        },
+        {
+          "key": "SPELLPOWER",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "MANAREGEN",
+          "value": 0,
+          "percent": false
+        },
+        {
+          "key": "ARMOR",
+          "value": 1686,
+          "percent": false
+        },
+        {
+          "key": "DODGE",
+          "value": 18.387,
+          "percent": true
+        },
+        {
+          "key": "PARRY",
+          "value": 5.2400002,
+          "percent": true
+        },
+        {
+          "key": "BLOCK",
+          "value": 0,
+          "percent": true
+        }
+      ],
       "specs": [
         {
           "id": "assassination",
@@ -2534,7 +2645,7 @@
             {
               "name": "Death Mark",
               "rank": 1,
-              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 405 damage cap\r\n   2 points: 24% stored, 674 damage cap\r\n   3 points: 36% stored, 942 damage cap\r\n   4 points: 48% stored, 1,211 damage cap\r\n   5 points: 60% stored, 1,479 damage cap"
+              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 430 damage cap\r\n   2 points: 24% stored, 720 damage cap\r\n   3 points: 36% stored, 1,010 damage cap\r\n   4 points: 48% stored, 1,299 damage cap\r\n   5 points: 60% stored, 1,589 damage cap"
             }
           ]
         }
@@ -2958,7 +3069,7 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/spooky-guyy.png",
-    "renderHash": "63eddcd045a1",
+    "renderHash": "5d8ba4edc44f",
     "avatarFile": "characters/spooky-guyy-avatar.jpg",
     "avatarHash": "4dc1cae8689d"
   },
@@ -2966,15 +3077,15 @@
     "slug": "sir-stackers",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sir-stackers",
-    "fetchedAt": "2026-12-31T18:43:00.681Z",
+    "fetchedAt": "2027-01-01T00:31:27.398Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
-    "mainSpec": "warrior-fury",
-    "offSpec": "warrior-arms",
+    "mainSpec": "warrior-protection",
+    "offSpec": "warrior-fury",
     "character": {
       "name": "Sir",
       "surname": "Stackers",
-      "level": 56,
+      "level": 57,
       "classId": "warrior",
       "className": "Warrior",
       "race": "Undead",
@@ -2986,11 +3097,11 @@
       "ilvl": null,
       "honorableKills": 74,
       "region": "us",
-      "updatedAt": "2026-12-31T05:13:08Z",
+      "updatedAt": "2026-12-31T22:30:26Z",
       "stats": [
         {
           "key": "HEALTH",
-          "value": 4156,
+          "value": 4385,
           "percent": false
         },
         {
@@ -3005,12 +3116,12 @@
         },
         {
           "key": "STRENGTH",
-          "value": 250,
+          "value": 254,
           "percent": false
         },
         {
           "key": "AGILITY",
-          "value": 141,
+          "value": 148,
           "percent": false
         },
         {
@@ -3020,12 +3131,12 @@
         },
         {
           "key": "STAMINA",
-          "value": 201,
+          "value": 212,
           "percent": false
         },
         {
           "key": "CRITICALSTRIKE",
-          "value": 14.916299,
+          "value": 15.2536,
           "percent": true
         },
         {
@@ -3040,7 +3151,7 @@
         },
         {
           "key": "BONUSARMOR",
-          "value": 56,
+          "value": 120,
           "percent": false
         },
         {
@@ -3055,17 +3166,17 @@
         },
         {
           "key": "ATTACKPOWER",
-          "value": 738,
+          "value": 737,
           "percent": false
         },
         {
           "key": "ATTACKSPEED",
-          "value": 2.7,
+          "value": 2,
           "percent": false
         },
         {
           "key": "ATTACKDPS",
-          "value": 89.79762,
+          "value": 96.610855,
           "percent": false
         },
         {
@@ -3080,22 +3191,22 @@
         },
         {
           "key": "ARMOR",
-          "value": 3381,
+          "value": 5357,
           "percent": false
         },
         {
           "key": "DODGE",
-          "value": 8.1363,
+          "value": 8.5936,
           "percent": true
         },
         {
           "key": "PARRY",
-          "value": 8.48,
+          "value": 7.7199993,
           "percent": true
         },
         {
           "key": "BLOCK",
-          "value": 5.48,
+          "value": 10.719999,
           "percent": true
         }
       ],
@@ -3103,55 +3214,20 @@
         {
           "id": "arms",
           "name": "Arms",
-          "spent": 18,
+          "spent": 2,
           "active": true,
           "talents": [
             {
               "name": "Deflection",
-              "rank": 3,
-              "description": "Increases your Parry chance by 3%."
-            },
-            {
-              "name": "Improved Rend",
-              "rank": 3,
-              "description": "Increases the Bleed damage done by your Rend ability by 35%."
-            },
-            {
-              "name": "Improved Tactical Mastery",
-              "rank": 3,
-              "description": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances."
-            },
-            {
-              "name": "Improved Overpower",
               "rank": 2,
-              "description": "Increases the critical strike chance of your Overpower ability by 50%."
-            },
-            {
-              "name": "Anger Management",
-              "rank": 1,
-              "description": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%."
-            },
-            {
-              "name": "Deep Wounds",
-              "rank": 3,
-              "description": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec."
-            },
-            {
-              "name": "Spearing Strike",
-              "rank": 1,
-              "description": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted."
-            },
-            {
-              "name": "Impale",
-              "rank": 2,
-              "description": "Increases the critical strike damage bonus of your abilities by 20%."
+              "description": "Increases your Parry chance by 2%."
             }
           ]
         },
         {
           "id": "fury",
           "name": "Fury",
-          "spent": 33,
+          "spent": 17,
           "active": true,
           "talents": [
             {
@@ -3165,54 +3241,87 @@
               "description": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon."
             },
             {
-              "name": "Furious Precision",
-              "rank": 3,
-              "description": "Increases your chance to hit with off-hand attacks by 10%."
-            },
-            {
               "name": "Blood Craze",
-              "rank": 3,
-              "description": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack."
+              "rank": 2,
+              "description": "Regenerates 2% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack."
             },
             {
-              "name": "Dual Wield Specialization",
+              "name": "Enrage",
               "rank": 5,
-              "description": "Increases the damage done by your off-hand weapon by 25% and the Rage generated by your off-hand attacks by 50%."
+              "description": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec."
+            }
+          ]
+        },
+        {
+          "id": "protection",
+          "name": "Protection",
+          "spent": 32,
+          "active": true,
+          "talents": [
+            {
+              "name": "Shield Specialization",
+              "rank": 5,
+              "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block."
             },
             {
-              "name": "Reckless Swings",
+              "name": "Anticipation",
               "rank": 1,
-              "description": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec."
+              "description": "Increases your Defense Skill by 4."
             },
             {
-              "name": "Improved Berserker Rage",
-              "rank": 2,
-              "description": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated."
-            },
-            {
-              "name": "Death Wish",
-              "rank": 1,
-              "description": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec."
-            },
-            {
-              "name": "Gore Drinker",
-              "rank": 2,
-              "description": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health."
-            },
-            {
-              "name": "Improved Whirlwind",
-              "rank": 2,
-              "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%."
-            },
-            {
-              "name": "Flurry",
+              "name": "Improved Revenge",
               "rank": 3,
-              "description": "Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike."
+              "description": "Increases damage dealt by your Revenge ability by 60%."
             },
             {
-              "name": "Bloodthirst",
+              "name": "Improved Thunder Clap",
+              "rank": 3,
+              "description": "Reduces the Rage cost of your Thunder Clap ability by 6."
+            },
+            {
+              "name": "Master of Defense",
+              "rank": 2,
+              "description": "Grants you a 100% chance to generate 5 Rage when you Dodge or Parry while a shield is equipped."
+            },
+            {
+              "name": "Defiance",
+              "rank": 3,
+              "description": "Increases all threat generated in Defensive stance by an additional 20% while a shield is equipped."
+            },
+            {
+              "name": "Improved Sunder Armor",
+              "rank": 3,
+              "description": "Reduces the Rage cost of your Sunder Armor ability by 3."
+            },
+            {
+              "name": "Vanguard",
               "rank": 1,
-              "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec."
+              "description": "Your Charge ability is now usable while in Defensive Stance."
+            },
+            {
+              "name": "Improved Shield Wall",
+              "rank": 1,
+              "description": "Reduces the cooldown of your Shield Wall ability by 5.5 min."
+            },
+            {
+              "name": "Concussion Blow",
+              "rank": 1,
+              "description": "Stuns the target for 5 sec."
+            },
+            {
+              "name": "Focused Rage",
+              "rank": 3,
+              "description": "Reduces the Rage cost of your offensive abilities by 3."
+            },
+            {
+              "name": "Bastion",
+              "rank": 5,
+              "description": "Increases all Physical damage you deal by 10% while a shield is equipped."
+            },
+            {
+              "name": "Shield Slam",
+              "rank": 1,
+              "description": "Slam the target with your shield, causing 463 to 483 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat."
             }
           ]
         }
@@ -3262,7 +3371,11 @@
           "dps": null,
           "speed": null,
           "effect": "Equip: Reduces the hit chance of Fear effects against you by 4%.",
-          "enchant": null
+          "enchant": {
+            "enchantId": 8488,
+            "name": "Forceful Thick Armor Kit",
+            "label": "Enchanted: Attack Power +8 and Armor +32"
+          }
         },
         {
           "slot": "feet",
@@ -3313,7 +3426,11 @@
           "dps": null,
           "speed": null,
           "effect": null,
-          "enchant": null
+          "enchant": {
+            "enchantId": 8488,
+            "name": "Forceful Thick Armor Kit",
+            "label": "Enchanted: Attack Power +8 and Armor +32"
+          }
         },
         {
           "slot": "head",
@@ -3361,9 +3478,9 @@
         {
           "slot": "trinket",
           "armorySlot": "trinket1",
-          "itemId": 19141,
-          "name": "Luffa",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132911.jpg",
+          "itemId": 17774,
+          "name": "Mark of the Chosen",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
           "quality": "uncommon",
           "ilvl": 0,
           "req": null,
@@ -3373,7 +3490,7 @@
           "stats": {},
           "dps": null,
           "speed": null,
-          "effect": "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)",
+          "effect": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min.",
           "enchant": null
         },
         {
@@ -3426,23 +3543,28 @@
         {
           "slot": "offhand",
           "armorySlot": "offhand",
-          "itemId": 17705,
-          "name": "Thrash Blade",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135346.jpg",
+          "itemId": 279831,
+          "name": "Fatebound Buckler",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/134948.jpg",
           "quality": "rare",
           "ilvl": 0,
           "req": null,
-          "armorType": null,
-          "weaponType": "sword",
-          "inventoryType": "WEAPON",
-          "stats": {},
-          "dps": 35.185184,
-          "speed": 2.7,
-          "effect": "Chance on hit: Grants an extra attack on your next swing.",
+          "armorType": "shield",
+          "weaponType": null,
+          "inventoryType": "SHIELD",
+          "stats": {
+            "agi": 5,
+            "str": 8,
+            "sta": 9,
+            "armor": 1898
+          },
+          "dps": null,
+          "speed": null,
+          "effect": null,
           "enchant": {
-            "enchantId": 8721,
-            "name": "Enchant Weapon - Recovery",
-            "label": "Enchanted: Recovery"
+            "enchantId": 1704,
+            "name": "Thorium Shield Spike",
+            "label": "Enchanted: Thorium Spike (20-30)"
           }
         },
         {
@@ -3555,21 +3677,19 @@
         {
           "slot": "mainhand",
           "armorySlot": "weapon",
-          "itemId": 10837,
-          "name": "Tooth of Eranikus",
-          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/132398.jpg",
+          "itemId": 17705,
+          "name": "Thrash Blade",
+          "iconUrl": "https://render.worldofwarcraft.com/forever-us/icons/56/135346.jpg",
           "quality": "rare",
           "ilvl": 0,
-          "req": 51,
+          "req": null,
           "armorType": null,
-          "weaponType": "axe",
-          "inventoryType": "WEAPONMAINHAND",
-          "stats": {
-            "str": 6
-          },
-          "dps": 37.083332,
-          "speed": 2.4,
-          "effect": "Equip: Reduces the hit chance of Sleep effects against you by 3%.",
+          "weaponType": "sword",
+          "inventoryType": "WEAPON",
+          "stats": {},
+          "dps": 35.185184,
+          "speed": 2.7,
+          "effect": "Chance on hit: Grants an extra attack on your next swing.",
           "enchant": {
             "enchantId": 8721,
             "name": "Enchant Weapon - Recovery",
@@ -3604,13 +3724,13 @@
       "professions": [
         {
           "name": "Enchanting",
-          "skill": 51,
+          "skill": 52,
           "max": 75,
           "primary": true
         },
         {
           "name": "Mining",
-          "skill": 255,
+          "skill": 258,
           "max": 300,
           "primary": true
         },
@@ -3638,15 +3758,15 @@
       "backdropUrl": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg"
     },
     "renderFile": "characters/sir-stackers.png",
-    "renderHash": "db42498b284f",
+    "renderHash": "5a3f24be1aaf",
     "avatarFile": "characters/sir-stackers-avatar.jpg",
-    "avatarHash": "6b73b0e45637"
+    "avatarHash": "cde8840eea20"
   },
   {
     "slug": "sleepy-sleepyy",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/sleepy-sleepyy",
-    "fetchedAt": "2026-12-31T18:43:00.681Z",
+    "fetchedAt": "2027-01-01T00:31:27.398Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used. The off spec is the previously saved profile; this pull only included the active spec.",
     "mainSpec": "shaman-enhancement",
@@ -4291,13 +4411,13 @@
     "renderFile": "characters/sleepy-sleepyy.png",
     "renderHash": "4799b2f1076e",
     "avatarFile": "characters/sleepy-sleepyy-avatar.jpg",
-    "avatarHash": "498433a6b2df"
+    "avatarHash": "6fc1c50c1a76"
   },
   {
     "slug": "zap-gpt",
     "region": "us",
     "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/zap-gpt",
-    "fetchedAt": "2026-12-31T18:43:00.681Z",
+    "fetchedAt": "2027-01-01T00:31:27.398Z",
     "source": "armory-snapshot",
     "sourceNote": "Official Forever Armory page. Profile API credentials were not used.",
     "mainSpec": "rogue-assassination",
